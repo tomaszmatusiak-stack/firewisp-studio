@@ -28,7 +28,7 @@ Warunki: nowy projekt `firewisp-studio` utworzony w dashboardzie (Tomasz; organi
 
 ```bash
 cd ~/claude/mobile/firewisp && supabase link --project-ref NOWY_REF
-cd ~/claude/mobile/firewisp && MAIL_ALLOWLIST=tomasz.matusiak@post.pl ./tool/beta_mailer_deploy.sh re_KLUCZ "Firewisp Studio <hello@firewispstudio.com>" https://firewispstudio.com
+cd ~/claude/mobile/firewisp && MAIL_ALLOWLIST=hello@firewispstudio.com ./tool/beta_mailer_deploy.sh re_KLUCZ "Firewisp Studio <hello@firewispstudio.com>" https://firewispstudio.com
 ```
 
 Po wdrożeniu podmienić adres projektu i klucz anonimowy w `src/index.html` i `src/feedback.html` (stałe `SB_URL`, `SB_KEY`), przebudować stronę. Stary projekt `iskra` zostaje zapauzowany; tabela `beta_signups` tam ma zero prawdziwych zapisów, nic nie migrujemy.

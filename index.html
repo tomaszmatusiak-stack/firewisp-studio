@@ -376,7 +376,7 @@
         <a href="#about"><span>About</span></a>
         <a href="#beta">Beta</a>
         <a href="privacy/"><span>Privacy</span></a>
-        <a href="mailto:tomasz.matusiak@post.pl">tomasz.matusiak@post.pl</a>
+        <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a>
       </nav>
     </div>
     <div class="footer-products"><a href="sushi-rush/">Sushi Rush</a><a href="bog-night/">Bog Night</a><a href="kropla/">Kropla</a><a href="pendulum/">Pendulum</a><a href="turniej/">Turniej</a><a href="firewisp/">Firewisp</a><a href="https://github.com/tomaszmatusiak-stack/firewisp-studio">GitHub</a></div>
@@ -513,7 +513,7 @@
     try {
       const r = await fetch(SB_URL + '/rest/v1/beta_signups', { method: 'POST', headers: { apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ email, source: 'site', lang: document.documentElement.lang, ios: platforms.includes('ios'), android: platforms.includes('android'), apps, consent: true }) });
       if (r.status === 201 || r.status === 409) { say('You\'re on the list. The link comes by e-mail when a test opens for your phone. To leave, reply to any of our mails.', 'Jesteś na liście. Link przyjdzie mailem, gdy ruszy test na Twój telefon. Żeby się wypisać, odpisz na dowolny nasz mail.', 'ok'); form.reset(); hintA(); }
-      else say('Something went wrong (' + r.status + '). Write to tomasz.matusiak@post.pl instead.', 'Coś poszło nie tak (' + r.status + '). Napisz na tomasz.matusiak@post.pl.', 'err');
+      else say('Something went wrong (' + r.status + '). Write to hello@firewispstudio.com instead.', 'Coś poszło nie tak (' + r.status + '). Napisz na hello@firewispstudio.com.', 'err');
     } catch (err) { say('No connection. Try again in a moment.', 'Brak połączenia. Spróbuj za chwilę.', 'err'); }
     btn.disabled = false;
   });

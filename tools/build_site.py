@@ -304,7 +304,7 @@ def product_html(p: dict, lang: str, products: list[dict]) -> str:
 <footer class="site-footer">
   <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
     <span>© 2026 Firewisp Studio · Tomasz Matusiak</span>
-    <span><a href="{home}">{labels[8]}</a> · <a href="{home}{'privacy/' if lang == 'en' else 'prywatnosc/'}">{'Privacy' if lang == 'en' else 'Prywatność'}</a> · <a href="mailto:tomasz.matusiak@post.pl">tomasz.matusiak@post.pl</a></span>
+    <span><a href="{home}">{labels[8]}</a> · <a href="{home}{'privacy/' if lang == 'en' else 'prywatnosc/'}">{'Privacy' if lang == 'en' else 'Prywatność'}</a> · <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a></span>
   </div>
 </footer>
 {LANG_JS}
@@ -379,7 +379,7 @@ def build_press(products: list[dict]):
             for i, s in enumerate(p['shots'], 1): z.write(ROOT / s['src'], f'{p["slug"]}/screenshot-{i}.webp')
             z.write(ROOT / p['hero'], f'{p["slug"]}/key-art.webp')
             txt = (f'{p["name"]} — Firewisp Studio\n\nEN: {t(p["tagline"], "en")}\n{t(p["intro"], "en")}\n\nPL: {t(p["tagline"], "pl")}\n{t(p["intro"], "pl")}\n\n'
-                   f'Page: {SITE_URL}/{p["slug"]}/\nContact: tomasz.matusiak@post.pl\n')
+                   f'Page: {SITE_URL}/{p["slug"]}/\nContact: hello@firewispstudio.com\n')
             z.writestr(f'{p["slug"]}/README.txt', txt)
         (ROOT / 'press' / f'{p["slug"]}-press-kit.zip').write_bytes(buf.getvalue())
     print('press kits', len(products))
