@@ -127,8 +127,8 @@ def build_index(master: str):
         doc = rebase(doc, prefix)
         doc = doc.replace('<html lang="en">', f'<html lang="{lang}">')
         title = 'Firewisp Studio' if lang == 'en' else 'Firewisp Studio'
-        desc = ('Firewisp Studio — small games and useful apps, independently crafted in Poland. Play Sushi Rush and Bog Night free in your browser; Kropla on the App Store.' if lang == 'en'
-                else 'Firewisp Studio — małe gry i przydatne aplikacje, tworzone niezależnie w Polsce. Zagraj w Sushi Rush i Bog Night w przeglądarce; Kropla w App Store.')
+        desc = ('Firewisp Studio — small games and useful apps, independently crafted in Poland. Play Sushi Rush and Bog Night free in your browser, test Skip and Saltfire on iPhone, get Pendulum, Kropla and Tare on the App Store.' if lang == 'en'
+                else 'Firewisp Studio — małe gry i przydatne aplikacje, tworzone niezależnie w Polsce. Zagraj w Sushi Rush i Bog Night w przeglądarce, testuj Skip i Saltfire na iPhonie, pobierz Pendulum, Kroplę i Tare z App Store.')
         # stare meta OG/twitter/description z mastera → nowe
         doc = re.sub(r'<meta name="description"[^>]*>\n', '', doc)
         doc = re.sub(r'<meta (property="og:[^"]*"|name="twitter:[^"]*")[^>]*>(<meta property="og:image:height"[^>]*>)?\n?', '', doc)
@@ -233,12 +233,19 @@ def product_html(p: dict, lang: str, products: list[dict]) -> str:
     labels = {'en': ('Screens', 'What you do', 'Facts', 'Press kit', 'Icon, screenshots and a short description, in one zip.', 'Download', 'More from the studio', 'Join the beta', '← Firewisp Studio', 'Skip to content'),
               'pl': ('Ekrany', 'Co tu robisz', 'Fakty', 'Materiały prasowe', 'Ikona, zrzuty i krótki opis w jednym zipie.', 'Pobierz', 'Więcej ze studia', 'Zapisz się na betę', '← Firewisp Studio', 'Przejdź do treści')}[lang]
     hero_art = f'<img src="{pre}{p["hero"]}" width="{p["hero_w"]}" height="{p["hero_h"]}" alt="" fetchpriority="high" decoding="async">'
+    tr = p.get('trailer')
+    if tr:
+        # zwiastun zamiast zrzutu: rusza wyciszony, dźwięk włącza się z paska odtwarzacza
+        tr_label = 'Game trailer' if lang == 'en' else 'Zwiastun gry'
+        hero_art = (f'<video src="{pre}{t(tr["src"], lang)}" poster="{pre}{tr["poster"]}" width="{tr["w"]}" height="{tr["h"]}" '
+                    f'autoplay muted loop playsinline controls preload="metadata" aria-label="{tr_label}"></video>')
+    smart_banner = f'\n<meta name="apple-itunes-app" content="app-id={p["app_store_id"]}">' if p.get('app_store_id') else ''
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
 {HEAD_LANG_JS.format(lang=lang)}
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">{smart_banner}
 <title>{H.escape(title)}</title>
 <meta name="description" content="{H.escape(desc)}">
 {seo_head(path_en, path_pl, lang, title, desc, f'assets/og/{p["slug"]}.jpg')}

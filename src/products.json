@@ -21,10 +21,10 @@
         }
       ],
       [
-        "soon",
+        "live",
         {
-          "en": "Phone beta: sign-up open",
-          "pl": "Beta na telefon: zapisy otwarte"
+          "en": "iPhone beta open on TestFlight",
+          "pl": "Beta na iPhone'a otwarta w TestFlight"
         }
       ]
     ],
@@ -47,15 +47,15 @@
       },
       {
         "label": {
-          "en": "Join the phone beta",
-          "pl": "Zapisz się na betę na telefon"
+          "en": "Join the iPhone beta (TestFlight)",
+          "pl": "Dołącz do bety na iPhone'a (TestFlight)"
         },
-        "href": "#beta"
+        "href": "https://testflight.apple.com/join/V8ehNnvF"
       }
     ],
     "beta_note": {
-      "en": "Next phone tests: Sushi Rush on iPhone (TestFlight) and Android (closed Google Play test). Invitations go to the beta list first.",
-      "pl": "Najbliższe testy na telefon: Sushi Rush na iPhone'a (TestFlight) i Androida (test zamknięty w Google Play). Zaproszenia trafiają najpierw na listę beta."
+      "en": "The iPhone beta is the newer build: 104 levels in four restaurants, from Tokyo to Okinawa. It has 50 places and needs Apple's free TestFlight app.",
+      "pl": "Beta na iPhone'a to nowsza wersja: 104 poziomy w czterech restauracjach, od Tokio po Okinawę. Ma 50 miejsc i wymaga darmowej aplikacji TestFlight od Apple."
     },
     "shots": [
       {
@@ -126,8 +126,8 @@
           "pl": "Platformy"
         },
         "v": {
-          "en": "Browser now · iPhone and Android in preparation",
-          "pl": "Przeglądarka teraz · iPhone i Android w przygotowaniu"
+          "en": "Browser now · iPhone beta on TestFlight · Android later",
+          "pl": "Przeglądarka teraz · beta na iPhone'a w TestFlight · Android później"
         }
       },
       {
@@ -187,8 +187,8 @@
       [
         "soon",
         {
-          "en": "iPhone version in the works",
-          "pl": "Wersja na iPhone'a w drodze"
+          "en": "iPhone beta waiting for Apple's review",
+          "pl": "Beta na iPhone'a czeka na recenzję Apple"
         }
       ]
     ],
@@ -286,8 +286,8 @@
           "pl": "Platformy"
         },
         "v": {
-          "en": "Browser now · iPhone build exists, beta next",
-          "pl": "Przeglądarka teraz · build na iPhone'a gotowy, beta następna"
+          "en": "Browser now · iPhone beta in Apple's review",
+          "pl": "Przeglądarka teraz · beta na iPhone'a w recenzji Apple"
         }
       },
       {
@@ -318,6 +318,372 @@
         "v": {
           "en": "TypeScript, Phaser 3, Capacitor",
           "pl": "TypeScript, Phaser 3, Capacitor"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "skip",
+    "name": "Skip: Lake Mayhem",
+    "color": "#A78BFA",
+    "icon": "assets/icon-skip.webp",
+    "hero": "assets/card-skip.webp",
+    "hero_w": 720,
+    "hero_h": 960,
+    "og_art": "assets/card-skip.webp",
+    "landscape": true,
+    "kind": {
+      "en": "Physics puzzle · iPhone beta",
+      "pl": "Łamigłówka fizyczna · beta na iPhone'a"
+    },
+    "status": [
+      [
+        "live",
+        {
+          "en": "Open beta on TestFlight",
+          "pl": "Otwarta beta w TestFlight"
+        }
+      ],
+      [
+        "soon",
+        {
+          "en": "App Store next",
+          "pl": "Potem App Store"
+        }
+      ]
+    ],
+    "tagline": {
+      "en": "Skip stones across the lake and topple the creatures' towers.",
+      "pl": "Puszczaj kaczki po jeziorze i burz wieże stworków."
+    },
+    "intro": {
+      "en": "The lake creatures have stolen the Lake Pearls, and you get them back one flat stone at a time. Drag to aim, let go to throw: skim the stone low and every skip charges it up. Clip a stilt, cut a rope, knock a boulder loose and watch the whole village go for a swim. 45 hand-built levels in three worlds, three kings, a daily lake. The first world is free, one purchase unlocks the rest, no ads.",
+      "pl": "Stworki z jeziora ukradły Perły Jeziora, a Ty odzyskujesz je płaskim kamieniem puszczanym po wodzie. Przeciągasz, żeby wycelować, puszczasz, żeby rzucić: nisko rzucony kamień odbija się od tafli i z każdym odbiciem się ładuje. Podcinasz pal, przecinasz linę, strącasz głaz i patrzysz, jak cała osada idzie popływać. 45 ręcznie zrobionych poziomów w trzech krainach, trzech królów, Jezioro dnia. Pierwsza kraina jest za darmo, jeden zakup odblokowuje resztę, bez reklam."
+    },
+    "cta": [
+      {
+        "label": {
+          "en": "Join the iPhone beta (TestFlight)",
+          "pl": "Dołącz do bety na iPhone'a (TestFlight)"
+        },
+        "href": "https://testflight.apple.com/join/8UKEWkCj",
+        "primary": true
+      },
+      {
+        "label": {
+          "en": "Tell me when it launches",
+          "pl": "Daj znać o premierze"
+        },
+        "href": "#beta"
+      }
+    ],
+    "beta_note": {
+      "en": "The beta has 50 places. You need Apple's free TestFlight app; purchases in the beta are test purchases, nothing is charged.",
+      "pl": "Beta ma 50 miejsc. Potrzebna jest darmowa aplikacja TestFlight od Apple; zakupy w becie są testowe, nic nie płacisz."
+    },
+    "privacy": "https://tomaszmatusiak-stack.github.io/legal/skip/privacy-policy.html",
+    "shots": [
+      {
+        "src": "assets/shot-skip-aim.webp",
+        "w": 1280,
+        "h": 600,
+        "alt": {
+          "en": "Aiming a throw at a lakeside castle",
+          "pl": "Celowanie w zamek nad jeziorem"
+        }
+      },
+      {
+        "src": "assets/shot-skip-chain.webp",
+        "w": 1280,
+        "h": 600,
+        "alt": {
+          "en": "A chain reaction brings a tower down",
+          "pl": "Reakcja łańcuchowa wali wieżę"
+        }
+      },
+      {
+        "src": "assets/shot-skip-king.webp",
+        "w": 1280,
+        "h": 600,
+        "alt": {
+          "en": "The Shell King on his platform",
+          "pl": "Król Skorup na swojej platformie"
+        }
+      },
+      {
+        "src": "assets/shot-skip-ice.webp",
+        "w": 1280,
+        "h": 600,
+        "alt": {
+          "en": "Moonfrost Lake under the northern lights",
+          "pl": "Księżycowe Jezioro pod zorzą"
+        }
+      }
+    ],
+    "features": [
+      {
+        "t": {
+          "en": "Skip, don't lob",
+          "pl": "Rzuć nisko, nie wysoko"
+        },
+        "d": {
+          "en": "A low throw skips across the water and charges up; a fully charged stone smashes through stone and armour.",
+          "pl": "Nisko rzucony kamień odbija się od wody i ładuje; w pełni naładowany przebija kamień i pancerz."
+        }
+      },
+      {
+        "t": {
+          "en": "Real physics",
+          "pl": "Prawdziwa fizyka"
+        },
+        "d": {
+          "en": "Towers topple, stilts snap, rafts sink, puffballs burst and ice cracks.",
+          "pl": "Wieże się przewracają, pale pękają, tratwy toną, purchawki wybuchają, lód się kruszy."
+        }
+      },
+      {
+        "t": {
+          "en": "Six kinds of stones",
+          "pl": "Sześć rodzajów kamieni"
+        },
+        "d": {
+          "en": "Tap while the stone flies: hop, dive, split in three or blow up.",
+          "pl": "Stuknij, gdy kamień leci: podskok, nurkowanie, rozdzielenie na trzy albo wybuch."
+        }
+      },
+      {
+        "t": {
+          "en": "Three worlds, three kings",
+          "pl": "Trzy krainy, trzech królów"
+        },
+        "d": {
+          "en": "Sunset Shore, the Reedworks and Moonfrost Lake, each with its own trick and a king who takes two hits.",
+          "pl": "Brzeg Zachodu, Trzcinowe Zakłady i Księżycowe Jezioro, każda z własnym pomysłem i królem na dwa trafienia."
+        }
+      }
+    ],
+    "facts": [
+      {
+        "k": {
+          "en": "Platforms",
+          "pl": "Platformy"
+        },
+        "v": {
+          "en": "iPhone (TestFlight beta)",
+          "pl": "iPhone (beta w TestFlight)"
+        }
+      },
+      {
+        "k": {
+          "en": "Price",
+          "pl": "Cena"
+        },
+        "v": {
+          "en": "First world free; one purchase for the full game",
+          "pl": "Pierwsza kraina za darmo; jeden zakup za pełną grę"
+        }
+      },
+      {
+        "k": {
+          "en": "Languages",
+          "pl": "Języki"
+        },
+        "v": {
+          "en": "English, Polish",
+          "pl": "polski, angielski"
+        }
+      },
+      {
+        "k": {
+          "en": "Made with",
+          "pl": "Technologia"
+        },
+        "v": {
+          "en": "Godot 4",
+          "pl": "Godot 4"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "saltfire",
+    "name": "Saltfire",
+    "color": "#E9A23B",
+    "icon": "assets/icon-saltfire.webp",
+    "hero": "assets/card-saltfire.webp",
+    "hero_w": 720,
+    "hero_h": 960,
+    "og_art": "assets/card-saltfire.webp",
+    "landscape": true,
+    "kind": {
+      "en": "Castaway strategy · iPhone beta",
+      "pl": "Strategia o rozbitkach · beta na iPhone'a"
+    },
+    "status": [
+      [
+        "live",
+        {
+          "en": "Open beta on TestFlight",
+          "pl": "Otwarta beta w TestFlight"
+        }
+      ],
+      [
+        "soon",
+        {
+          "en": "App Store next",
+          "pl": "Potem App Store"
+        }
+      ]
+    ],
+    "tagline": {
+      "en": "Five castaways, one island, and choices that change it for good.",
+      "pl": "Pięcioro rozbitków, jedna wyspa i decyzje, które zmieniają ją na zawsze."
+    },
+    "intro": {
+      "en": "A storm, a wreck and five survivors on an unknown shore. Light a fire and raise a roof before the first night, send people to gather, fish and hunt, and push into an island still hidden under fog. Dam the waterfall into a lake or leave the valley wild, keep the boars out of the stores at night, then build a raft, light a signal fire or decide to stay. Free to start, one purchase opens the whole island, no ads.",
+      "pl": "Sztorm, wrak i pięcioro rozbitków na nieznanym brzegu. Przed pierwszą nocą trzeba rozpalić ognisko i postawić dach, potem zbieranie, łowienie, polowanie i wyprawy w głąb wyspy, którą wciąż zakrywa mgła. Spiętrzasz wodospad w jezioro albo zostawiasz dolinę dziką, nocą bronisz zapasów przed dzikami, a na końcu budujesz tratwę, rozpalasz ogień sygnałowy albo zostajesz. Start za darmo, jeden zakup otwiera całą wyspę, bez reklam."
+    },
+    "cta": [
+      {
+        "label": {
+          "en": "Join the iPhone beta (TestFlight)",
+          "pl": "Dołącz do bety na iPhone'a (TestFlight)"
+        },
+        "href": "https://testflight.apple.com/join/dnSJ4ZAz",
+        "primary": true
+      },
+      {
+        "label": {
+          "en": "Tell me when it launches",
+          "pl": "Daj znać o premierze"
+        },
+        "href": "#beta"
+      }
+    ],
+    "beta_note": {
+      "en": "The beta has 50 places. You need Apple's free TestFlight app; purchases in the beta are test purchases, nothing is charged.",
+      "pl": "Beta ma 50 miejsc. Potrzebna jest darmowa aplikacja TestFlight od Apple; zakupy w becie są testowe, nic nie płacisz."
+    },
+    "privacy": "https://tomaszmatusiak-stack.github.io/legal/saltfire/privacy-policy.html",
+    "shots": [
+      {
+        "src": "assets/shot-saltfire-camp.webp",
+        "w": 1280,
+        "h": 600,
+        "alt": {
+          "en": "The camp on the beach by day",
+          "pl": "Obóz na plaży za dnia"
+        }
+      },
+      {
+        "src": "assets/shot-saltfire-raid.webp",
+        "w": 1280,
+        "h": 600,
+        "alt": {
+          "en": "Boars raiding the stores at night",
+          "pl": "Dziki przy zapasach nocą"
+        }
+      },
+      {
+        "src": "assets/shot-saltfire-island.webp",
+        "w": 1280,
+        "h": 600,
+        "alt": {
+          "en": "The island map, still under fog",
+          "pl": "Mapa wyspy, wciąż we mgle"
+        }
+      },
+      {
+        "src": "assets/shot-saltfire-people.webp",
+        "w": 1280,
+        "h": 600,
+        "alt": {
+          "en": "The five survivors and their work",
+          "pl": "Pięcioro rozbitków i ich zajęcia"
+        }
+      }
+    ],
+    "features": [
+      {
+        "t": {
+          "en": "The island remembers",
+          "pl": "Wyspa pamięta"
+        },
+        "d": {
+          "en": "Dam the waterfall, dig canals or leave the valley wild. Fell too much forest on a slope and the hillside gives way.",
+          "pl": "Spiętrz wodospad, wykop kanały albo zostaw dolinę dziką. Wytniesz za dużo lasu na zboczu, a zejdzie osuwisko."
+        }
+      },
+      {
+        "t": {
+          "en": "People, not units",
+          "pl": "Ludzie, nie jednostki"
+        },
+        "d": {
+          "en": "Each survivor has traits, friends, quarrels and a mood. Nobody dies; people who push too hard need rest.",
+          "pl": "Każdy rozbitek ma cechy, przyjaźnie, kłótnie i humor. Nikt nie ginie; kto się przepracuje, musi odpocząć."
+        }
+      },
+      {
+        "t": {
+          "en": "Nights and weather",
+          "pl": "Noce i pogoda"
+        },
+        "d": {
+          "en": "Seasons, rain and storms wear down what you build, and boars come for the stores after dark.",
+          "pl": "Pory roku, deszcz i sztormy niszczą to, co postawisz, a po zmroku dziki idą po zapasy."
+        }
+      },
+      {
+        "t": {
+          "en": "Three ways to end it",
+          "pl": "Trzy zakończenia"
+        },
+        "d": {
+          "en": "A raft, a signal fire on the mountain, or staying. Each ending tells you what you did to the island.",
+          "pl": "Tratwa, ogień sygnałowy na górze albo zostanie na wyspie. Każde zakończenie mówi, co zrobiłeś z wyspą."
+        }
+      }
+    ],
+    "facts": [
+      {
+        "k": {
+          "en": "Platforms",
+          "pl": "Platformy"
+        },
+        "v": {
+          "en": "iPhone (TestFlight beta)",
+          "pl": "iPhone (beta w TestFlight)"
+        }
+      },
+      {
+        "k": {
+          "en": "Price",
+          "pl": "Cena"
+        },
+        "v": {
+          "en": "Free to start; one purchase for the whole island",
+          "pl": "Start za darmo; jeden zakup za całą wyspę"
+        }
+      },
+      {
+        "k": {
+          "en": "Languages",
+          "pl": "Języki"
+        },
+        "v": {
+          "en": "English, Polish",
+          "pl": "polski, angielski"
+        }
+      },
+      {
+        "k": {
+          "en": "Made with",
+          "pl": "Technologia"
+        },
+        "v": {
+          "en": "Godot 4",
+          "pl": "Godot 4"
         }
       }
     ]
@@ -535,7 +901,7 @@
     },
     "intro": {
       "en": "A one-thumb momentum game: your release timing is graded EARLY, PERFECT or LATE, and momentum carries between swings. A hundred hand-made levels in ten painted worlds, hidden crystals on riskier routes, and one daily run that everyone plays the same day. Free to start, one purchase for the rest, no ads.",
-      "pl": "Gra na jeden kciuk: moment puszczenia liny jest oceniany jako EARLY, PERFECT albo LATE, a rozpęd przechodzi między hustawkami. Sto ręcznie zrobionych poziomów w dziesięciu malowanych światach, ukryte kryształy na trudniejszych trasach i jeden dzienny poziom, ten sam dla wszystkich. Start za darmo, jeden zakup za resztę, bez reklam."
+      "pl": "Gra na jeden kciuk: moment puszczenia liny jest oceniany jako EARLY, PERFECT albo LATE, a rozpęd przechodzi między huśtawkami. Sto ręcznie zrobionych poziomów w dziesięciu malowanych światach, ukryte kryształy na trudniejszych trasach i jeden dzienny poziom, ten sam dla wszystkich. Start za darmo, jeden zakup za resztę, bez reklam."
     },
     "cta": [
       {
@@ -666,8 +1032,8 @@
           "pl": "Języki"
         },
         "v": {
-          "en": "English, Polish",
-          "pl": "polski, angielski"
+          "en": "English",
+          "pl": "angielski"
         }
       },
       {
@@ -680,7 +1046,17 @@
           "pl": "Natywny SwiftUI, bez zewnętrznych SDK"
         }
       }
-    ]
+    ],
+    "trailer": {
+      "src": {
+        "en": "assets/pendulum-trailer-en.mp4",
+        "pl": "assets/pendulum-trailer-pl.mp4"
+      },
+      "poster": "assets/pendulum-trailer-poster.webp",
+      "w": 720,
+      "h": 1280
+    },
+    "app_store_id": "6805826905"
   },
   {
     "slug": "tare",
