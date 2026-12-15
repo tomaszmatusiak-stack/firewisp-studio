@@ -418,6 +418,37 @@ def build_404():
 </body></html>'''
     (ROOT / '404.html').write_text(doc, encoding='utf-8'); print('404')
 
+# ───────────────────────── zliczanie kliknięć (GoatCounter, bez cookies) ─────────────────────────
+TESTFLIGHT_SLUGS = {'V8ehNnvF': 'sushi-rush', '8UKEWkCj': 'skip', 'dnSJ4ZAz': 'saltfire', '6S5ADs3W': 'bog-night'}
+CLICK_RE = re.compile(r'<a (?![^>]*data-goatcounter-click)([^>]*?)href="([^"]+)"')
+def tag_clicks(products: list[dict]):
+    """Dopisuje data-goatcounter-click do linków do sklepu, bety i gier w przeglądarce.
+    count.js sam wiąże takie atrybuty; zdarzenie ma nazwę np. appstore-kropla, testflight-skip, play-sushi-rush."""
+    store = {p['app_store_id']: p['slug'] for p in products if p.get('app_store_id')}
+    for p in products:
+        for c in p['cta']:
+            m = re.search(r'apps\.apple\.com/app/id(\d+)', c['href'])
+            if m: store.setdefault(m.group(1), p['slug'])
+    def name(href: str):
+        m = re.search(r'testflight\.apple\.com/join/(\w+)', href)
+        if m: return 'testflight-' + TESTFLIGHT_SLUGS.get(m.group(1), m.group(1))
+        m = re.search(r'apps\.apple\.com/app/id(\d+)', href)
+        if m: return 'appstore-' + store.get(m.group(1), m.group(1))
+        m = re.search(r'(?:^|/)play/([a-z0-9-]+)/$', href)
+        if m: return 'play-' + m.group(1)
+        m = re.search(r'press/([a-z0-9-]+)-press-kit\.zip$', href)
+        if m: return 'press-' + m.group(1)
+        return None
+    def one(m):
+        n = name(m.group(2))
+        return m.group(0) if not n else f'<a data-goatcounter-click="{n}" {m.group(1)}href="{m.group(2)}"'
+    pages = [ROOT / 'index.html', ROOT / 'pl/index.html'] + [ROOT / d / 'index.html' for p in products for d in (p['slug'], f'pl/{p["slug"]}')]
+    total = 0
+    for f in pages:
+        doc = f.read_text(encoding='utf-8'); new, k = CLICK_RE.subn(one, doc)
+        total += new.count('data-goatcounter-click') ; f.write_text(new, encoding='utf-8')
+    print('click events on', total, 'links')
+
 def main():
     products = json.loads((ROOT / 'src/products.json').read_text(encoding='utf-8'))
     build_index((ROOT / 'src/index.html').read_text(encoding='utf-8'))
@@ -428,6 +459,7 @@ def main():
     build_press(products)
     build_sitemap(products)
     build_404()
+    tag_clicks(products)
 
 if __name__ == '__main__':
     main()
