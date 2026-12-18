@@ -1,0 +1,8 @@
+{
+  "_comment": "Ustawienia strony. supabase_url / supabase_key: adres projektu i klucz PUBLICZNY (publishable/anon), nigdy service_role. Po zmianie: python3 tools/build_site.py",
+  "site_url": "https://firewispstudio.com",
+  "contact": "hello@firewispstudio.com",
+  "goatcounter": "https://firewisp.goatcounter.com/count",
+  "supabase_url": "https://haixyslyqiwjqdjhffsu.supabase.co",
+  "supabase_key": "sb_publishable_D4B8k0LfShWTMxfgq1AMHg_Zu3CjXid"
+}

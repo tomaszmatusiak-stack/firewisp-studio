@@ -57,5 +57,7 @@ body.bar-hidden #fw-bar { height: 0; opacity: 0; pointer-events: none; }
   if (document.documentElement.requestFullscreen) { document.documentElement.classList.add('has-fs'); document.getElementById('fw-fs').addEventListener('click', function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); }); }
 })();
 </script>
+<script src="../../assets/products.js" defer></script>
+<script src="../../assets/play-cta.js" defer data-game="pendulum"></script>
 </body>
 </html>

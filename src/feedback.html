@@ -1,17 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Beta feedback — Firewisp Studio</title>
-<meta name="description" content="A short survey for Firewisp Studio beta testers.">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b0c10">
-<link rel="icon" href="assets/icon-firewisp.webp" type="image/webp">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<!--@head-->
 <style>
   .fb { display: flex; flex-direction: column; gap: var(--s-5); margin-top: var(--s-5); max-width: 560px; }
   .fb fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
@@ -37,29 +27,8 @@
 </style>
 </head>
 <body>
-<a class="skip" href="#main" data-l="en">Skip to content</a><a class="skip" href="#main" data-l="pl">Przejdź do treści</a>
-<header class="site-header">
-  <div class="container header-row">
-    <a class="brand" href="./" aria-label="Firewisp Studio"><img src="assets/icon-firewisp.webp" alt="" width="28" height="28"><span><b>Firewisp</b> <i>Studio</i></span></a>
-    <nav class="nav" id="nav" aria-label="Main">
-      <a href="./#games"><span data-l="en">Games</span><span data-l="pl">Gry</span></a>
-      <a href="./#apps"><span data-l="en">Apps</span><span data-l="pl">Aplikacje</span></a>
-      <a href="./#about"><span data-l="en">About</span><span data-l="pl">O studiu</span></a>
-      <a href="./#beta">Beta</a>
-    </nav>
-    <div class="header-actions">
-      <div class="lang" role="group" aria-label="Language / Język">
-        <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
-        <button type="button" data-set-lang="pl" aria-pressed="false" lang="pl">PL</button>
-      </div>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
-        <span class="sr-only">Menu</span>
-        <svg class="bars" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
-        <svg class="x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
-      </button>
-    </div>
-  </div>
-</header>
+<!--@sprite-->
+<!--@header-->
 
 <main id="main" class="doc container">
   <div class="inner">
@@ -137,31 +106,14 @@
   </div>
 </main>
 
-<footer class="site-footer">
-  <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
-    <span>© 2026 Firewisp Studio · Tomasz Matusiak</span>
-    <span><a href="./"><span data-l="en">← Back to the studio</span><span data-l="pl">← Wróć do studia</span></a></span>
-  </div>
-</footer>
+<!--@footer-->
 
-<script>
-  const TITLES = { en: 'Beta feedback — Firewisp Studio', pl: 'Opinia o becie — Firewisp Studio' };
-  const setLang = (l) => { document.documentElement.lang = l; document.querySelectorAll('[data-l]').forEach(el => el.toggleAttribute('data-l-active', el.dataset.l === l)); document.querySelectorAll('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === l))); document.title = TITLES[l]; try { localStorage.setItem('fw-lang', l); } catch (e) {} };
-  let lang = 'en'; try { lang = localStorage.getItem('fw-lang') || (navigator.language.toLowerCase().startsWith('pl') ? 'pl' : 'en'); } catch (e) {}
-  setLang(lang);
-  document.querySelectorAll('[data-set-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.setLang)));
-  const menuBtn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
-  menuBtn.addEventListener('click', () => { const open = nav.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', String(open)); });
-  const header = document.querySelector('.site-header'); const onScroll = () => header.classList.toggle('scrolled', scrollY > 8); addEventListener('scroll', onScroll, { passive: true }); onScroll();
-</script>
+<!--@scripts-->
 <script>
 (() => {
-  const SB_URL = 'https://haixyslyqiwjqdjhffsu.supabase.co';
-  const SB_KEY = 'sb_publishable_D4B8k0LfShWTMxfgq1AMHg_Zu3CjXid';
-  const APPS = [
-    ['sushi-rush', 'Sushi Rush'], ['bog-night', 'Bog Night'], ['turniej', 'Turniej'], ['weight-tracker', 'Tare'],
-    ['kropla', 'Kropla'], ['pendulum', 'Pendulum'], ['firewisp', 'Firewisp']
-  ];
+  // adres bazy i lista apek przychodzą z konfiguracji strony (src/site.json, src/products.json)
+  const SB_URL = window.FW.sb[0], SB_KEY = window.FW.sb[1];
+  const APPS = Object.keys(window.FW.products).map(s => [s === 'tare' ? 'weight-tracker' : s, window.FW.products[s].n]);
   const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   const q = new URLSearchParams(location.search);
   const token = (q.get('t') || '').trim();

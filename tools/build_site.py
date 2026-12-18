@@ -1,465 +1,432 @@
 #!/usr/bin/env python3
 """Generator strony Firewisp Studio (statyczny, bez zależności poza PIL).
 
-Źródła:  src/index.html (dwujęzyczny master z data-l), src/privacy.html, src/feedback.html, src/products.json, assets/
-Wyniki:  index.html (EN) · pl/index.html (PL) · <slug>/index.html · pl/<slug>/index.html
-         privacy/index.html · pl/prywatnosc/index.html · feedback/index.html · pl/opinia/index.html (noindex) · 404.html · sitemap.xml · robots.txt
-         assets/og/<slug>.jpg (obrazki OG) · press/<slug>-press-kit.zip
+Źródła:  src/products.json  JEDYNE źródło danych o produktach (statusy, linki, opisy, grafiki)
+         src/site.json      adres strony, GoatCounter, publiczny klucz Supabase
+         src/index.html, src/beta.html, src/privacy.html, src/feedback.html
+                            szablony dwujęzyczne (data-l) ze znacznikami <!--@nazwa-->
+         tools/parts.py     części składane z katalogu (karty, przyciski, formularz, nagłówek, stopka)
+         tools/core.py      wycinanie języka, ścieżki, obrazki OG, press kity
+Wyniki:  index.html · pl/index.html · beta/ · pl/beta/ · <slug>/ · pl/<slug>/ · privacy/ · pl/prywatnosc/
+         feedback/ · pl/opinia/ (noindex) · 404.html · sitemap.xml · robots.txt · assets/og/*.jpg · press/*.zip
 
-Jedna stała SITE_URL — po zakupie domeny zmienić tylko ją i uruchomić ponownie.
 Uruchomienie: python3 tools/build_site.py   (z katalogu repo)
+Budowanie zatrzymuje się na błędzie katalogu albo złym linku. Opis pól: docs/STRONA-OBSLUGA.md
 """
 from __future__ import annotations
-import json, os, re, io, zipfile, html as H
-from html.parser import HTMLParser
+import json, re, sys, html as H
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from core import ROOT, LANGS, strip_lang, rebase, build_og, build_press
+import parts as P
 
-ROOT = Path(__file__).resolve().parent.parent
-SITE_URL = 'https://firewispstudio.com'
-LANGS = ('en', 'pl')
-VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr', 'use', 'path', 'circle', 'stop', 'rect'}
+CFG = json.loads((ROOT / 'src/site.json').read_text(encoding='utf-8'))
+SITE_URL = CFG['site_url']
+ANALYTICS_JS = '<script data-goatcounter="%s" async src="https://gc.zgo.at/count.js"></script>' % CFG['goatcounter']
+# na "/" pierwsza wizyta z polską przeglądarką idzie do /pl/ (z zachowaniem parametrów kampanii)
+REDIRECT_JS = ("<script>(function(){try{if(location.search.indexOf('lang=')>=0||sessionStorage.getItem('fw-lang-chosen'))return;"
+               "var s=localStorage.getItem('fw-lang');var pl=s?s==='pl':(navigator.language||'').toLowerCase().indexOf('pl')===0;"
+               "if(pl)location.replace('pl/'+location.search+location.hash);}catch(e){}})();</script>")
+t = P.t
 
-# ───────────────────────── usuwanie drugiego języka ─────────────────────────
-class _Stripper(HTMLParser):
-    """Zbiera zakresy [start, end) elementów z data-l != lang (z zagnieżdżeniem)."""
-    def __init__(self, raw: str, lang: str):
-        super().__init__(convert_charrefs=False)
-        self.raw, self.lang = raw, lang
-        self.lines = [0]
-        for i, ch in enumerate(raw):
-            if ch == '\n': self.lines.append(i + 1)
-        self.ranges: list[tuple[int, int]] = []
-        self.skip_start: int | None = None
-        self.depth = 0
-    def off(self) -> int:
-        l, c = self.getpos(); return self.lines[l - 1] + c
-    def handle_starttag(self, tag, attrs):
-        if self.skip_start is not None:
-            if tag not in VOID: self.depth += 1
-            return
-        a = dict(attrs)
-        if 'data-l' in a and a['data-l'] != self.lang and tag not in VOID:
-            self.skip_start = self.off(); self.depth = 1
-    def handle_startendtag(self, tag, attrs):
-        pass
-    def handle_endtag(self, tag):
-        if self.skip_start is None: return
-        self.depth -= 1
-        if self.depth == 0:
-            end = self.raw.index('>', self.off()) + 1
-            self.ranges.append((self.skip_start, end)); self.skip_start = None
-
-def strip_lang(raw: str, lang: str) -> str:
-    p = _Stripper(raw, lang); p.feed(raw); p.close()
-    out, pos = [], 0
-    for s, e in p.ranges:
-        out.append(raw[pos:s]); pos = e
-    out.append(raw[pos:])
-    s = ''.join(out)
-    s = re.sub(r' data-l="(en|pl)"', '', s)
-    s = re.sub(r'\n[ \t]*\n[ \t]*\n', '\n\n', s)
-    return s
-
-# ───────────────────────── ścieżki względne ─────────────────────────
-ATTR_RE = re.compile(r'\b(href|src|poster|imagesrcset|srcset)="([^"]*)"')
-def _is_rel(u: str) -> bool:
-    return not (u.startswith(('http://', 'https://', '#', 'mailto:', 'data:', '/', '../', '//')) or u == '')
-def rebase(doc: str, prefix: str) -> str:
-    def one(m):
-        attr, val = m.group(1), m.group(2)
-        if attr in ('imagesrcset', 'srcset'):
-            parts = []
-            for cand in val.split(','):
-                cand = cand.strip(); url, _, desc = cand.partition(' ')
-                parts.append((prefix + url if _is_rel(url) else url) + ((' ' + desc) if desc else ''))
-            return f'{attr}="{", ".join(parts)}"'
-        return f'{attr}="{prefix + val if _is_rel(val) else val}"'
-    return ATTR_RE.sub(one, doc)
-
-# ───────────────────────── nagłówek SEO ─────────────────────────
-def seo_head(path_en: str, path_pl: str, lang: str, title: str, desc: str, og_image: str, og_type='website') -> str:
+# ───────────────────────── head, wspólne ─────────────────────────
+def head(lang, root, title, desc, path_en, path_pl, og_image, icon='assets/icon-firewisp.webp', css=('site.css',), extra='', noindex=False, redirect=False):
     me = path_en if lang == 'en' else path_pl
-    return '\n'.join([
+    seo = [] if noindex else [
         f'<link rel="canonical" href="{SITE_URL}/{me}">',
         f'<link rel="alternate" hreflang="en" href="{SITE_URL}/{path_en}">',
         f'<link rel="alternate" hreflang="pl" href="{SITE_URL}/{path_pl}">',
-        f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{path_en}">',
-        f'<meta property="og:type" content="{og_type}">',
+        f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/{path_en}">']
+    lines = [
+        '<meta charset="utf-8">',
+        (REDIRECT_JS if redirect else '') + "<script>try{localStorage.setItem('fw-lang','%s');}catch(e){}</script>" % lang,
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        f'<title>{H.escape(title)}</title>',
+        f'<meta name="description" content="{H.escape(desc)}">',
+        '<meta name="robots" content="noindex">' if noindex else '',
+        *seo,
+        '<meta property="og:type" content="website">',
         '<meta property="og:site_name" content="Firewisp Studio">',
         f'<meta property="og:title" content="{H.escape(title)}">',
         f'<meta property="og:description" content="{H.escape(desc)}">',
         f'<meta property="og:url" content="{SITE_URL}/{me}">',
         f'<meta property="og:image" content="{SITE_URL}/{og_image}">',
         '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
-        f'<meta property="og:locale" content="{"en_US" if lang == "en" else "pl_PL"}"><meta property="og:locale:alternate" content="{"pl_PL" if lang == "en" else "en_US"}">',
+        f'<meta property="og:image:alt" content="{H.escape(title)}">',
+        '<meta property="og:locale" content="%s"><meta property="og:locale:alternate" content="%s">' % (('en_US', 'pl_PL') if lang == 'en' else ('pl_PL', 'en_US')),
         '<meta name="twitter:card" content="summary_large_image">',
         f'<meta name="twitter:title" content="{H.escape(title)}">',
         f'<meta name="twitter:description" content="{H.escape(desc)}">',
         f'<meta name="twitter:image" content="{SITE_URL}/{og_image}">',
-    ])
+        '<meta name="theme-color" content="#07131B">',
+        f'<link rel="icon" href="{root}{icon}" type="image/webp">',
+        f'<link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">',
+        f'<link rel="preload" href="{root}assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>',
+        f'<link rel="preload" href="{root}assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>',
+        extra,
+        *[f'<link rel="stylesheet" href="{root}assets/{c}">' for c in css],
+        ANALYTICS_JS,
+    ]
+    return '\n'.join(x for x in lines if x)
 
-def lang_switch(lang: str, other_url: str) -> str:
-    """Przełącznik EN/PL jako linki (osobne adresy); wybór zapisywany w localStorage dla gier."""
-    en = '<a href="%s" lang="en" aria-current="%s" data-set-lang="en">EN</a>' % (other_url if lang == 'pl' else '#', 'page' if lang == 'en' else 'false')
-    pl = '<a href="%s" lang="pl" aria-current="%s" data-set-lang="pl">PL</a>' % (other_url if lang == 'en' else '#', 'page' if lang == 'pl' else 'false')
-    return f'<div class="lang" role="group" aria-label="Language / Język">{en}<span class="sep" aria-hidden="true">/</span>{pl}</div>'
+def jsonld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '</script>'
+ORG = {'@type': 'Organization', 'name': 'Firewisp Studio', 'url': SITE_URL + '/', 'logo': SITE_URL + '/assets/icon-firewisp-512.webp', 'email': CFG['contact']}
 
-LANG_JS = '''<script>
-  // język strony = adres (/ = EN, /pl/ = PL); wybór zapisany dla gier; na "/" pierwsza wizyta z polską przeglądarką idzie do /pl/
-  (function(){ var L=document.documentElement.lang; try{ localStorage.setItem('fw-lang', L); }catch(e){}
-    document.querySelectorAll('[data-set-lang]').forEach(function(a){ a.addEventListener('click', function(){ try{ localStorage.setItem('fw-lang', a.dataset.setLang); sessionStorage.setItem('fw-lang-chosen','1'); }catch(e){} }); });
-  })();
-</script>'''
-REDIRECT_JS = '''<script>
-  (function(){ try{ if (location.search.indexOf('lang=')>=0 || sessionStorage.getItem('fw-lang-chosen')) return; var s=localStorage.getItem('fw-lang'); var pl = s ? s==='pl' : (navigator.language||'').toLowerCase().indexOf('pl')===0; if (pl) location.replace('pl/' + location.hash); }catch(e){} })();
-</script>'''
-# Analityka bez cookies: GoatCounter (konto Tomasza, nazwa 'firewisp'); count.js pomija localhost. Zmiana nazwy = tylko tutaj.
-GOATCOUNTER = 'https://firewisp.goatcounter.com/count'
-ANALYTICS_JS = f'<script data-goatcounter="{GOATCOUNTER}" async src="https://gc.zgo.at/count.js"></script>'
-HEAD_LANG_JS = '''<script>try{{localStorage.setItem('fw-lang','{lang}');}}catch(e){{}}</script>'''
+def fill(doc: str, parts: dict) -> str:
+    for k, v in parts.items():
+        tag = f'<!--@{k}-->'
+        if tag not in doc: raise SystemExit(f'brak znacznika {tag} w szablonie')
+        doc = doc.replace(tag, v)
+    left = re.findall(r'<!--@[\w-]+-->', doc)
+    if left: raise SystemExit(f'niewypełnione znaczniki: {left}')
+    return doc
+
+def page(master: str, lang: str, root: str, home: str, parts: dict) -> str:
+    """Szablon dwujęzyczny → strona w jednym języku: wycina drugi język, poprawia ścieżki, wstawia części.
+    W szablonie `~/coś/` znaczy „strona główna w bieżącym języku + coś/”."""
+    doc = rebase(strip_lang(master, lang), root)
+    doc = doc.replace('<html lang="en">', f'<html lang="{lang}">')
+    doc = doc.replace('href="~/privacy/"', 'href="%s%s"' % (home, 'privacy/' if lang == 'en' else 'prywatnosc/'))
+    doc = re.sub(r'href="~/([^"]*)"', lambda m: 'href="%s"' % P.href(home, m.group(1)), doc)
+    return fill(doc, parts)
+
+def write(rel: str, doc: str):
+    out = ROOT / rel; out.parent.mkdir(parents=True, exist_ok=True); out.write_text(doc, encoding='utf-8')
+
+def open_count_text(products, lang):
+    """Tekst nad nagłówkiem: liczba wynika z katalogu, nie jest wpisana ręcznie."""
+    n = P.count_open(products)
+    if lang == 'en':
+        return ('Testing is open · %d open beta%s' % (n, '' if n == 1 else 's')) if n else 'Sign up for upcoming tests'
+    if not n: return 'Trwają zapisy na kolejne testy'
+    word = 'otwarta beta' if n == 1 else ('otwarte bety' if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else 'otwartych bet')
+    return 'Trwają zapisy do testów · %d %s' % (n, word)
 
 # ───────────────────────── strona główna ─────────────────────────
-def build_index(master: str):
+def build_index(master: str, products):
     for lang in LANGS:
-        doc = strip_lang(master, lang)
-        depth = 0 if lang == 'en' else 1
-        prefix = '../' * depth
-        doc = rebase(doc, prefix)
-        doc = doc.replace('<html lang="en">', f'<html lang="{lang}">')
-        title = 'Firewisp Studio' if lang == 'en' else 'Firewisp Studio'
-        desc = ('Firewisp Studio — small games and useful apps, independently crafted in Poland. Play Sushi Rush and Bog Night free in your browser, test Skip and Saltfire on iPhone, get Pendulum, Kropla and Tare on the App Store.' if lang == 'en'
-                else 'Firewisp Studio — małe gry i przydatne aplikacje, tworzone niezależnie w Polsce. Zagraj w Sushi Rush i Bog Night w przeglądarce, testuj Skip i Saltfire na iPhonie, pobierz Pendulum, Kroplę i Tare z App Store.')
-        # stare meta OG/twitter/description z mastera → nowe
-        doc = re.sub(r'<meta name="description"[^>]*>\n', '', doc)
-        doc = re.sub(r'<meta (property="og:[^"]*"|name="twitter:[^"]*")[^>]*>(<meta property="og:image:height"[^>]*>)?\n?', '', doc)
-        head = f'<meta name="description" content="{H.escape(desc)}">\n' + seo_head('', 'pl/', lang, 'Firewisp Studio — Small games. Big personality.' if lang == 'en' else 'Firewisp Studio — Małe gry. Dużo charakteru.', desc, 'assets/og.jpg')
-        doc = doc.replace('<meta name="theme-color"', head + '\n<meta name="theme-color"', 1)
-        # przełącznik języka → linki
-        doc = re.sub(r'<div class="lang" role="group"[^>]*>.*?</div>', lang_switch(lang, '../' if lang == 'pl' else 'pl/'), doc, count=1, flags=re.S)
-        # stary skrypt języka (setLang/DESC) zostaje nieszkodliwy; dokładamy nasz
-        doc = doc.replace('<head>', '<head>\n' + ((REDIRECT_JS + '\n') if lang == 'en' else '') + HEAD_LANG_JS.format(lang=lang), 1)
-        doc = doc.replace('</head>', ANALYTICS_JS + '\n</head>', 1)
-        doc = doc.replace('</body>', LANG_JS + '\n</body>')
-        # nawigacja: Prywatność → nowe adresy
-        doc = doc.replace(f'href="{prefix}privacy.html"', f'href="{prefix}privacy/"' if lang == 'en' else 'href="prywatnosc/"')
-        out = ROOT / ('index.html' if lang == 'en' else 'pl/index.html')
-        out.parent.mkdir(parents=True, exist_ok=True); out.write_text(doc, encoding='utf-8')
-        print('index', lang, out.relative_to(ROOT))
+        root = '' if lang == 'en' else '../'; home = ''
+        title = 'Firewisp Studio — indie games and apps, open beta tests' if lang == 'en' else 'Firewisp Studio — niezależne gry i aplikacje, otwarte testy beta'
+        names = ', '.join(p['name'].split(':')[0] for p in products if P.open_betas(p))
+        desc = (f'Small indie games and useful apps from Poland. Play before launch: open iPhone betas of {names}. Or play in your browser with no install and no ads.' if lang == 'en'
+                else f'Małe niezależne gry i przydatne aplikacje z Polski. Zagraj przed premierą: otwarte bety na iPhone’a ({names}). Albo graj w przeglądarce, bez instalacji i bez reklam.')
+        ld = jsonld({'@context': 'https://schema.org', '@graph': [ORG, {'@type': 'WebSite', 'name': 'Firewisp Studio', 'url': SITE_URL + '/', 'inLanguage': ['en', 'pl']}]})
+        extra = f'<link rel="preload" href="{root}assets/hero-bg-dim-1280.webp" as="image" fetchpriority="high" imagesrcset="{root}assets/hero-bg-dim-768.webp 768w, {root}assets/hero-bg-dim-1280.webp 1280w, {root}assets/hero-bg-dim-1920.webp 1920w" imagesizes="100vw">\n' + ld
+        parts = {
+            'head': head(lang, root, title, desc, '', 'pl/', 'assets/og.jpg', extra=extra, redirect=(lang == 'en')),
+            'sprite': P.SPRITE,
+            'header': P.header(lang, home, root, '../' if lang == 'pl' else 'pl/', on_home=True, cta_href='beta/#join'),
+            'open-count': open_count_text(products, lang),
+            'carousel': P.carousel(products, lang, home, root),
+            'testing': P.testing_cards(products, lang, home, root, 'home_testing'),
+            'web': P.web_cards(products, lang, home, root),
+            'store': P.store_cards(products, lang, home, root),
+            'catalog': P.catalog(products, lang, home, root),
+            'upcoming': P.upcoming_cards(products, lang, home, root),
+            'form': P.form(products, lang, home, root, 'home'),
+            'footer': P.footer(products, lang, home, root, CFG['contact']),
+            'sticky': P.sticky(P.NAV[lang][4], 'beta/#join', P.ev('hero_beta_click', '', '', 'sticky')),
+            'scripts': P.scripts(CFG, lang, home, root, products),
+        }
+        write('index.html' if lang == 'en' else 'pl/index.html', page(master, lang, root, home, parts))
+        print('index', lang)
 
-# ───────────────────────── prywatność ─────────────────────────
-def build_privacy(master: str):
+# ───────────────────────── strona testerów ─────────────────────────
+def build_beta(master: str, products):
     for lang in LANGS:
-        doc = strip_lang(master, lang)
-        path_en, path_pl = 'privacy/', 'pl/prywatnosc/'
-        depth = 1 if lang == 'en' else 2
-        prefix = '../' * depth
-        doc = rebase(doc, prefix)
-        doc = doc.replace('<html lang="en">', f'<html lang="{lang}">')
-        title = 'Privacy — Firewisp Studio' if lang == 'en' else 'Prywatność — Firewisp Studio'
-        desc = 'Privacy notice for the Firewisp Studio website and beta list.' if lang == 'en' else 'Informacja o prywatności strony Firewisp Studio i listy beta.'
-        doc = re.sub(r'<title>[^<]*</title>', f'<title>{title}</title>', doc)
-        doc = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{H.escape(desc)}">', doc)
-        doc = doc.replace('<meta name="theme-color"', seo_head(path_en, path_pl, lang, title, desc, 'assets/og.jpg') + '\n<meta name="theme-color"', 1)
-        doc = re.sub(r'<div class="lang" role="group"[^>]*>.*?</div>', lang_switch(lang, '../pl/prywatnosc/' if lang == 'en' else '../../privacy/'), doc, count=1, flags=re.S)
-        # linki do strony głównej z poziomu języka
-        home = prefix if lang == 'en' else '../'
-        doc = doc.replace(f'href="{prefix}./"', f'href="{home}"').replace(f'href="{prefix}./#', f'href="{home}#')
-        doc = doc.replace('<head>', '<head>\n' + HEAD_LANG_JS.format(lang=lang), 1)
-        doc = doc.replace('</head>', ANALYTICS_JS + '\n</head>', 1)
-        doc = doc.replace('</body>', LANG_JS + '\n</body>')
-        out = ROOT / (path_en if lang == 'en' else path_pl) / 'index.html'
-        out.parent.mkdir(parents=True, exist_ok=True); out.write_text(doc, encoding='utf-8')
-        print('privacy', lang)
-    (ROOT / 'privacy.html').write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=privacy/"><link rel="canonical" href="%s/privacy/"><title>Privacy — Firewisp Studio</title><a href="privacy/">Privacy</a>' % SITE_URL, encoding='utf-8')
+        root = '../' if lang == 'en' else '../../'; home = '../'
+        title = 'Join the Firewisp crew — test games and apps before launch' if lang == 'en' else 'Dołącz do ekipy Firewisp — testuj gry i aplikacje przed premierą'
+        desc = ('Test new indie games and apps before launch. Free, no experience needed: open TestFlight betas on iPhone and Google Play tests on Android.' if lang == 'en'
+                else 'Testuj nowe gry i aplikacje przed premierą. Bezpłatnie i bez doświadczenia: otwarte bety w TestFlight na iPhone’a i testy w Google Play na Androida.')
+        faq = re.findall(r'<summary>(.*?)</summary>\s*<div class="a">(.*?)</div>', strip_lang(master, lang), flags=re.S)
+        clean = lambda x: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', x)).strip()
+        ld = jsonld({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+            {'@type': 'Question', 'name': clean(q), 'acceptedAnswer': {'@type': 'Answer', 'text': clean(a)}} for q, a in faq]})
+        parts = {
+            'head': head(lang, root, title, desc, 'beta/', 'pl/beta/', 'assets/og-beta.jpg' if lang == 'en' else 'assets/og-beta-pl.jpg', extra=ld),
+            'sprite': P.SPRITE,
+            'header': P.header(lang, home, root, '../pl/beta/' if lang == 'en' else '../../beta/', cta_href='#join'),
+            'open-count': open_count_text(products, lang),
+            'testing': P.testing_cards(products, lang, home, root, 'beta_page', video=False),
+            'form': P.form(products, lang, home, root, 'beta_page'),
+            'footer': P.footer(products, lang, home, root, CFG['contact']),
+            'sticky': P.sticky(P.NAV[lang][4], '#join', P.ev('hero_beta_click', '', '', 'sticky')),
+            'scripts': P.scripts(CFG, lang, home, root, products),
+        }
+        write('beta/index.html' if lang == 'en' else 'pl/beta/index.html', page(master, lang, root, home, parts))
+        print('beta', lang)
 
-# ───────────────────────── ankieta beta ─────────────────────────
-def build_feedback(master: str):
-    """feedback/ (EN) i pl/opinia/ (PL): strona z linku w mailu, noindex, poza sitemap."""
-    for lang in LANGS:
-        doc = strip_lang(master, lang)
-        path_en, path_pl = 'feedback/', 'pl/opinia/'
-        depth = 1 if lang == 'en' else 2
-        prefix = '../' * depth
-        doc = rebase(doc, prefix)
-        doc = doc.replace('<html lang="en">', f'<html lang="{lang}">')
-        title = 'Beta feedback — Firewisp Studio' if lang == 'en' else 'Opinia o becie — Firewisp Studio'
-        desc = 'A short survey for Firewisp Studio beta testers.' if lang == 'en' else 'Krótka ankieta dla testerów bety Firewisp Studio.'
-        doc = re.sub(r'<title>[^<]*</title>', f'<title>{title}</title>', doc)
-        doc = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{H.escape(desc)}">', doc)
-        doc = re.sub(r'<div class="lang" role="group"[^>]*>.*?</div>', lang_switch(lang, '../pl/opinia/' if lang == 'en' else '../../feedback/'), doc, count=1, flags=re.S)
-        home = prefix if lang == 'en' else '../'
-        doc = doc.replace(f'href="{prefix}./"', f'href="{home}"').replace(f'href="{prefix}./#', f'href="{home}#')
-        doc = doc.replace('<head>', '<head>\n' + HEAD_LANG_JS.format(lang=lang), 1)
-        doc = doc.replace('</head>', ANALYTICS_JS + '\n</head>', 1)
-        doc = doc.replace('</body>', LANG_JS + '\n</body>')
-        out = ROOT / (path_en if lang == 'en' else path_pl) / 'index.html'
-        out.parent.mkdir(parents=True, exist_ok=True); out.write_text(doc, encoding='utf-8')
-        print('feedback', lang)
+# ───────────────────────── prywatność, ankieta ─────────────────────────
+def build_doc(master: str, products, kind: str):
+    paths = {'privacy': ('privacy/', 'pl/prywatnosc/'), 'feedback': ('feedback/', 'pl/opinia/')}[kind]
+    titles = {'privacy': ('Privacy — Firewisp Studio', 'Prywatność — Firewisp Studio'), 'feedback': ('Beta feedback — Firewisp Studio', 'Opinia o becie — Firewisp Studio')}[kind]
+    descs = {'privacy': ('What the Firewisp Studio website and its tester list store, why, and how to have it deleted.', 'Co zapisuje strona Firewisp Studio i lista testerów, po co, i jak to usunąć.'),
+             'feedback': ('A short survey for Firewisp Studio beta testers.', 'Krótka ankieta dla testerów bety Firewisp Studio.')}[kind]
+    for i, lang in enumerate(LANGS):
+        root = '../' if lang == 'en' else '../../'; home = '../'
+        other = ('../' + paths[1]) if lang == 'en' else ('../../' + paths[0])
+        parts = {
+            'head': head(lang, root, titles[i], descs[i], paths[0], paths[1], 'assets/og.jpg', noindex=(kind == 'feedback')),
+            'sprite': P.SPRITE,
+            'header': P.header(lang, home, root, other),
+            'footer': P.footer(products, lang, home, root, CFG['contact']),
+            'scripts': P.scripts(CFG, lang, home, root, products if kind == 'feedback' else None),
+        }
+        write(paths[i] + 'index.html', page(master, lang, root, home, parts))
+    if kind == 'privacy':
+        write('privacy.html', '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=privacy/"><link rel="canonical" href="%s/privacy/"><title>Privacy — Firewisp Studio</title><a href="privacy/">Privacy</a>' % SITE_URL)
+    print(kind)
 
 # ───────────────────────── strony produktów ─────────────────────────
-def t(d: dict, lang: str) -> str:
-    v = d.get(lang) if isinstance(d, dict) else d
-    return v if v is not None else d.get('en', '')
+PX = {
+ 'en': dict(crumb='← Firewisp Studio', gallery='See it in action', feats='What you do', avail='Platforms and availability', test='Testing', more='More from the studio',
+            press='Press kit', press_d='Icon, screenshots and a short description, in one zip.', dl='Download', trailer='Game trailer', all='All beta tests',
+            policy='Privacy policy of the app', policy_web='Privacy (browser version)'),
+ 'pl': dict(crumb='← Firewisp Studio', gallery='Zobacz w akcji', feats='Co tu robisz', avail='Platformy i dostępność', test='Testy', more='Więcej ze studia',
+            press='Materiały prasowe', press_d='Ikona, zrzuty i krótki opis w jednym zipie.', dl='Pobierz', trailer='Zwiastun gry', all='Wszystkie testy beta',
+            policy='Polityka prywatności aplikacji', policy_web='Prywatność (wersja w przeglądarce)'),
+}
 
-def product_html(p: dict, lang: str, products: list[dict]) -> str:
-    depth = 1 if lang == 'en' else 2
-    pre = '../' * depth
-    home = pre if lang == 'en' else '../'          # strona główna w tym języku
-    other = f'../pl/{p["slug"]}/' if lang == 'en' else f'../../{p["slug"]}/'
-    path_en, path_pl = f'{p["slug"]}/', f'pl/{p["slug"]}/'
-    L = lambda k: t(p[k], lang) if k in p else ''
-    name = p['name']; title = f'{name} — Firewisp Studio'
-    desc = L('tagline')
-    tags = ''.join(f'<span class="tag {c}">{t(txt, lang)}</span>' for c, txt in p['status'])
-    shots = ''.join(f'<figure class="shot"><img src="{pre}{s["src"]}" width="{s["w"]}" height="{s["h"]}" alt="{H.escape(t(s["alt"], lang))}" loading="lazy" decoding="async"></figure>' for s in p['shots'])
+def test_block(p, lang, home):
+    """Sekcja testów na stronie produktu: tekst wynika ze statusu platformy."""
+    L = lang == 'pl'; r = P.recruiting(p); name = H.escape(p['name'].split(':')[0]); T = P.TXT[lang]; out = []; s_ = p['slug']
+    for k, s in r:
+        pn = P.pname(k, lang); lim = P.plat(p, k).get('limit')
+        if s == 'open_beta' and k == 'ios':
+            txt = (f'Beta {name} na iPhone’a jest otwarta. Zainstaluj darmową aplikację TestFlight od Apple, otwórz zaproszenie na iPhonie i wybierz „Zainstaluj”. Zakupy w becie są testowe, nic nie płacisz.' if L
+                   else f'The {name} beta for iPhone is open. Install Apple’s free TestFlight app, open the invitation on your iPhone and tap “Install”. Purchases in the beta are test transactions; you are not charged.')
+            if lim: txt += (f' Limit bety: {lim} testerów.' if L else f' Beta limit: {lim} testers.')
+            a = dict(label=T['join'], href=P.join_url(p, k), ev=P.ev('testflight_click', s_, k, 'product_test'), ext=True)
+        elif s == 'open_beta':
+            txt = f'Test {name} na Androida jest otwarty w Google Play.' if L else f'The {name} Android test is open on Google Play.'
+            a = dict(label=T['join'], href=P.join_url(p, k), ev=P.ev('google_play_click', s_, k, 'product_test'), ext=True)
+        elif s == 'closed_beta':
+            g = k == 'android'
+            txt = ((f'{name} na {pn}a jest w teście zamkniętym. Zostaw adres' + (' swojego konta Google' if g else '') + ', a dopiszę Cię do listy testerów i wyślę link.') if L
+                   else (f'{name} for {pn} is in a closed test. Leave the e-mail' + (' of your Google account' if g else '') + ' and I’ll add you to the tester list and send the link.'))
+            a = dict(label=T['signup'], href=P.signup_href(home, s_, k), ev=P.ev('beta_cta_click', s_, k, 'product_test'))
+        else:
+            txt = (f'Test {name} na {pn}a ruszy wkrótce. Zostaw adres, a dostaniesz zaproszenie, gdy tylko będzie gotowy.' if L
+                   else f'The {name} test for {pn} starts soon. Leave your e-mail and you’ll get an invitation as soon as it’s ready.')
+            a = dict(label=T['notify'], href=P.signup_href(home, s_, k), ev=P.ev('beta_cta_click', s_, k, 'product_test'))
+        out.append(f'<div class="tblock"><p>{txt}</p>{P.btn(a, primary=(s == "open_beta"), small=True)}</div>')
+    if not out: return ''
+    if any(k == 'ios' and s == 'open_beta' for k, s in r):
+        fb = 'Uwagi wysyłasz prosto z TestFlight (zrzut ekranu → „Wyślij opinię o wersji beta”) albo mailem na ' if L else 'Send feedback straight from TestFlight (take a screenshot → “Share Beta Feedback”) or by e-mail to '
+    else:
+        fb = 'Uwagi możesz wysłać mailem na ' if L else 'You can send feedback by e-mail to '
+    c = CFG['contact']
+    out.append(f'<p class="meta-note">{fb}<a class="link" href="mailto:{c}">{c}</a>. <a class="link" href="{home}beta/">{PX[lang]["all"]}</a></p>')
+    return ''.join(out)
+
+def avail_rows(p, lang, home, root):
+    """Wiersz na każdą platformę: status i właściwy przycisk."""
+    T = P.TXT[lang]; rows = []; slug = p['slug']
+    for k in P.PLATS:
+        s = P.st(p, k)
+        if not s: continue
+        cls, label = P.status_label(p, k, lang)
+        if s == 'open_beta': a = dict(label=T['join'], href=P.join_url(p, k), ev=P.ev('testflight_click' if k == 'ios' else 'google_play_click', slug, k, 'product_avail'), ext=True)
+        elif s == 'released': a = dict(label='App Store' if k == 'ios' else 'Google Play', href=P.store_url(p, k), ev=P.ev('app_store_click' if k == 'ios' else 'google_play_click', slug, k, 'product_avail'), ext=True)
+        elif k == 'web': a = dict(label=T['proto'] if s == 'prototype' else (T['play_now'] if p['type'] == 'game' else T['open_web']), href=root + P.plat(p, k)['url'], ev=P.ev('web_game_click', slug, 'web', 'product_avail'))
+        elif s == 'closed_beta': a = dict(label=T['signup'], href=P.signup_href(home, slug, k), ev=P.ev('beta_cta_click', slug, k, 'product_avail'))
+        elif s == 'soon': a = dict(label=T['notify'], href=P.signup_href(home, slug, k), ev=P.ev('beta_cta_click', slug, k, 'product_avail'))
+        else: a = dict(label=T['notify'], href=P.signup_href(home, slug, k, 'launch'), ev=P.ev('launch_cta_click', slug, k, 'product_avail'))
+        rows.append(f'<div class="fact arow"><dt>{P.pname(k, lang)}</dt><dd><span class="tag {cls}">{label.split(": ")[-1]}</span>{P.link(a)}</dd></div>')
+    return ''.join(rows)
+
+def product_html(p: dict, lang: str, products: list) -> str:
+    root = '../' if lang == 'en' else '../../'; home = '../'
+    slug = p['slug']; name = p['name']; X = PX[lang]
+    other = f'../pl/{slug}/' if lang == 'en' else f'../../{slug}/'
+    path_en, path_pl = f'{slug}/', f'pl/{slug}/'
+    og = 'assets/og/%s%s.jpg' % (slug, '' if lang == 'en' else '-pl')
+    title = f'{name} — {t(p["genre"], lang)} · Firewisp Studio'
+    desc = t(p['tagline'], lang) + ' ' + P.badge(p, lang)[1] + '.'
+    acts = P.actions(p, lang, home, root, 'product_hero'); la = P.launch_action(p, lang, home, 'product_hero')
+    hero_btns = ''.join(P.btn(a, primary=(i == 0)) for i, a in enumerate(acts[:2]))
+    extra_links = ''.join(P.link(a) for a in acts[2:3]) + (P.link(la) if la and len(acts) < 3 else '')
+    note = t(p['note'], lang) if p.get('note') else ''
+    shots = ''.join('<figure class="shot"><img src="%s%s" width="%s" height="%s" alt="%s" loading="lazy" decoding="async"></figure>' % (root, s['src'], s['w'], s['h'], H.escape(t(s['alt'], lang))) for s in p['shots'])
     feats = ''.join(f'<li><strong>{t(f["t"], lang)}</strong><span>{t(f["d"], lang)}</span></li>' for f in p['features'])
     facts = ''.join(f'<div class="fact"><dt>{t(f["k"], lang)}</dt><dd>{t(f["v"], lang)}</dd></div>' for f in p['facts'])
-    ctas = []
-    for c in p['cta']:
-        href = c['href']
-        if href.startswith('play/') or href.startswith('assets/'): href = pre + href
-        elif href == '#beta': href = home + '#beta'
-        cls = 'btn btn-primary' if c.get('primary') else 'btn'
-        ctas.append(f'<a class="{cls}" href="{href}">{t(c["label"], lang)} <svg class="ico arrow"><use href="#i-arrow"/></svg></a>')
-    cta_html = ''.join(ctas)
-    beta_note = L('beta_note')
     policy = p.get('privacy')
-    policy_html = (f'<a class="link" href="{policy}">{"Privacy policy of the app" if lang == "en" else "Polityka prywatności aplikacji"}</a>' if policy
-                   else f'<a class="link" href="{home}{"privacy/" if lang == "en" else "prywatnosc/"}">{"Privacy (browser version)" if lang == "en" else "Prywatność (wersja w przeglądarce)"}</a>')
-    press_zip = f'{pre}press/{p["slug"]}-press-kit.zip'
-    others = [q for q in products if q['slug'] != p['slug']]
-    other_cards = ''.join(f'<a class="mini" href="{home}{q["slug"]}/" style="--c: {q["color"]}"><img src="{pre}{q["icon"]}" width="44" height="44" alt=""><span><b>{q["name"]}</b><small>{t(q["kind"], lang)}</small></span></a>' for q in others)
-    nav = {'en': ('Games', 'Apps', 'About', 'Beta'), 'pl': ('Gry', 'Aplikacje', 'O studiu', 'Beta')}[lang]
-    labels = {'en': ('Screens', 'What you do', 'Facts', 'Press kit', 'Icon, screenshots and a short description, in one zip.', 'Download', 'More from the studio', 'Join the beta', '← Firewisp Studio', 'Skip to content'),
-              'pl': ('Ekrany', 'Co tu robisz', 'Fakty', 'Materiały prasowe', 'Ikona, zrzuty i krótki opis w jednym zipie.', 'Pobierz', 'Więcej ze studia', 'Zapisz się na betę', '← Firewisp Studio', 'Przejdź do treści')}[lang]
-    hero_art = f'<img src="{pre}{p["hero"]}" width="{p["hero_w"]}" height="{p["hero_h"]}" alt="" fetchpriority="high" decoding="async">'
-    tr = p.get('trailer')
-    if tr:
-        # zwiastun zamiast zrzutu: rusza wyciszony, dźwięk włącza się z paska odtwarzacza
-        tr_label = 'Game trailer' if lang == 'en' else 'Zwiastun gry'
-        hero_art = (f'<video src="{pre}{t(tr["src"], lang)}" poster="{pre}{tr["poster"]}" width="{tr["w"]}" height="{tr["h"]}" '
-                    f'autoplay muted loop playsinline controls preload="metadata" aria-label="{tr_label}"></video>')
-    smart_banner = f'\n<meta name="apple-itunes-app" content="app-id={p["app_store_id"]}">' if p.get('app_store_id') else ''
-    return f'''<!doctype html>
-<html lang="{lang}">
-<head>
-<meta charset="utf-8">
-{HEAD_LANG_JS.format(lang=lang)}
-<meta name="viewport" content="width=device-width, initial-scale=1">{smart_banner}
-<title>{H.escape(title)}</title>
-<meta name="description" content="{H.escape(desc)}">
-{seo_head(path_en, path_pl, lang, title, desc, f'assets/og/{p["slug"]}.jpg')}
-<meta name="theme-color" content="#07131B">
-<link rel="icon" href="{pre}{p["icon"]}" type="image/webp">
-<link rel="apple-touch-icon" href="{pre}assets/apple-touch-icon.png">
-<link rel="preload" href="{pre}assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{pre}assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{pre}assets/site.css">
-<link rel="stylesheet" href="{pre}assets/product.css">
-{ANALYTICS_JS}
-</head>
-<body class="product" style="--c: {p["color"]}">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></symbol><symbol id="i-down" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v11M5 9l5 5 5-5M4 17h12"/></symbol></svg>
-<a class="skip" href="#main">{labels[9]}</a>
-<header class="site-header">
-  <div class="container header-row">
-    <a class="brand" href="{home}" aria-label="Firewisp Studio"><img src="{pre}assets/icon-firewisp.webp" alt="" width="30" height="30"><span>Firewisp <i>Studio</i></span></a>
-    <nav class="nav" id="nav" aria-label="Main">
-      <a href="{home}#games">{nav[0]}</a><a href="{home}#games">{nav[1]}</a><a href="{home}#about">{nav[2]}</a><a href="{home}#beta">{nav[3]}</a>
-    </nav>
-    <div class="header-actions">{lang_switch(lang, other)}<button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="sr-only">Menu</span><svg class="bars" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg><svg class="x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button></div>
-  </div>
-</header>
-<main id="main">
-  <section class="p-hero container">
-    <div class="p-copy">
-      <a class="crumb" href="{home}">{labels[8]}</a>
-      <div class="status">{tags}</div>
-      <h1>{H.escape(name)}</h1>
-      <p class="lead">{L('tagline')}</p>
-      <p class="desc">{L('intro')}</p>
-      <div class="cta">{cta_html}</div>
-      {f'<p class="meta-note">{beta_note}</p>' if beta_note else ''}
-    </div>
-    <div class="p-art">{hero_art}</div>
-  </section>
-  <section class="section container">
-    <div class="section-head"><div class="title"><h2>{labels[0]}</h2></div></div>
-    <div class="shots {'shots-wide' if p.get('landscape') else ''}">{shots}</div>
-  </section>
-  <section class="section container p-grid">
-    <div>
-      <div class="section-head"><div class="title"><h2>{labels[1]}</h2></div></div>
-      <ul class="feats">{feats}</ul>
-    </div>
-    <aside>
-      <div class="section-head"><div class="title"><h2>{labels[2]}</h2></div></div>
-      <dl class="facts">{facts}</dl>
-      <p class="meta-note">{policy_html}</p>
-      <div class="press">
-        <h3>{labels[3]}</h3>
-        <p class="desc">{labels[4]}</p>
-        <a class="btn btn-sm" href="{press_zip}" download><svg class="ico"><use href="#i-down"/></svg> {labels[5]} (zip)</a>
-      </div>
-    </aside>
-  </section>
-  <section class="section container">
-    <div class="section-head"><div class="title"><h2>{labels[6]}</h2></div><a class="view-all" href="{home}#beta">{labels[7]} <svg class="ico"><use href="#i-arrow"/></svg></a></div>
-    <div class="minis">{other_cards}</div>
-  </section>
-</main>
-<footer class="site-footer">
-  <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
-    <span>© 2026 Firewisp Studio · Tomasz Matusiak</span>
-    <span><a href="{home}">{labels[8]}</a> · <a href="{home}{'privacy/' if lang == 'en' else 'prywatnosc/'}">{'Privacy' if lang == 'en' else 'Prywatność'}</a> · <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a></span>
-  </div>
-</footer>
-{LANG_JS}
-<script>
-  const menuBtn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
-  menuBtn.addEventListener('click', () => {{ const open = nav.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', String(open)); }});
-  const header = document.querySelector('.site-header'); const onScroll = () => header.classList.toggle('scrolled', scrollY > 8); addEventListener('scroll', onScroll, {{ passive: true }}); onScroll();
-</script>
-</body>
-</html>
-'''
+    policy_html = ('<a class="link" href="%s" rel="noopener">%s</a>' % (policy, X['policy']) if policy
+                   else '<a class="link" href="%s%s">%s</a>' % (home, 'privacy/' if lang == 'en' else 'prywatnosc/', X['policy_web']))
+    others = ''.join('<a class="mini" href="%s%s/" style="--c: %s"><img src="%s%s" width="44" height="44" alt="" loading="lazy" decoding="async"><span><b>%s</b><small>%s</small></span></a>'
+                     % (home, q['slug'], q['color'], root, q['icon'], H.escape(q['name']), P.kind(q, lang)) for q in products if q['slug'] != slug)
+    hero_art = '<img src="%s%s" width="%s" height="%s" alt="" fetchpriority="high" decoding="async">' % (root, p['hero'], p['hero_w'], p['hero_h'])
+    tr = p.get('trailer'); lp = p.get('loop'); gallery_video = ''
+    if tr:    # zwiastun w miejscu zrzutu: ładuje się i rusza (wyciszony) dopiero w kadrze, dźwięk z paska odtwarzacza
+        hero_art = ('<video class="loop" src="%s%s" poster="%s%s" width="%s" height="%s" muted loop playsinline controls preload="none" aria-label="%s"></video>'
+                    % (root, t(tr['src'], lang), root, tr['poster'], tr['w'], tr['h'], X['trailer']))
+    elif lp:  # krótka pętla prawdziwej rozgrywki jako pierwszy kafel galerii
+        gallery_video = ('<figure class="shot shot-video"><video class="loop" muted loop playsinline preload="none" poster="%s%s" width="%s" height="%s" aria-label="%s">'
+                         '<source src="%s%s" type="video/webm"><source src="%s%s" type="video/mp4"></video></figure>'
+                         % (root, lp['poster'], lp['w'], lp['h'], H.escape(t(lp['label'], lang)), root, lp['webm'], root, lp['mp4']))
+    tb = test_block(p, lang, home)
+    os_ = [{'ios': 'iOS', 'android': 'Android', 'web': 'Web'}[k] for k in P.PLATS if P.st(p, k) and P.st(p, k) != 'planned']
+    ld = {'@context': 'https://schema.org', '@type': 'VideoGame' if p['type'] == 'game' else 'MobileApplication', 'name': name, 'description': t(p['tagline'], lang),
+          'url': '%s/%s' % (SITE_URL, path_en if lang == 'en' else path_pl), 'image': f'{SITE_URL}/{og}',
+          'operatingSystem': ', '.join(os_), 'applicationCategory': 'GameApplication' if p['type'] == 'game' else 'UtilitiesApplication', 'inLanguage': lang,
+          'author': ORG, 'publisher': ORG}
+    if p['type'] == 'game': ld['gamePlatform'] = os_; ld['genre'] = t(p['genre'], 'en')
+    urls = [P.store_url(p, k) for k in P.released(p)]
+    if urls: ld['installUrl'] = urls[0]
+    smart = ('<meta name="apple-itunes-app" content="app-id=%s">\n' % p['app_store_id']) if p.get('app_store_id') else ''
+    hd = head(lang, root, title, desc, path_en, path_pl, og, icon=p['icon'], css=('site.css', 'product.css'), extra=smart + jsonld(ld))
+    first = acts[0]
+    body = [
+        '<!doctype html>', f'<html lang="{lang}">', '<head>', hd, '</head>',
+        f'<body class="product" style="--c: {p["color"]}">', P.SPRITE, P.header(lang, home, root, other), '<main id="main">',
+        '  <section class="p-hero container">', '    <div class="p-copy">',
+        f'      <a class="crumb" href="{home}">{X["crumb"]}</a>',
+        f'      <div class="status">{P.status_tags(p, lang)}</div>',
+        f'      <h1>{H.escape(name)}</h1>',
+        f'      <p class="lead">{t(p["tagline"], lang)}</p>',
+        f'      <div class="cta" id="p-cta">{hero_btns}</div>',
+        f'      <p class="cta-links">{extra_links}</p>' if extra_links else '',
+        f'      <p class="desc">{t(p["intro"], lang)}</p>',
+        f'      <p class="meta-note">{note}</p>' if note else '',
+        '    </div>', f'    <div class="p-art">{hero_art}</div>', '  </section>',
+        '  <section class="section container" id="gallery">',
+        f'    <div class="section-head"><div class="title"><h2>{X["gallery"]}</h2></div></div>',
+        '    <div class="shots%s">%s%s</div>' % (' shots-wide' if p.get('landscape') else '', gallery_video, shots), '  </section>',
+        '  <section class="section container p-grid">', '    <div>',
+        f'      <div class="section-head"><div class="title"><h2>{X["feats"]}</h2></div></div>',
+        f'      <ul class="feats">{feats}</ul>', '    </div>', '    <aside>',
+        f'      <div class="section-head"><div class="title"><h2>{X["avail"]}</h2></div></div>',
+        f'      <dl class="facts">{avail_rows(p, lang, home, root)}{facts}</dl>',
+        f'      <p class="meta-note">{policy_html}</p>',
+        f'      <div class="tbox" id="test"><h3>{X["test"]}</h3>{tb}</div>' if tb else '',
+        '      <div class="press">', f'        <h3>{X["press"]}</h3>', f'        <p class="desc">{X["press_d"]}</p>',
+        '        <a class="btn btn-sm" href="%spress/%s-press-kit.zip" download%s><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg> %s (zip)</a>' % (root, slug, P.ev('press_click', slug), X['dl']),
+        '      </div>', '    </aside>', '  </section>',
+        '  <section class="section container">',
+        '    <div class="section-head"><div class="title"><h2>%s</h2></div><a class="view-all" href="%sbeta/">%s <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>' % (X['more'], home, X['all']),
+        f'    <div class="minis">{others}</div>', '  </section>', '</main>',
+        P.footer(products, lang, home, root, CFG['contact']),
+        P.sticky(first['label'], first['href'], first['ev'].replace('product_hero', 'sticky'), stop='#p-cta'),
+        P.scripts(CFG, lang, home, root), '</body>', '</html>', '']
+    return '\n'.join(x for x in body if x is not None and x != '') + '\n'
 
-def build_products(products: list[dict]):
+def build_products(products: list):
     for p in products:
         for lang in LANGS:
-            out = ROOT / (f'{p["slug"]}/index.html' if lang == 'en' else f'pl/{p["slug"]}/index.html')
-            out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(product_html(p, lang, products), encoding='utf-8')
+            write(f'{p["slug"]}/index.html' if lang == 'en' else f'pl/{p["slug"]}/index.html', product_html(p, lang, products))
         print('product', p['slug'])
 
-# ───────────────────────── OG, press kit, sitemap, 404 ─────────────────────────
-def build_og(products: list[dict]):
-    from PIL import Image, ImageDraw, ImageFont
-    (ROOT / 'assets/og').mkdir(parents=True, exist_ok=True)
-    try:
-        f_title = ImageFont.truetype('/System/Library/Fonts/Supplemental/Georgia Bold.ttf', 74)
-        f_small = ImageFont.truetype('/System/Library/Fonts/Supplemental/Georgia.ttf', 30)
-        f_tag = ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold.ttf', 26)
-    except Exception:
-        f_title = f_small = f_tag = ImageFont.load_default()
-    for p in products:
-        im = Image.new('RGB', (1200, 630)); d = ImageDraw.Draw(im)
-        for y in range(630):
-            k = y / 629; d.line([(0, y), (1200, y)], fill=(int(7 + 4 * k), int(19 + 8 * k), int(27 + 9 * k)))
-        art = Image.open(ROOT / p['og_art']).convert('RGBA')
-        ah = 520; art = art.resize((round(art.width * ah / art.height), ah), Image.LANCZOS)
-        if art.width > 560: art = art.crop(((art.width - 560) // 2, 0, (art.width - 560) // 2 + 560, ah))
-        mask = Image.new('L', art.size, 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, art.width - 1, art.height - 1), 36, fill=255)
-        im.paste(art, (1200 - art.width - 60, 55), mask)
-        # tytuł: łamanie do szerokości 560 px, mniejszy font dla długich nazw
-        name = p['name']; ft = f_title
-        if d.textlength(name, font=ft) > 560:
-            try: ft = ImageFont.truetype('/System/Library/Fonts/Supplemental/Georgia Bold.ttf', 58)
-            except Exception: pass
-        tl, cur = [], ''
-        for w in name.split():
-            cand = (cur + ' ' + w).strip()
-            if d.textlength(cand, font=ft) > 560 and cur: tl.append(cur); cur = w
-            else: cur = cand
-        if cur: tl.append(cur)
-        ty = 150 - (len(tl) - 1) * 34
-        for i, ln in enumerate(tl[:2]): d.text((70, ty + i * (ft.size + 8)), ln, font=ft, fill=(245, 241, 233))
-        tag_y = ty + len(tl[:2]) * (ft.size + 8) + 24
-        tag = t(p['tagline'], 'en')
-        # zawijanie tagline do ~26 znaków/linia
-        words, lines, cur = tag.split(), [], ''
-        for w in words:
-            if len(cur) + len(w) + 1 > 30 and cur: lines.append(cur); cur = w
-            else: cur = (cur + ' ' + w).strip()
-        if cur: lines.append(cur)
-        for i, ln in enumerate(lines[:3]): d.text((70, tag_y + i * 40), ln, font=f_small, fill=(170, 188, 197))
-        d.text((70, 540), 'FIREWISP STUDIO', font=f_tag, fill=(255, 173, 101))
-        im.save(ROOT / 'assets/og' / f'{p["slug"]}.jpg', 'JPEG', quality=86, optimize=True)
-    print('og images', len(products))
-
-def build_press(products: list[dict]):
-    (ROOT / 'press').mkdir(exist_ok=True)
-    for p in products:
-        buf = io.BytesIO()
-        with zipfile.ZipFile(buf, 'w', zipfile.ZIP_DEFLATED) as z:
-            z.write(ROOT / p['icon'], f'{p["slug"]}/icon.webp')
-            for i, s in enumerate(p['shots'], 1): z.write(ROOT / s['src'], f'{p["slug"]}/screenshot-{i}.webp')
-            z.write(ROOT / p['hero'], f'{p["slug"]}/key-art.webp')
-            txt = (f'{p["name"]} — Firewisp Studio\n\nEN: {t(p["tagline"], "en")}\n{t(p["intro"], "en")}\n\nPL: {t(p["tagline"], "pl")}\n{t(p["intro"], "pl")}\n\n'
-                   f'Page: {SITE_URL}/{p["slug"]}/\nContact: hello@firewispstudio.com\n')
-            z.writestr(f'{p["slug"]}/README.txt', txt)
-        (ROOT / 'press' / f'{p["slug"]}-press-kit.zip').write_bytes(buf.getvalue())
-    print('press kits', len(products))
-
-def build_sitemap(products: list[dict]):
-    urls = ['', 'pl/', 'privacy/', 'pl/prywatnosc/'] + [f'{p["slug"]}/' for p in products] + [f'pl/{p["slug"]}/' for p in products] + ['play/sushi-rush/', 'play/bog-night/', 'play/turniej/', 'play/pendulum/']
+# ───────────────────────── sitemap, 404 ─────────────────────────
+def build_sitemap(products: list):
+    pairs = [('', 'pl/'), ('beta/', 'pl/beta/'), ('privacy/', 'pl/prywatnosc/')] + [(f'{p["slug"]}/', f'pl/{p["slug"]}/') for p in products]
+    plays = [P.plat(p, 'web')['url'] for p in products if P.web(p)]
     today = __import__('datetime').date.today().isoformat()
-    body = '\n'.join(f'  <url><loc>{SITE_URL}/{u}</loc><lastmod>{today}</lastmod></url>' for u in urls)
-    (ROOT / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n', encoding='utf-8')
-    (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /tools/\nDisallow: /lab/\nDisallow: /feedback/\nDisallow: /pl/opinia/\nSitemap: {SITE_URL}/sitemap.xml\n', encoding='utf-8')
-    print('sitemap', len(urls), 'urls')
+    rows = []
+    for en, pl in pairs:
+        alt = (f'<xhtml:link rel="alternate" hreflang="en" href="{SITE_URL}/{en}"/><xhtml:link rel="alternate" hreflang="pl" href="{SITE_URL}/{pl}"/>'
+               f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE_URL}/{en}"/>')
+        for u in (en, pl): rows.append(f'  <url><loc>{SITE_URL}/{u}</loc><lastmod>{today}</lastmod>{alt}</url>')
+    rows += [f'  <url><loc>{SITE_URL}/{u}</loc><lastmod>{today}</lastmod></url>' for u in plays]
+    write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(rows) + '\n</urlset>\n')
+    write('robots.txt', f'User-agent: *\nAllow: /\nDisallow: /src/\nDisallow: /tools/\nDisallow: /lab/\nDisallow: /docs/\nDisallow: /feedback/\nDisallow: /pl/opinia/\nSitemap: {SITE_URL}/sitemap.xml\n')
+    print('sitemap', len(rows), 'urls')
 
 def build_404():
-    doc = f'''<!doctype html>
+    doc = '''<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Not found — Firewisp Studio</title><meta name="robots" content="noindex">
-<link rel="stylesheet" href="/firewisp-studio/assets/site.css"><link rel="stylesheet" href="/firewisp-studio/assets/product.css">{ANALYTICS_JS}</head>
+<link rel="icon" href="/assets/icon-firewisp.webp" type="image/webp"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/product.css">ANALYTICS</head>
 <body class="product">
 <main id="main" class="container nf">
-  <p class="meta" data-l="en">404</p><p class="meta" data-l="pl">404</p>
+  <p class="meta">404</p>
   <h1 data-l="en">That page wandered off into the bog.</h1><h1 data-l="pl">Ta strona odeszła w bagno.</h1>
   <p class="lead" data-l="en">The address doesn't exist, or the game moved. Try one of these.</p><p class="lead" data-l="pl">Taki adres nie istnieje albo gra się przeprowadziła. Spróbuj jednego z tych.</p>
-  <div class="cta">
-    <a class="btn btn-primary" href="/firewisp-studio/"><span data-l="en">Studio home</span><span data-l="pl">Strona studia</span></a>
-    <a class="btn" href="/firewisp-studio/play/sushi-rush/">Sushi Rush</a><a class="btn" href="/firewisp-studio/play/bog-night/">Bog Night</a><a class="btn" href="/firewisp-studio/#beta">Beta</a>
-  </div>
+  <div class="cta" data-l="en"><a class="btn btn-primary" href="/">Studio home</a><a class="btn" href="/beta/">Beta tests</a><a class="btn" href="/play/sushi-rush/">Sushi Rush</a><a class="btn" href="/play/bog-night/">Bog Night</a></div>
+  <div class="cta" data-l="pl"><a class="btn btn-primary" href="/pl/">Strona studia</a><a class="btn" href="/pl/beta/">Testy beta</a><a class="btn" href="/play/sushi-rush/">Sushi Rush</a><a class="btn" href="/play/bog-night/">Bog Night</a></div>
 </main>
-<script>var pl=(navigator.language||'').toLowerCase().indexOf('pl')===0;try{{var s=localStorage.getItem('fw-lang');if(s)pl=(s==='pl');}}catch(e){{}}document.documentElement.lang=pl?'pl':'en';document.querySelectorAll('[data-l]').forEach(function(el){{el.toggleAttribute('data-l-active',el.dataset.l===(pl?'pl':'en'));}});</script>
-</body></html>'''
-    (ROOT / '404.html').write_text(doc, encoding='utf-8'); print('404')
+<script>var inPl=location.pathname.indexOf('/pl/')===0,pl=inPl||(navigator.language||'').toLowerCase().indexOf('pl')===0;try{var s=localStorage.getItem('fw-lang');if(s&&!inPl)pl=(s==='pl');}catch(e){}document.documentElement.lang=pl?'pl':'en';document.querySelectorAll('[data-l]').forEach(function(el){el.toggleAttribute('data-l-active',el.dataset.l===(pl?'pl':'en'));});</script>
+</body></html>'''.replace('ANALYTICS', ANALYTICS_JS)
+    write('404.html', doc); print('404')
 
-# ───────────────────────── zliczanie kliknięć (GoatCounter, bez cookies) ─────────────────────────
-TESTFLIGHT_SLUGS = {'V8ehNnvF': 'sushi-rush', '8UKEWkCj': 'skip', 'dnSJ4ZAz': 'saltfire', '6S5ADs3W': 'bog-night'}
-CLICK_RE = re.compile(r'<a (?![^>]*data-goatcounter-click)([^>]*?)href="([^"]+)"')
-def tag_clicks(products: list[dict]):
-    """Dopisuje data-goatcounter-click do linków do sklepu, bety i gier w przeglądarce.
-    count.js sam wiąże takie atrybuty; zdarzenie ma nazwę np. appstore-kropla, testflight-skip, play-sushi-rush."""
-    store = {p['app_store_id']: p['slug'] for p in products if p.get('app_store_id')}
+# ───────────────────────── kontrola katalogu i linków ─────────────────────────
+STATUSES = ('released', 'open_beta', 'closed_beta', 'soon', 'dev', 'planned')
+def validate(products):
+    """Zatrzymuje budowanie, gdy status nie ma wymaganego adresu albo brakuje pliku."""
+    errs = []
     for p in products:
-        for c in p['cta']:
-            m = re.search(r'apps\.apple\.com/app/id(\d+)', c['href'])
-            if m: store.setdefault(m.group(1), p['slug'])
-    def name(href: str):
-        m = re.search(r'testflight\.apple\.com/join/(\w+)', href)
-        if m: return 'testflight-' + TESTFLIGHT_SLUGS.get(m.group(1), m.group(1))
-        m = re.search(r'apps\.apple\.com/app/id(\d+)', href)
-        if m: return 'appstore-' + store.get(m.group(1), m.group(1))
-        m = re.search(r'(?:^|/)play/([a-z0-9-]+)/$', href)
-        if m: return 'play-' + m.group(1)
-        m = re.search(r'press/([a-z0-9-]+)-press-kit\.zip$', href)
-        if m: return 'press-' + m.group(1)
-        return None
-    def one(m):
-        n = name(m.group(2))
-        return m.group(0) if not n else f'<a data-goatcounter-click="{n}" {m.group(1)}href="{m.group(2)}"'
-    pages = [ROOT / 'index.html', ROOT / 'pl/index.html'] + [ROOT / d / 'index.html' for p in products for d in (p['slug'], f'pl/{p["slug"]}')]
-    total = 0
-    for f in pages:
-        doc = f.read_text(encoding='utf-8'); new, k = CLICK_RE.subn(one, doc)
-        total += new.count('data-goatcounter-click') ; f.write_text(new, encoding='utf-8')
-    print('click events on', total, 'links')
+        for k in P.PLATS:
+            s = P.st(p, k); d = P.plat(p, k)
+            if not s: continue
+            if k == 'web':
+                if s not in ('live', 'prototype'): errs.append(f'{p["slug"]}.web: nieznany status {s}')
+                if not (ROOT / d.get('url', '_') / 'index.html').exists(): errs.append(f'{p["slug"]}.web: brak {d.get("url")}')
+                continue
+            if s not in STATUSES: errs.append(f'{p["slug"]}.{k}: nieznany status {s}')
+            if s == 'open_beta' and not P.join_url(p, k): errs.append(f'{p["slug"]}.{k}: open_beta bez adresu testflight/play')
+            if s == 'released' and not P.store_url(p, k): errs.append(f'{p["slug"]}.{k}: released bez adresu app_store/play')
+        files = [p['icon'], p['thumb']['src'], p['hero'], p['og_art']] + [s['src'] for s in p['shots']] + ([p['card']] if p.get('card') else [])
+        for f in files:
+            if not (ROOT / f).exists(): errs.append(f'{p["slug"]}: brak pliku {f}')
+    if errs: raise SystemExit('Błędy w src/products.json:\n  ' + '\n  '.join(errs))
+
+def check_links(products):
+    """Każdy lokalny href/src musi wskazywać istniejący plik; strony PL nie mogą prowadzić do angielskich stron (poza przełącznikiem języka)."""
+    pages = ['index.html', 'pl/index.html', 'beta/index.html', 'pl/beta/index.html', 'privacy/index.html', 'pl/prywatnosc/index.html', 'feedback/index.html', 'pl/opinia/index.html']
+    pages += [f'{d}{p["slug"]}/index.html' for p in products for d in ('', 'pl/')]
+    bad = []; n = 0
+    for rel in pages:
+        doc = (ROOT / rel).read_text(encoding='utf-8'); base = (ROOT / rel).parent
+        for m in re.finditer(r'<(\w+)\b([^>]*?)\b(href|src|poster)="([^"]+)"([^>]*)>', doc):
+            tagname, before, attr, u, after = m.groups()
+            if u.startswith(('http', 'mailto:', '#', 'data:', '//')): continue
+            path = u.split('#')[0].split('?')[0]
+            if not path: continue
+            n += 1
+            target = (base / path).resolve()
+            if target.is_dir(): target = target / 'index.html'
+            if not target.exists(): bad.append(f'{rel}: nie istnieje {u}'); continue
+            if rel.startswith('pl/') and tagname == 'a' and 'data-set-lang' not in before + after:
+                relt = target.relative_to(ROOT).as_posix()
+                if relt.endswith('.html') and not relt.startswith(('pl/', 'play/')): bad.append(f'{rel}: link do wersji EN → {u}')
+    if bad: raise SystemExit('Złe linki:\n  ' + '\n  '.join(bad))
+    print('links ok:', n, 'links on', len(pages), 'pages')
+
+def build_play_data(products):
+    """assets/products.js: stan testów dla skryptu zaproszenia na stronach gier (assets/play-cta.js)."""
+    out = {}
+    for p in products:
+        if not P.web(p): continue
+        d = {'n': p['name'].split(':')[0]}
+        for k in ('ios', 'android'):
+            s = P.st(p, k)
+            if not s: continue
+            d[k] = {'s': s}
+            u = P.join_url(p, k) if s == 'open_beta' else (P.store_url(p, k) if s == 'released' else None)
+            if u: d[k]['url'] = u
+        out[p['slug']] = d
+    (ROOT / 'assets/products.js').write_text('/* generowane przez tools/build_site.py z src/products.json */\nwindow.FW_PRODUCTS = ' + json.dumps(out, ensure_ascii=False) + ';\n', encoding='utf-8')
+    tag = 'assets/play-cta.js'
+    for p in products:
+        if not P.web(p): continue
+        f = ROOT / P.web(p)['url'] / 'index.html'
+        if tag not in f.read_text(encoding='utf-8'): sys.exit(f'{f}: brak skryptu {tag} (dodaj znacznik przed </body>)')
+    print('play data', len(out))
 
 def main():
     products = json.loads((ROOT / 'src/products.json').read_text(encoding='utf-8'))
-    build_index((ROOT / 'src/index.html').read_text(encoding='utf-8'))
-    build_privacy((ROOT / 'src/privacy.html').read_text(encoding='utf-8'))
-    build_feedback((ROOT / 'src/feedback.html').read_text(encoding='utf-8'))
+    validate(products)
+    src = lambda n: (ROOT / 'src' / n).read_text(encoding='utf-8')
+    build_index(src('index.html'), products)
+    build_beta(src('beta.html'), products)
+    build_doc(src('privacy.html'), products, 'privacy')
+    build_doc(src('feedback.html'), products, 'feedback')
     build_products(products)
     build_og(products)
     build_press(products)
     build_sitemap(products)
     build_404()
-    tag_clicks(products)
+    build_play_data(products)
+    check_links(products)
 
 if __name__ == '__main__':
     main()

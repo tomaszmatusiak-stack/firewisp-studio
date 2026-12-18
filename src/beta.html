@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!--@head-->
+</head>
+<body class="beta-page">
+<!--@sprite-->
+<!--@header-->
+
+<main id="main">
+  <!-- 1. hero -->
+  <section class="b-hero container">
+    <div class="b-copy">
+      <a class="pill-live" href="#tests"><i aria-hidden="true"></i><!--@open-count--></a>
+      <h1 data-l="en">Join the <em>Firewisp crew</em></h1>
+      <h1 data-l="pl">Dołącz do <em>ekipy Firewisp</em></h1>
+      <p class="lead" data-l="en">Test new games and apps before launch. Your opinion can change the next version.</p>
+      <p class="lead" data-l="pl">Testuj nowe gry i aplikacje przed premierą. Twoja opinia może zmienić kolejną wersję.</p>
+      <div class="hero-cta" id="hero-cta">
+        <a class="btn btn-primary" href="#join" data-ev="hero_beta_click" data-place="beta_hero"><svg class="ico" aria-hidden="true"><use href="#i-flame"/></svg><span data-l="en">Become a tester</span><span data-l="pl">Zostań testerem</span> <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-secondary" href="#tests"><span data-l="en">See open tests</span><span data-l="pl">Zobacz otwarte testy</span></a>
+      </div>
+      <ul class="hero-facts">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-gift"/></svg><span data-l="en">Free</span><span data-l="pl">Bezpłatnie</span></li>
+        <li><svg class="ico teal" aria-hidden="true"><use href="#i-lock"/></svg><span data-l="en">No account</span><span data-l="pl">Bez konta</span></li>
+        <li><svg class="ico cream" aria-hidden="true"><use href="#i-leaf"/></svg><span data-l="en">No ads</span><span data-l="pl">Bez reklam</span></li>
+      </ul>
+    </div>
+    <img class="b-mascot" src="assets/icon-firewisp-512.webp" width="512" height="512" alt="" fetchpriority="high" decoding="async">
+  </section>
+
+  <!-- 2. aktualnie dostępne testy -->
+  <section class="section container" id="tests">
+    <div class="section-head">
+      <div class="title">
+        <h2 data-l="en">Tests you can join</h2><h2 data-l="pl">Aktualnie dostępne testy</h2>
+        <span class="meta" data-l="en">Open betas start right away</span><span class="meta" data-l="pl">Otwarte bety startują od razu</span>
+      </div>
+    </div>
+    <div class="grid-3 playable testing">
+      <!--@testing-->
+    </div>
+  </section>
+
+  <!-- 3. wybór platformy + 4. formularz -->
+  <section class="section container" id="join">
+    <div class="beta">
+      <div>
+        <span class="meta" data-l="en">Tester crew</span><span class="meta" data-l="pl">Ekipa testerów</span>
+        <h2 id="jf-title" data-l="en">Join the Firewisp crew</h2><h2 id="jf-title" data-l="pl">Dołącz do ekipy Firewisp</h2>
+        <p class="muted" id="jf-lead" data-l="en">Leave your e-mail and I'll send an invitation whenever a test opens for your phone. To leave the list, just reply.</p>
+        <p class="muted" id="jf-lead" data-l="pl">Zostaw adres, a wyślę zaproszenie, gdy ruszy test na Twój telefon. Żeby się wypisać, wystarczy odpisać.</p>
+        <div class="choice" id="jf-choice" role="group" aria-label="Phone">
+          <button type="button" data-choice="ios"><svg class="ico" aria-hidden="true"><use href="#i-apple"/></svg>iPhone</button>
+          <button type="button" data-choice="android"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Android</button>
+          <button type="button" data-choice="both"><span data-l="en">Both</span><span data-l="pl">Obie</span></button>
+        </div>
+        <!--@form-->
+      </div>
+      <ul class="benefits">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-l="en">Early access to new products</span><span data-l="pl">Wcześniejszy dostęp do nowych produktów</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-l="en">You can suggest features</span><span data-l="pl">Możesz proponować funkcje</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-l="en">Direct contact with the developer</span><span data-l="pl">Bezpośredni kontakt z twórcą</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-l="en">You pick the products that interest you</span><span data-l="pl">Wybierasz produkty, które Cię interesują</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-l="en">No obligation to take part in every test</span><span data-l="pl">Brak obowiązku udziału w każdym teście</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. jak to działa -->
+  <section class="section container" id="how">
+    <div class="section-head">
+      <div class="title">
+        <h2 data-l="en">How it works</h2><h2 data-l="pl">Jak to działa</h2>
+        <span class="meta" data-l="en">Four steps</span><span class="meta" data-l="pl">Cztery kroki</span>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b data-l="en">Pick a game or an app</b><b data-l="pl">Wybierz grę lub aplikację</b><span data-l="en">Only the ones you like.</span><span data-l="pl">Tylko te, które Ci się podobają.</span></li>
+      <li><b data-l="en">Join the test or sign up for an invitation</b><b data-l="pl">Dołącz do testów lub zapisz się na zaproszenie</b><span data-l="en">Open betas start from a TestFlight link. For the rest, leave your e-mail.</span><span data-l="pl">Otwarte bety startują z linku TestFlight. Przy pozostałych zostawiasz adres.</span></li>
+      <li><b data-l="en">Install the test build</b><b data-l="pl">Zainstaluj wersję testową</b><span data-l="en">TestFlight on iPhone, Google Play on Android.</span><span data-l="pl">TestFlight na iPhonie, Google Play na Androidzie.</span></li>
+      <li><b data-l="en">Use it and share your opinion</b><b data-l="pl">Korzystaj i podziel się opinią</b><span data-l="en">One sentence is enough.</span><span data-l="pl">Wystarczy jedno zdanie.</span></li>
+    </ol>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="section container" id="faq">
+    <div class="section-head">
+      <div class="title"><h2 data-l="en">Questions</h2><h2 data-l="pl">Pytania</h2></div>
+    </div>
+    <div class="faq" data-l="en">
+      <details><summary>Is testing free?</summary><div class="a"><p>Yes. Joining is free and so are the test builds. In TestFlight betas in-app purchases are test transactions: nothing is charged.</p></div></details>
+      <details><summary>Do I need any experience?</summary><div class="a"><p>No. Play or use the app the way you normally would. The most useful notes are the simple ones: what confused you, what annoyed you, where you stopped.</p></div></details>
+      <details><summary>How does TestFlight work?</summary><div class="a"><p>TestFlight is Apple's free app for test versions. Install it from the App Store, open the invitation link on your iPhone, tap "Accept" and then "Install". Updates arrive through TestFlight. A test build stops working after 90 days unless a newer one comes out.</p></div></details>
+      <details><summary>How do I join on Android?</summary><div class="a"><p>Android tests run through Google Play. Sign up with the e-mail of your Google account; when a test opens I add that address to the tester list and send you a link that turns the test on in Google Play. From there the app installs and updates like any other.</p></div></details>
+      <details><summary>How do I send feedback?</summary><div class="a"><p>In a TestFlight build, take a screenshot and choose "Share Beta Feedback", or open the app's page in TestFlight and tap "Send Beta Feedback". On any platform you can simply write to <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a>. I read everything.</p></div></details>
+      <details><summary>Do I have to test every app?</summary><div class="a"><p>No. Pick the ones you like in the form, or ignore an invitation that doesn't interest you. There are no quotas and no deadlines.</p></div></details>
+      <details><summary>How do I unsubscribe?</summary><div class="a"><p>Reply to any of my e-mails or write to <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a> and I'll delete your record. To leave a TestFlight beta, open the app's page in TestFlight and tap "Stop Testing".</p></div></details>
+    </div>
+    <div class="faq" data-l="pl">
+      <details><summary>Czy testowanie jest bezpłatne?</summary><div class="a"><p>Tak. Dołączenie jest bezpłatne, wersje testowe też. W betach w TestFlight zakupy w aplikacji są transakcjami testowymi: nic nie jest pobierane.</p></div></details>
+      <details><summary>Czy muszę mieć doświadczenie?</summary><div class="a"><p>Nie. Graj albo korzystaj z aplikacji tak jak zwykle. Najbardziej przydają się proste uwagi: co było niejasne, co irytowało, w którym miejscu odpuściłeś.</p></div></details>
+      <details><summary>Jak działa TestFlight?</summary><div class="a"><p>TestFlight to darmowa aplikacja Apple do wersji testowych. Instalujesz ją z App Store, otwierasz link z zaproszeniem na iPhonie, wybierasz „Akceptuj”, a potem „Zainstaluj”. Aktualizacje przychodzą przez TestFlight. Wersja testowa przestaje działać po 90 dniach, chyba że wyjdzie nowsza.</p></div></details>
+      <details><summary>Jak dołączyć na Androidzie?</summary><div class="a"><p>Testy na Androida idą przez Google Play. Zapisz się adresem swojego konta Google; gdy test ruszy, dopisuję ten adres do listy testerów i wysyłam link, który włącza test w Google Play. Dalej aplikacja instaluje się i aktualizuje jak każda inna.</p></div></details>
+      <details><summary>Jak przesłać opinię?</summary><div class="a"><p>W wersji z TestFlight zrób zrzut ekranu i wybierz „Wyślij opinię o wersji beta” albo otwórz stronę aplikacji w TestFlight i wybierz „Wyślij opinię”. Na każdej platformie możesz też po prostu napisać na <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a>. Czytam wszystko.</p></div></details>
+      <details><summary>Czy muszę testować wszystkie aplikacje?</summary><div class="a"><p>Nie. W formularzu wybierasz te, które Ci się podobają, a zaproszenie, które Cię nie interesuje, możesz zignorować. Nie ma limitów ani terminów.</p></div></details>
+      <details><summary>Jak mogę się wypisać?</summary><div class="a"><p>Odpowiedz na dowolny mój mail albo napisz na <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a>, a usunę Twój wpis. Żeby wyjść z bety w TestFlight, otwórz stronę aplikacji w TestFlight i wybierz „Zakończ testowanie”.</p></div></details>
+    </div>
+  </section>
+
+  <!-- 8. o studiu i prywatność -->
+  <section class="section container" id="about">
+    <div class="about-mini">
+      <div>
+        <h2 data-l="en">Who is behind this</h2><h2 data-l="pl">Kto za tym stoi</h2>
+        <p class="muted" data-l="en">Firewisp Studio is one person in Poland: Tomasz. I make games and apps without ads, without ad networks and without selling data. Being small means your note can land in the next build.</p>
+        <p class="muted" data-l="pl">Firewisp Studio to jedna osoba z Polski: Tomasz. Robię gry i aplikacje bez reklam, bez sieci reklamowych i bez handlu danymi. Mała skala oznacza, że Twoja uwaga może trafić do następnej wersji.</p>
+      </div>
+      <div>
+        <h3 data-l="en">Your e-mail</h3><h3 data-l="pl">Twój adres</h3>
+        <p class="muted" data-l="en">I use it only to send test invitations and, if you ask for it, a note when something launches. A few e-mails a year. <a class="link" href="~/privacy/">Privacy notice</a></p>
+        <p class="muted" data-l="pl">Służy tylko do wysyłania zaproszeń do testów i, jeśli o to poprosisz, informacji o premierze. Kilka maili w roku. <a class="link" href="~/privacy/">Informacja o prywatności</a></p>
+        <p><a class="btn btn-sm" href="~/"><span data-l="en">About the studio and all products</span><span data-l="pl">O studiu i wszystkie produkty</span> <svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!--@footer-->
+<!--@sticky-->
+<!--@scripts-->
+</body>
+</html>

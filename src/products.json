@@ -1,1559 +1,1556 @@
 [
-  {
-    "slug": "sushi-rush",
-    "name": "Sushi Rush: Merge Kitchen",
-    "color": "#FF6B4A",
-    "icon": "assets/icon-sushi-rush.webp",
-    "hero": "assets/card-sushi.webp",
-    "hero_w": 720,
-    "hero_h": 960,
-    "og_art": "assets/card-sushi.webp",
-    "kind": {
-      "en": "Merge game · browser",
-      "pl": "Gra merge · przeglądarka"
-    },
-    "status": [
-      [
-        "live",
-        {
-          "en": "Playable in the browser",
-          "pl": "Grywalna w przeglądarce"
-        }
-      ],
-      [
-        "live",
-        {
-          "en": "iPhone beta open on TestFlight",
-          "pl": "Beta na iPhone'a otwarta w TestFlight"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "Merge dishes, keep hungry customers happy and open sushi bars across Japan.",
-      "pl": "Łącz dania, karm głodnych klientów i otwieraj kolejne bary sushi w Japonii."
-    },
-    "intro": {
-      "en": "Drag two matching dishes together to make a better one, serve customers before they lose patience, and spend what you earn on new restaurants from Tokyo to Osaka. 76 levels in three worlds, combos and boosters. No ads, no energy timers. In the browser your progress is saved on your device.",
-      "pl": "Przeciągasz dwa takie same dania, żeby zrobić lepsze, podajesz je, zanim klientom skończy się cierpliwość, a za zarobione monety otwierasz kolejne lokale od Tokio po Osakę. 76 poziomów w trzech światach, combo i boostery. Bez reklam, bez liczników energii. W przeglądarce postęp zapisuje się na Twoim urządzeniu."
-    },
-    "cta": [
-      {
-        "label": {
-          "en": "Play now in the browser",
-          "pl": "Graj teraz w przeglądarce"
-        },
-        "href": "play/sushi-rush/",
-        "primary": true
-      },
-      {
-        "label": {
-          "en": "Join the iPhone beta (TestFlight)",
-          "pl": "Dołącz do bety na iPhone'a (TestFlight)"
-        },
-        "href": "https://testflight.apple.com/join/V8ehNnvF"
-      }
-    ],
-    "beta_note": {
-      "en": "The iPhone beta is the newer build: 104 levels in four restaurants, from Tokyo to Okinawa. It has 50 places and needs Apple's free TestFlight app.",
-      "pl": "Beta na iPhone'a to nowsza wersja: 104 poziomy w czterech restauracjach, od Tokio po Okinawę. Ma 50 miejsc i wymaga darmowej aplikacji TestFlight od Apple."
-    },
-    "shots": [
-      {
-        "src": "assets/shot-sushi-menu.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Main menu with the sushi bar and daily special",
-          "pl": "Menu główne z barem sushi i specjalnością dnia"
-        }
-      },
-      {
-        "src": "assets/shot-sushi-play.webp",
-        "w": 720,
-        "h": 1360,
-        "alt": {
-          "en": "The board: merging dishes during a level",
-          "pl": "Plansza: łączenie dań w trakcie poziomu"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "Merge on a free board",
-          "pl": "Merge na wolnej planszy"
-        },
-        "d": {
-          "en": "Dishes sit anywhere on the counter; two of a kind become one better dish. No grid, no rows to clear.",
-          "pl": "Dania leżą gdziekolwiek na ladzie; dwa takie same dają jedno lepsze. Bez siatki i bez czyszczenia rzędów."
-        }
-      },
-      {
-        "t": {
-          "en": "Customers with patience",
-          "pl": "Klienci z cierpliwością"
-        },
-        "d": {
-          "en": "Each order has a timer and a mood. Serve in time for tips and combos; let it run out and the customer leaves.",
-          "pl": "Każde zamówienie ma czas i humor. Podaj na czas, a dostaniesz napiwek i combo; przeciągnij, a klient wyjdzie."
-        }
-      },
-      {
-        "t": {
-          "en": "Three worlds, 76 levels",
-          "pl": "Trzy światy, 76 poziomów"
-        },
-        "d": {
-          "en": "Tokyo, Kyoto and Osaka, each with its own decor, dishes and generators. Coins open new restaurants on the map.",
-          "pl": "Tokio, Kioto i Osaka, każde z własnym wystrojem, daniami i generatorami. Za monety otwierasz kolejne lokale na mapie."
-        }
-      },
-      {
-        "t": {
-          "en": "Fair by design",
-          "pl": "Uczciwa z założenia"
-        },
-        "d": {
-          "en": "No ads and no energy. Optional gem packs exist, but every level can be finished without them.",
-          "pl": "Bez reklam i bez energii. Są opcjonalne pakiety klejnotów, ale każdy poziom da się przejść bez nich."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "Browser now · iPhone beta on TestFlight · Android later",
-          "pl": "Przeglądarka teraz · beta na iPhone'a w TestFlight · Android później"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "Free; optional gem packs",
-          "pl": "Darmowa; opcjonalne pakiety klejnotów"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "English, Polish",
-          "pl": "polski, angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "Flutter, all art and sounds made in-house",
-          "pl": "Flutter, cała grafika i dźwięki własne"
-        }
-      }
-    ]
+ {
+  "slug": "sushi-rush",
+  "name": "Sushi Rush: Merge Kitchen",
+  "type": "game",
+  "featured": true,
+  "color": "#FF6B4A",
+  "genre": {
+   "en": "Merge game",
+   "pl": "Gra merge"
   },
-  {
-    "slug": "bog-night",
-    "name": "Bog Night",
-    "color": "#40B5AA",
-    "icon": "assets/icon-firewisp.webp",
-    "hero": "assets/card-bog.webp",
-    "hero_w": 720,
-    "hero_h": 960,
-    "og_art": "assets/card-bog.webp",
-    "landscape": true,
-    "kind": {
-      "en": "Lane defense · browser",
-      "pl": "Obrona torów · przeglądarka"
-    },
-    "status": [
-      [
-        "live",
-        {
-          "en": "Playable in the browser",
-          "pl": "Grywalna w przeglądarce"
-        }
-      ],
-      [
-        "soon",
-        {
-          "en": "iPhone beta waiting for Apple's review",
-          "pl": "Beta na iPhone'a czeka na recenzję Apple"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "Keep the hut standing until sunrise.",
-      "pl": "Dotrwaj z chatą do świtu."
-    },
-    "intro": {
-      "en": "Creatures from Polish folklore — strzyga, utopiec, will-o'-the-wisps, a werewolf — walk the boardwalks toward your hut every night. You hold them off with torches, salt, a rowan bow and, when it gets bad, a powder keg. Three worlds, 36 nights, bosses that change form halfway through. A landscape game: best on a laptop or with the phone turned sideways.",
-      "pl": "Co noc po kładkach idą w stronę chaty stwory z polskich bagien: strzygi, utopce, ogniki, wilkołak. Odganiasz je pochodnią, solą, jarzębinowym łukiem, a jak jest źle, beczułką prochu. Trzy światy, 36 nocy, bossowie, którzy w połowie walki zmieniają postać. Gra pozioma: najlepiej na laptopie albo z telefonem obróconym bokiem."
-    },
-    "cta": [
-      {
-        "label": {
-          "en": "Play now in the browser",
-          "pl": "Graj teraz w przeglądarce"
-        },
-        "href": "play/bog-night/",
-        "primary": true
-      },
-      {
-        "label": {
-          "en": "iPhone beta: join the list",
-          "pl": "Beta na iPhone'a: zapisz się"
-        },
-        "href": "#beta"
-      }
-    ],
-    "shots": [
-      {
-        "src": "assets/shot-bog-menu.webp",
-        "w": 1280,
-        "h": 720,
-        "alt": {
-          "en": "Main menu: the hut on the bog at night",
-          "pl": "Menu główne: chata na bagnie nocą"
-        }
-      },
-      {
-        "src": "assets/shot-bog-night.webp",
-        "w": 1280,
-        "h": 720,
-        "alt": {
-          "en": "A wave of creatures crossing the boardwalk",
-          "pl": "Fala stworów na kładce"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "Tap the weapon, tap the lane",
-          "pl": "Stuknij broń, stuknij kładkę"
-        },
-        "d": {
-          "en": "One hand, no joystick. Each weapon has a type the creatures are weak to; switching at the right moment is the whole skill.",
-          "pl": "Jedna ręka, bez joysticka. Każda broń ma typ, na który stwory są słabe; przełączenie w porę to cała sztuka."
-        }
-      },
-      {
-        "t": {
-          "en": "Slavic bestiary",
-          "pl": "Słowiański bestiariusz"
-        },
-        "d": {
-          "en": "Fifteen creatures with their own habits, and bosses with three phases that change what works against them.",
-          "pl": "Piętnaście stworów z własnymi nawykami i bossowie z trzema fazami, w których działa coś innego."
-        }
-      },
-      {
-        "t": {
-          "en": "Day and night",
-          "pl": "Dzień i noc"
-        },
-        "d": {
-          "en": "By day you repair, upgrade the homestead and pick herbs; by night you hold the door. Three regions, twelve nights each.",
-          "pl": "W dzień naprawiasz, ulepszasz zagrodę i zbierasz zioła; nocą trzymasz drzwi. Trzy krainy po dwanaście nocy."
-        }
-      },
-      {
-        "t": {
-          "en": "Hand-painted",
-          "pl": "Ręcznie malowane"
-        },
-        "d": {
-          "en": "Backgrounds, creatures and the hut are painted art, with music and sounds synthesized for the game.",
-          "pl": "Tła, stwory i chata to malowana grafika, a muzyka i dźwięki są syntetyzowane dla gry."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "Browser now · iPhone beta in Apple's review",
-          "pl": "Przeglądarka teraz · beta na iPhone'a w recenzji Apple"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "Free in the browser",
-          "pl": "Darmowa w przeglądarce"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "English, Polish (as „Noc na Błotach”)",
-          "pl": "polski („Noc na Błotach”), angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "TypeScript, Phaser 3, Capacitor",
-          "pl": "TypeScript, Phaser 3, Capacitor"
-        }
-      }
-    ]
+  "tagline": {
+   "en": "Merge dishes, keep hungry customers happy and open sushi bars across Japan.",
+   "pl": "Łącz dania, karm głodnych klientów i otwieraj kolejne bary sushi w Japonii."
   },
-  {
-    "slug": "skip",
-    "name": "Skip: Lake Mayhem",
-    "color": "#A78BFA",
-    "icon": "assets/icon-skip.webp",
-    "hero": "assets/card-skip.webp",
-    "hero_w": 720,
-    "hero_h": 960,
-    "og_art": "assets/card-skip.webp",
-    "landscape": true,
-    "kind": {
-      "en": "Physics puzzle · iPhone beta",
-      "pl": "Łamigłówka fizyczna · beta na iPhone'a"
-    },
-    "status": [
-      [
-        "live",
-        {
-          "en": "Open beta on TestFlight",
-          "pl": "Otwarta beta w TestFlight"
-        }
-      ],
-      [
-        "soon",
-        {
-          "en": "App Store next",
-          "pl": "Potem App Store"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "Skip stones across the lake and topple the creatures' towers.",
-      "pl": "Puszczaj kaczki po jeziorze i burz wieże stworków."
-    },
-    "intro": {
-      "en": "The lake creatures have stolen the Lake Pearls, and you get them back one flat stone at a time. Drag to aim, let go to throw: skim the stone low and every skip charges it up. Clip a stilt, cut a rope, knock a boulder loose and watch the whole village go for a swim. 45 hand-built levels in three worlds, three kings, a daily lake. The first world is free, one purchase unlocks the rest, no ads.",
-      "pl": "Stworki z jeziora ukradły Perły Jeziora, a Ty odzyskujesz je płaskim kamieniem puszczanym po wodzie. Przeciągasz, żeby wycelować, puszczasz, żeby rzucić: nisko rzucony kamień odbija się od tafli i z każdym odbiciem się ładuje. Podcinasz pal, przecinasz linę, strącasz głaz i patrzysz, jak cała osada idzie popływać. 45 ręcznie zrobionych poziomów w trzech krainach, trzech królów, Jezioro dnia. Pierwsza kraina jest za darmo, jeden zakup odblokowuje resztę, bez reklam."
-    },
-    "cta": [
-      {
-        "label": {
-          "en": "Join the iPhone beta (TestFlight)",
-          "pl": "Dołącz do bety na iPhone'a (TestFlight)"
-        },
-        "href": "https://testflight.apple.com/join/8UKEWkCj",
-        "primary": true
-      },
-      {
-        "label": {
-          "en": "Tell me when it launches",
-          "pl": "Daj znać o premierze"
-        },
-        "href": "#beta"
-      }
-    ],
-    "beta_note": {
-      "en": "The beta has 50 places. You need Apple's free TestFlight app; purchases in the beta are test purchases, nothing is charged.",
-      "pl": "Beta ma 50 miejsc. Potrzebna jest darmowa aplikacja TestFlight od Apple; zakupy w becie są testowe, nic nie płacisz."
-    },
-    "privacy": "https://tomaszmatusiak-stack.github.io/legal/skip/privacy-policy.html",
-    "shots": [
-      {
-        "src": "assets/shot-skip-aim.webp",
-        "w": 1280,
-        "h": 600,
-        "alt": {
-          "en": "Aiming a throw at a lakeside castle",
-          "pl": "Celowanie w zamek nad jeziorem"
-        }
-      },
-      {
-        "src": "assets/shot-skip-chain.webp",
-        "w": 1280,
-        "h": 600,
-        "alt": {
-          "en": "A chain reaction brings a tower down",
-          "pl": "Reakcja łańcuchowa wali wieżę"
-        }
-      },
-      {
-        "src": "assets/shot-skip-king.webp",
-        "w": 1280,
-        "h": 600,
-        "alt": {
-          "en": "The Shell King on his platform",
-          "pl": "Król Skorup na swojej platformie"
-        }
-      },
-      {
-        "src": "assets/shot-skip-ice.webp",
-        "w": 1280,
-        "h": 600,
-        "alt": {
-          "en": "Moonfrost Lake under the northern lights",
-          "pl": "Księżycowe Jezioro pod zorzą"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "Skip, don't lob",
-          "pl": "Rzuć nisko, nie wysoko"
-        },
-        "d": {
-          "en": "A low throw skips across the water and charges up; a fully charged stone smashes through stone and armour.",
-          "pl": "Nisko rzucony kamień odbija się od wody i ładuje; w pełni naładowany przebija kamień i pancerz."
-        }
-      },
-      {
-        "t": {
-          "en": "Real physics",
-          "pl": "Prawdziwa fizyka"
-        },
-        "d": {
-          "en": "Towers topple, stilts snap, rafts sink, puffballs burst and ice cracks.",
-          "pl": "Wieże się przewracają, pale pękają, tratwy toną, purchawki wybuchają, lód się kruszy."
-        }
-      },
-      {
-        "t": {
-          "en": "Six kinds of stones",
-          "pl": "Sześć rodzajów kamieni"
-        },
-        "d": {
-          "en": "Tap while the stone flies: hop, dive, split in three or blow up.",
-          "pl": "Stuknij, gdy kamień leci: podskok, nurkowanie, rozdzielenie na trzy albo wybuch."
-        }
-      },
-      {
-        "t": {
-          "en": "Three worlds, three kings",
-          "pl": "Trzy krainy, trzech królów"
-        },
-        "d": {
-          "en": "Sunset Shore, the Reedworks and Moonfrost Lake, each with its own trick and a king who takes two hits.",
-          "pl": "Brzeg Zachodu, Trzcinowe Zakłady i Księżycowe Jezioro, każda z własnym pomysłem i królem na dwa trafienia."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "iPhone (TestFlight beta)",
-          "pl": "iPhone (beta w TestFlight)"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "First world free; one purchase for the full game",
-          "pl": "Pierwsza kraina za darmo; jeden zakup za pełną grę"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "English, Polish",
-          "pl": "polski, angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "Godot 4",
-          "pl": "Godot 4"
-        }
-      }
-    ]
+  "short": {
+   "en": "Merge matching dishes, serve customers before they lose patience and open sushi bars from Tokyo to Osaka. No ads, no energy timers.",
+   "pl": "Łącz takie same dania, obsługuj klientów, zanim stracą cierpliwość, i otwieraj bary sushi od Tokio po Osakę. Bez reklam, bez liczników energii."
   },
-  {
-    "slug": "saltfire",
-    "name": "Saltfire",
-    "color": "#E9A23B",
-    "icon": "assets/icon-saltfire.webp",
-    "hero": "assets/card-saltfire.webp",
-    "hero_w": 720,
-    "hero_h": 960,
-    "og_art": "assets/card-saltfire.webp",
-    "landscape": true,
-    "kind": {
-      "en": "Castaway strategy · iPhone beta",
-      "pl": "Strategia o rozbitkach · beta na iPhone'a"
-    },
-    "status": [
-      [
-        "live",
-        {
-          "en": "Open beta on TestFlight",
-          "pl": "Otwarta beta w TestFlight"
-        }
-      ],
-      [
-        "soon",
-        {
-          "en": "App Store next",
-          "pl": "Potem App Store"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "Five castaways, one island, and choices that change it for good.",
-      "pl": "Pięcioro rozbitków, jedna wyspa i decyzje, które zmieniają ją na zawsze."
-    },
-    "intro": {
-      "en": "A storm, a wreck and five survivors on an unknown shore. Light a fire and raise a roof before the first night, send people to gather, fish and hunt, and push into an island still hidden under fog. Dam the waterfall into a lake or leave the valley wild, keep the boars out of the stores at night, then build a raft, light a signal fire or decide to stay. Free to start, one purchase opens the whole island, no ads.",
-      "pl": "Sztorm, wrak i pięcioro rozbitków na nieznanym brzegu. Przed pierwszą nocą trzeba rozpalić ognisko i postawić dach, potem zbieranie, łowienie, polowanie i wyprawy w głąb wyspy, którą wciąż zakrywa mgła. Spiętrzasz wodospad w jezioro albo zostawiasz dolinę dziką, nocą bronisz zapasów przed dzikami, a na końcu budujesz tratwę, rozpalasz ogień sygnałowy albo zostajesz. Start za darmo, jeden zakup otwiera całą wyspę, bez reklam."
-    },
-    "cta": [
-      {
-        "label": {
-          "en": "Join the iPhone beta (TestFlight)",
-          "pl": "Dołącz do bety na iPhone'a (TestFlight)"
-        },
-        "href": "https://testflight.apple.com/join/dnSJ4ZAz",
-        "primary": true
-      },
-      {
-        "label": {
-          "en": "Tell me when it launches",
-          "pl": "Daj znać o premierze"
-        },
-        "href": "#beta"
-      }
-    ],
-    "beta_note": {
-      "en": "The beta has 50 places. You need Apple's free TestFlight app; purchases in the beta are test purchases, nothing is charged.",
-      "pl": "Beta ma 50 miejsc. Potrzebna jest darmowa aplikacja TestFlight od Apple; zakupy w becie są testowe, nic nie płacisz."
-    },
-    "privacy": "https://tomaszmatusiak-stack.github.io/legal/saltfire/privacy-policy.html",
-    "shots": [
-      {
-        "src": "assets/shot-saltfire-camp.webp",
-        "w": 1280,
-        "h": 600,
-        "alt": {
-          "en": "The camp on the beach by day",
-          "pl": "Obóz na plaży za dnia"
-        }
-      },
-      {
-        "src": "assets/shot-saltfire-raid.webp",
-        "w": 1280,
-        "h": 600,
-        "alt": {
-          "en": "Boars raiding the stores at night",
-          "pl": "Dziki przy zapasach nocą"
-        }
-      },
-      {
-        "src": "assets/shot-saltfire-island.webp",
-        "w": 1280,
-        "h": 600,
-        "alt": {
-          "en": "The island map, still under fog",
-          "pl": "Mapa wyspy, wciąż we mgle"
-        }
-      },
-      {
-        "src": "assets/shot-saltfire-people.webp",
-        "w": 1280,
-        "h": 600,
-        "alt": {
-          "en": "The five survivors and their work",
-          "pl": "Pięcioro rozbitków i ich zajęcia"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "The island remembers",
-          "pl": "Wyspa pamięta"
-        },
-        "d": {
-          "en": "Dam the waterfall, dig canals or leave the valley wild. Fell too much forest on a slope and the hillside gives way.",
-          "pl": "Spiętrz wodospad, wykop kanały albo zostaw dolinę dziką. Wytniesz za dużo lasu na zboczu, a zejdzie osuwisko."
-        }
-      },
-      {
-        "t": {
-          "en": "People, not units",
-          "pl": "Ludzie, nie jednostki"
-        },
-        "d": {
-          "en": "Each survivor has traits, friends, quarrels and a mood. Nobody dies; people who push too hard need rest.",
-          "pl": "Każdy rozbitek ma cechy, przyjaźnie, kłótnie i humor. Nikt nie ginie; kto się przepracuje, musi odpocząć."
-        }
-      },
-      {
-        "t": {
-          "en": "Nights and weather",
-          "pl": "Noce i pogoda"
-        },
-        "d": {
-          "en": "Seasons, rain and storms wear down what you build, and boars come for the stores after dark.",
-          "pl": "Pory roku, deszcz i sztormy niszczą to, co postawisz, a po zmroku dziki idą po zapasy."
-        }
-      },
-      {
-        "t": {
-          "en": "Three ways to end it",
-          "pl": "Trzy zakończenia"
-        },
-        "d": {
-          "en": "A raft, a signal fire on the mountain, or staying. Each ending tells you what you did to the island.",
-          "pl": "Tratwa, ogień sygnałowy na górze albo zostanie na wyspie. Każde zakończenie mówi, co zrobiłeś z wyspą."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "iPhone (TestFlight beta)",
-          "pl": "iPhone (beta w TestFlight)"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "Free to start; one purchase for the whole island",
-          "pl": "Start za darmo; jeden zakup za całą wyspę"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "English, Polish",
-          "pl": "polski, angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "Godot 4",
-          "pl": "Godot 4"
-        }
-      }
-    ]
+  "card_sub": {
+   "en": "Merge dishes, feed the queue",
+   "pl": "Łącz dania, karm kolejkę"
   },
-  {
-    "slug": "kropla",
-    "name": "Kropla",
-    "color": "#5AB3FF",
-    "icon": "assets/icon-kropla.webp",
-    "hero": "assets/card-kropla.webp",
-    "hero_w": 720,
-    "hero_h": 960,
-    "og_art": "assets/card-kropla.webp",
-    "kind": {
-      "en": "Water tracker · App Store",
-      "pl": "Licznik wody · App Store"
-    },
-    "status": [
-      [
-        "store",
-        {
-          "en": "On the App Store",
-          "pl": "W App Store"
-        }
-      ],
-      [
-        "soon",
-        {
-          "en": "Android in closed testing",
-          "pl": "Android w teście zamkniętym"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "Drink more water without thinking about it.",
-      "pl": "Pij więcej wody, nie myśląc o tym."
-    },
-    "intro": {
-      "en": "One tap logs a glass. Kropla works out your daily goal from your weight and height, shows progress on a home-screen widget and nudges you when you forget. Nothing leaves your phone: no account, no cloud, no analytics.",
-      "pl": "Jedno dotknięcie to jedna szklanka. Kropla liczy cel dzienny z Twojej wagi i wzrostu, pokazuje postęp na widżecie i przypomina, gdy zapomnisz. Nic nie wychodzi poza telefon: bez konta, bez chmury, bez analityki."
-    },
-    "cta": [
-      {
-        "label": {
-          "en": "Download on the App Store",
-          "pl": "Pobierz w App Store"
-        },
-        "href": "https://apps.apple.com/app/id6805807230",
-        "primary": true
-      },
-      {
-        "label": {
-          "en": "Android test: join the beta",
-          "pl": "Test na Androida: zapisz się"
-        },
-        "href": "#beta"
-      }
-    ],
-    "privacy": "https://tomaszmatusiak-stack.github.io/legal/kropla/polityka-prywatnosci.html",
-    "shots": [
-      {
-        "src": "assets/shot-kropla-onboarding.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Onboarding: weight and height set the daily goal",
-          "pl": "Start: waga i wzrost ustawiają cel dzienny"
-        }
-      },
-      {
-        "src": "assets/shot-kropla-today.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Today: the ring, quick-add buttons and the last 7 days",
-          "pl": "Dziś: pierścień, szybkie dodawanie i ostatnie 7 dni"
-        }
-      },
-      {
-        "src": "assets/shot-kropla-goal.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Goal reached for the day",
-          "pl": "Cel dnia osiągnięty"
-        }
-      },
-      {
-        "src": "assets/shot-kropla-dark.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Dark mode",
-          "pl": "Tryb ciemny"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "Goal from your body, not a guess",
-          "pl": "Cel z Twojego ciała, nie z sufitu"
-        },
-        "d": {
-          "en": "Weight and height set the daily amount; you can override it any time.",
-          "pl": "Waga i wzrost ustawiają dzienną ilość; w każdej chwili możesz ją zmienić."
-        }
-      },
-      {
-        "t": {
-          "en": "Widget and reminders",
-          "pl": "Widżet i przypomnienia"
-        },
-        "d": {
-          "en": "Progress on the home screen and gentle reminders only when you're behind.",
-          "pl": "Postęp na ekranie głównym i delikatne przypomnienia tylko wtedy, gdy jesteś w tyle."
-        }
-      },
-      {
-        "t": {
-          "en": "Seven-day history and streaks",
-          "pl": "Siedem dni historii i serie"
-        },
-        "d": {
-          "en": "See the week at a glance and keep the streak going.",
-          "pl": "Widzisz tydzień na jednym ekranie i trzymasz serię."
-        }
-      },
-      {
-        "t": {
-          "en": "Private by default",
-          "pl": "Prywatna z założenia"
-        },
-        "d": {
-          "en": "Data stays on the device. Kropla PRO is a one-time purchase for extras, nothing is locked behind a subscription.",
-          "pl": "Dane zostają na urządzeniu. Kropla PRO to jednorazowy zakup dodatków, nic nie jest zamknięte za subskrypcją."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "iPhone (App Store) · Android in closed testing",
-          "pl": "iPhone (App Store) · Android w teście zamkniętym"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "Free; Kropla PRO one-time",
-          "pl": "Darmowa; Kropla PRO jednorazowo"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "Polish, English",
-          "pl": "polski, angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "SwiftUI (iPhone), Kotlin + Compose (Android)",
-          "pl": "SwiftUI (iPhone), Kotlin + Compose (Android)"
-        }
-      }
-    ]
+  "tags": [
+   {
+    "en": "Casual",
+    "pl": "Casual"
+   },
+   {
+    "en": "Merge",
+    "pl": "Merge"
+   },
+   {
+    "en": "Relaxing",
+    "pl": "Relaks"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "open_beta",
+    "testflight": "https://testflight.apple.com/join/V8ehNnvF",
+    "limit": 1000
+   },
+   "android": {
+    "status": "planned"
+   },
+   "web": {
+    "status": "live",
+    "url": "play/sushi-rush/"
+   }
   },
-  {
-    "slug": "pendulum",
-    "name": "Pendulum: Rope Swing",
-    "color": "#F0C35C",
-    "icon": "assets/icon-pendulum.webp",
-    "hero": "assets/shot-pendulum-swing.webp",
-    "hero_w": 720,
-    "hero_h": 1564,
-    "og_art": "assets/shot-pendulum-swing.webp",
-    "kind": {
-      "en": "Timing game · iPhone",
-      "pl": "Gra na timing · iPhone"
-    },
-    "status": [
-      [
-        "store",
-        {
-          "en": "iPhone: on the App Store",
-          "pl": "iPhone: w App Store"
-        }
-      ],
-      [
-        "soon",
-        {
-          "en": "Web prototype playable",
-          "pl": "Prototyp web do zagrania"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "Hold to grab the rope, let go to fly. Timing is everything.",
-      "pl": "Przytrzymaj, żeby złapać linę, puść, żeby polecieć. Liczy się moment."
-    },
-    "intro": {
-      "en": "A one-thumb momentum game: your release timing is graded EARLY, PERFECT or LATE, and momentum carries between swings. A hundred hand-made levels in ten painted worlds, hidden crystals on riskier routes, and one daily run that everyone plays the same day. Free to start, one purchase for the rest, no ads.",
-      "pl": "Gra na jeden kciuk: moment puszczenia liny jest oceniany jako EARLY, PERFECT albo LATE, a rozpęd przechodzi między huśtawkami. Sto ręcznie zrobionych poziomów w dziesięciu malowanych światach, ukryte kryształy na trudniejszych trasach i jeden dzienny poziom, ten sam dla wszystkich. Start za darmo, jeden zakup za resztę, bez reklam."
-    },
-    "cta": [
-      {
-        "label": {
-          "en": "Download on the App Store",
-          "pl": "Pobierz z App Store"
-        },
-        "href": "https://apps.apple.com/app/id6805826905",
-        "primary": true
-      },
-      {
-        "label": {
-          "en": "Try the web prototype",
-          "pl": "Wypróbuj prototyp web"
-        },
-        "href": "play/pendulum/"
-      }
-    ],
-    "beta_note": {
-      "en": "The browser prototype is an early version; the iPhone game has 100 levels, ten worlds and the daily run.",
-      "pl": "Prototyp w przeglądarce to wczesna wersja; gra na iPhone'a ma 100 poziomów, dziesięć światów i poziom dnia."
-    },
-    "privacy": "https://tomaszmatusiak-stack.github.io/legal/pendulum/privacy-policy.html",
-    "shots": [
-      {
-        "src": "assets/shot-pendulum.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Home screen with the world selector",
-          "pl": "Ekran główny z wyborem świata"
-        }
-      },
-      {
-        "src": "assets/shot-pendulum-swing.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Mid-swing in the canyon world",
-          "pl": "W locie w świecie kanionu"
-        }
-      },
-      {
-        "src": "assets/shot-pendulum-journey.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Journey map with stars per level",
-          "pl": "Mapa podróży z gwiazdkami poziomów"
-        }
-      },
-      {
-        "src": "assets/shot-pendulum-daily.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Daily challenge",
-          "pl": "Wyzwanie dnia"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "Every level is beatable",
-          "pl": "Każdy poziom da się przejść"
-        },
-        "d": {
-          "en": "A simulator plays each level thousands of times before it ships; unwinnable or trivial levels never make it in.",
-          "pl": "Symulator gra każdy poziom tysiące razy przed wydaniem; poziomy niemożliwe albo banalne nie wchodzą."
-        }
-      },
-      {
-        "t": {
-          "en": "Ten painted worlds",
-          "pl": "Dziesięć malowanych światów"
-        },
-        "d": {
-          "en": "Canyon, mountains, caverns, forest, desert, ocean, volcano, glacier, storm, cosmos, each with its own music.",
-          "pl": "Kanion, góry, jaskinie, las, pustynia, ocean, wulkan, lodowiec, burza, kosmos, każdy z własną muzyką."
-        }
-      },
-      {
-        "t": {
-          "en": "Daily run",
-          "pl": "Poziom dnia"
-        },
-        "d": {
-          "en": "One level seeded from the date, identical for every player, with a Game Center leaderboard.",
-          "pl": "Jeden poziom z daty, identyczny dla wszystkich, z tablicą wyników Game Center."
-        }
-      },
-      {
-        "t": {
-          "en": "Six skins",
-          "pl": "Sześć skinów"
-        },
-        "d": {
-          "en": "Three free, three with the one-time unlock that also opens worlds 4–10.",
-          "pl": "Trzy darmowe, trzy z jednorazowym odblokowaniem, które otwiera też światy 4–10."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "iPhone (App Store) · browser prototype",
-          "pl": "iPhone (App Store) · prototyp w przeglądarce"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "Free to start; one purchase for worlds 4–10",
-          "pl": "Start za darmo; jeden zakup za światy 4–10"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "English",
-          "pl": "angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "Native SwiftUI, no third-party SDKs",
-          "pl": "Natywny SwiftUI, bez zewnętrznych SDK"
-        }
-      }
-    ],
-    "trailer": {
-      "src": {
-        "en": "assets/pendulum-trailer-en.mp4",
-        "pl": "assets/pendulum-trailer-pl.mp4"
-      },
-      "poster": "assets/pendulum-trailer-poster.webp",
-      "w": 720,
-      "h": 1280
-    },
-    "app_store_id": "6805826905"
+  "note": {
+   "en": "The iPhone beta is the newer build: 104 levels in four restaurants, from Tokyo to Okinawa. The browser version has 76 levels in three.",
+   "pl": "Beta na iPhone'a to nowsza wersja: 104 poziomy w czterech restauracjach, od Tokio po Okinawę. Wersja w przeglądarce ma 76 poziomów w trzech."
   },
-  {
-    "slug": "tare",
-    "name": "Tare – Weight Tracker",
-    "color": "#16A05D",
-    "icon": "assets/icon-tare.webp",
-    "hero": "assets/shot-tare.webp",
-    "hero_w": 720,
-    "hero_h": 1564,
-    "og_art": "assets/shot-tare.webp",
-    "kind": {
-      "en": "Weight log · iPhone",
-      "pl": "Dziennik wagi · iPhone"
-    },
-    "status": [
-      [
-        "store",
-        {
-          "en": "iPhone: on the App Store",
-          "pl": "iPhone: w App Store"
-        }
-      ],
-      [
-        "soon",
-        {
-          "en": "Android later",
-          "pl": "Android później"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "One entry a day, a trend you can trust, nothing leaves your phone.",
-      "pl": "Jeden pomiar dziennie, trend, któremu ufasz, nic nie wychodzi poza telefon."
-    },
-    "intro": {
-      "en": "Tare is a private weight log. Enter today's weight in two taps and read the 7-day trend instead of the daily noise of a bathroom scale. Track waist and other measurements, see your BMI with the WHO classification and its source one tap away, set a goal and get a projected date. Fully offline: no account, no ads, no analytics, no in-app purchases. Your backup is a file you own.",
-      "pl": "Tare to prywatny dziennik wagi. Wpisujesz dzisiejszą wagę dwoma dotknięciami i czytasz trend 7-dniowy zamiast dziennego szumu z wagi łazienkowej. Mierzysz talię i inne obwody, widzisz BMI z klasyfikacją WHO i źródłem pod ręką, ustawiasz cel i dostajesz prognozowaną datę. W całości offline: bez konta, reklam, analityki i zakupów. Kopia zapasowa to plik, który należy do Ciebie."
-    },
-    "cta": [
-      {
-        "label": {
-          "en": "Download on the App Store",
-          "pl": "Pobierz z App Store"
-        },
-        "href": "https://apps.apple.com/app/id6829693551",
-        "primary": true
-      },
-      {
-        "label": {
-          "en": "Android: join the list",
-          "pl": "Android: zapisz się na listę"
-        },
-        "href": "#beta"
-      }
-    ],
-    "beta_note": {
-      "en": "The Android version is planned; the beta list gets it first.",
-      "pl": "Wersja na Androida jest w planie; lista beta dostanie ją pierwsza."
-    },
-    "privacy": "https://tomaszmatusiak-stack.github.io/legal/weight-tracker/privacy-policy.html",
-    "shots": [
-      {
-        "src": "assets/shot-tare.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Home screen with the weight chart",
-          "pl": "Ekran główny z wykresem wagi"
-        }
-      },
-      {
-        "src": "assets/shot-tare-stats.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Statistics and weekly trend",
-          "pl": "Statystyki i trend tygodniowy"
-        }
-      },
-      {
-        "src": "assets/shot-tare-measurements.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Body measurements",
-          "pl": "Wymiary ciała"
-        }
-      },
-      {
-        "src": "assets/shot-tare-dark.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Dark mode",
-          "pl": "Tryb ciemny"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "Two taps a day",
-          "pl": "Dwa dotknięcia dziennie"
-        },
-        "d": {
-          "en": "A wheel with quick nudges or a keypad. One entry per day; a correction replaces it, so history stays clean.",
-          "pl": "Kółko z podpowiedziami albo klawiatura. Jeden pomiar dziennie; poprawka go zastępuje, więc historia zostaje czysta."
-        }
-      },
-      {
-        "t": {
-          "en": "Trend, not noise",
-          "pl": "Trend, nie szum"
-        },
-        "d": {
-          "en": "A 7-day average line, weekly pace and a projected date for your goal.",
-          "pl": "Linia średniej 7 dni, tempo tygodniowe i prognozowana data osiągnięcia celu."
-        }
-      },
-      {
-        "t": {
-          "en": "BMI with its source",
-          "pl": "BMI ze źródłem"
-        },
-        "d": {
-          "en": "WHO categories with the full ranges and a link to the source, marked as indicative, not medical advice.",
-          "pl": "Kategorie WHO z pełnymi zakresami i linkiem do źródła, oznaczone jako orientacyjne, nie porada medyczna."
-        }
-      },
-      {
-        "t": {
-          "en": "Yours, offline",
-          "pl": "Twoje, offline"
-        },
-        "d": {
-          "en": "No account, no ads, no analytics. Export and import your own backup file.",
-          "pl": "Bez konta, reklam i analityki. Eksport i import własnej kopii zapasowej."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "iPhone (App Store) · Android planned",
-          "pl": "iPhone (App Store) · Android w planie"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "Free, no purchases",
-          "pl": "Darmowa, bez zakupów"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "English, Polish",
-          "pl": "polski, angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "Flutter, data stored only on the device",
-          "pl": "Flutter, dane tylko na urządzeniu"
-        }
-      }
-    ]
+  "icon": "assets/icon-sushi-rush.webp",
+  "thumb": {
+   "kind": "sushi",
+   "src": "assets/thumb-sushi-bg.webp",
+   "w": 1200,
+   "h": 800
   },
-  {
-    "slug": "turniej",
-    "name": "Turniej",
-    "color": "#3ECF8E",
-    "icon": "assets/icon-firewisp.webp",
-    "hero": "assets/shot-turniej-1.webp",
-    "hero_w": 720,
-    "hero_h": 1560,
-    "og_art": "assets/shot-turniej-1.webp",
-    "kind": {
-      "en": "1v1 tournaments · browser",
-      "pl": "Turnieje 1v1 · przeglądarka"
-    },
-    "status": [
-      [
-        "live",
-        {
-          "en": "Available in the browser",
-          "pl": "Dostępna w przeglądarce"
-        }
-      ],
-      [
-        "soon",
-        {
-          "en": "Android test next",
-          "pl": "Android w teście następny"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "Type the players, pick round-robin or knockout, draw the pairs. The table keeps itself.",
-      "pl": "Wpisz graczy, wybierz tryb, wylosuj pary. Tabela liczy się sama."
-    },
-    "intro": {
-      "en": "Made for football evenings on the console or the table-football league at work: every player against every player, or a knockout bracket with byes. Enter results, the standings and the next matches update themselves, and a stopwatch is built in. Everything stays on the device.",
-      "pl": "Dla wieczorów z piłką na konsoli albo ligi piłkarzyków w pracy: każdy z każdym albo puchar z drabinką i wolnymi losami. Wpisujesz wyniki, tabela i kolejne mecze liczą się same, stoper jest wbudowany. Wszystko zostaje na urządzeniu."
-    },
-    "cta": [
-      {
-        "label": {
-          "en": "Try it in the browser",
-          "pl": "Wypróbuj w przeglądarce"
-        },
-        "href": "play/turniej/",
-        "primary": true
-      },
-      {
-        "label": {
-          "en": "Android test: join the beta",
-          "pl": "Test na Androida: zapisz się"
-        },
-        "href": "#beta"
-      }
-    ],
-    "shots": [
-      {
-        "src": "assets/shot-turniej-1.webp",
-        "w": 720,
-        "h": 1560,
-        "alt": {
-          "en": "New tournament: players and mode",
-          "pl": "Nowy turniej: gracze i tryb"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "Two formats",
-          "pl": "Dwa formaty"
-        },
-        "d": {
-          "en": "Round-robin with a full table, or a knockout bracket that handles odd player counts with byes.",
-          "pl": "Każdy z każdym z pełną tabelą albo puchar z drabinką, która radzi sobie z nieparzystą liczbą graczy."
-        }
-      },
-      {
-        "t": {
-          "en": "Results in, table out",
-          "pl": "Wpisujesz wynik, reszta sama"
-        },
-        "d": {
-          "en": "Points, goal difference and head-to-head are sorted the football way.",
-          "pl": "Punkty, bilans bramek i bezpośrednie mecze liczone po piłkarsku."
-        }
-      },
-      {
-        "t": {
-          "en": "Built-in stopwatch",
-          "pl": "Wbudowany stoper"
-        },
-        "d": {
-          "en": "Match halves of any length, right next to the score.",
-          "pl": "Połowy dowolnej długości, tuż obok wyniku."
-        }
-      },
-      {
-        "t": {
-          "en": "No backend",
-          "pl": "Bez serwera"
-        },
-        "d": {
-          "en": "Nothing is sent anywhere; tournaments live on the device and can be exported.",
-          "pl": "Nic nie jest nigdzie wysyłane; turnieje zostają na urządzeniu i można je wyeksportować."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "Browser now · Android test next · iPhone later",
-          "pl": "Przeglądarka teraz · Android w teście następny · iPhone później"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "Free",
-          "pl": "Darmowa"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "Polish, English",
-          "pl": "polski, angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "Flutter",
-          "pl": "Flutter"
-        }
-      }
-    ]
+  "card": "assets/card-sushi.webp",
+  "loop": {
+   "webm": "assets/sushi-loop.webm",
+   "mp4": "assets/sushi-loop.mp4",
+   "poster": "assets/shot-sushi-play.webp",
+   "w": 720,
+   "h": 1360,
+   "label": {
+    "en": "Sushi Rush gameplay: merging dishes on the board",
+    "pl": "Rozgrywka Sushi Rush: łączenie dań na planszy"
+   }
   },
-  {
-    "slug": "firewisp",
-    "name": "Firewisp",
-    "color": "#FF8A43",
-    "icon": "assets/icon-firewisp.webp",
-    "hero": "assets/thumb-firewisp.webp",
-    "hero_w": 800,
-    "hero_h": 800,
-    "og_art": "assets/thumb-firewisp.webp",
-    "kind": {
-      "en": "Goals with Iskra · in development",
-      "pl": "Cele z Iskrą · w przygotowaniu"
+  "hero": "assets/card-sushi.webp",
+  "hero_w": 720,
+  "hero_h": 960,
+  "og_art": "assets/card-sushi.webp",
+  "intro": {
+   "en": "Drag two matching dishes together to make a better one, serve customers before they lose patience, and spend what you earn on new restaurants from Tokyo to Osaka. The browser version has 76 levels in three worlds, with combos and boosters. No ads, no energy timers. In the browser your progress is saved on your device.",
+   "pl": "Przeciągasz dwa takie same dania, żeby zrobić lepsze, podajesz je, zanim klientom skończy się cierpliwość, a za zarobione monety otwierasz kolejne lokale od Tokio po Osakę. Wersja w przeglądarce ma 76 poziomów w trzech światach, combo i boostery. Bez reklam, bez liczników energii. W przeglądarce postęp zapisuje się na Twoim urządzeniu."
+  },
+  "shots": [
+   {
+    "src": "assets/shot-sushi-menu.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Main menu with the sushi bar and daily special",
+     "pl": "Menu główne z barem sushi i specjalnością dnia"
+    }
+   },
+   {
+    "src": "assets/shot-sushi-play.webp",
+    "w": 720,
+    "h": 1360,
+    "alt": {
+     "en": "The board: merging dishes during a level",
+     "pl": "Plansza: łączenie dań w trakcie poziomu"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "Merge on a free board",
+     "pl": "Merge na wolnej planszy"
     },
-    "status": [
-      [
-        "soon",
-        {
-          "en": "In development",
-          "pl": "W przygotowaniu"
-        }
-      ],
-      [
-        "soon",
-        {
-          "en": "iPhone · Android",
-          "pl": "iPhone · Android"
-        }
-      ]
-    ],
-    "tagline": {
-      "en": "Tell Iskra what you want to achieve. She turns it into a route and keeps your streak alive.",
-      "pl": "Powiedz Iskrze, co chcesz osiągnąć. Rozpisze to na trasę i przypilnuje serii."
+    "d": {
+     "en": "Dishes sit anywhere on the counter; two of a kind become one better dish. No grid, no rows to clear.",
+     "pl": "Dania leżą gdziekolwiek na ladzie; dwa takie same dają jedno lepsze. Bez siatki i bez czyszczenia rzędów."
+    }
+   },
+   {
+    "t": {
+     "en": "Customers with patience",
+     "pl": "Klienci z cierpliwością"
     },
-    "intro": {
-      "en": "Iskra is a small flame and your companion in the app. You describe a goal in your own words, she asks a few questions and lays it out as weeks, milestones and concrete tasks for the next days. Finished steps light up, streaks keep you honest, and when you slip she adjusts instead of nagging. Goals, not forms.",
-      "pl": "Iskra to mały płomyk i Twoja towarzyszka w apce. Opisujesz cel własnymi słowami, ona dopytuje i układa go w tygodnie, kamienie milowe i konkretne zadania na najbliższe dni. Skończone kroki się zapalają, serie trzymają w ryzach, a gdy coś się posypie, Iskra przekłada plan zamiast marudzić. Cele, nie formularze."
+    "d": {
+     "en": "Each order has a timer and a mood. Serve in time for tips and combos; let it run out and the customer leaves.",
+     "pl": "Każde zamówienie ma czas i humor. Podaj na czas, a dostaniesz napiwek i combo; przeciągnij, a klient wyjdzie."
+    }
+   },
+   {
+    "t": {
+     "en": "New restaurants on the map",
+     "pl": "Kolejne lokale na mapie"
     },
-    "cta": [
-      {
-        "label": {
-          "en": "Tell me when it opens",
-          "pl": "Daj znać, gdy ruszy"
-        },
-        "href": "#beta",
-        "primary": true
-      }
-    ],
-    "beta_note": {
-      "en": "Firewisp is in development; a test build will go to the beta list once the studio's first games are out. No date yet.",
-      "pl": "Firewisp jest w przygotowaniu; wersja testowa trafi na listę beta po premierach pierwszych gier studia. Na razie bez daty."
+    "d": {
+     "en": "Tokyo, Kyoto and Osaka in the browser (76 levels), plus Okinawa in the iPhone beta (104 levels). Each has its own decor, dishes and generators.",
+     "pl": "Tokio, Kioto i Osaka w przeglądarce (76 poziomów), do tego Okinawa w becie na iPhone'a (104 poziomy). Każdy lokal ma własny wystrój, dania i generatory."
+    }
+   },
+   {
+    "t": {
+     "en": "Fair by design",
+     "pl": "Uczciwa z założenia"
     },
-    "privacy": "https://tomaszmatusiak-stack.github.io/legal/firewisp/index.html",
-    "shots": [
-      {
-        "src": "assets/shot-firewisp-route.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "A goal as a route: weeks, steps, progress ring",
-          "pl": "Cel jako trasa: tygodnie, kroki, pierścień postępu"
-        }
-      },
-      {
-        "src": "assets/shot-firewisp-plan.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Editing the plan: reorder steps, set deadlines",
-          "pl": "Edycja planu: kolejność kroków, terminy"
-        }
-      },
-      {
-        "src": "assets/shot-firewisp-done.webp",
-        "w": 720,
-        "h": 1564,
-        "alt": {
-          "en": "Milestone completed",
-          "pl": "Etap ukończony"
-        }
-      }
-    ],
-    "features": [
-      {
-        "t": {
-          "en": "Talk, don't fill forms",
-          "pl": "Mówisz, nie wypełniasz"
-        },
-        "d": {
-          "en": "Describe the goal; Iskra asks what she needs and builds the route.",
-          "pl": "Opisujesz cel; Iskra dopytuje o to, czego jej brakuje, i buduje trasę."
-        }
-      },
-      {
-        "t": {
-          "en": "Weeks and milestones",
-          "pl": "Tygodnie i kamienie milowe"
-        },
-        "d": {
-          "en": "Big goals become small steps with deadlines you can move.",
-          "pl": "Duże cele stają się małymi krokami z terminami, które możesz przesuwać."
-        }
-      },
-      {
-        "t": {
-          "en": "Streaks and celebrations",
-          "pl": "Serie i świętowanie"
-        },
-        "d": {
-          "en": "Finished steps earn XP and a little confetti; missed days get a plan, not guilt.",
-          "pl": "Skończone kroki dają XP i konfetti; zaległe dni dostają plan, nie wyrzuty."
-        }
-      },
-      {
-        "t": {
-          "en": "Your data, your account",
-          "pl": "Twoje dane, Twoje konto"
-        },
-        "d": {
-          "en": "Sync between devices through your account; the AI key never lives on the phone.",
-          "pl": "Synchronizacja między urządzeniami przez Twoje konto; klucz AI nigdy nie jest w telefonie."
-        }
-      }
-    ],
-    "facts": [
-      {
-        "k": {
-          "en": "Platforms",
-          "pl": "Platformy"
-        },
-        "v": {
-          "en": "iPhone and Android, in development",
-          "pl": "iPhone i Android, w przygotowaniu"
-        }
-      },
-      {
-        "k": {
-          "en": "Price",
-          "pl": "Cena"
-        },
-        "v": {
-          "en": "Free to start; flame packs for AI planning",
-          "pl": "Start za darmo; pakiety płomyków na planowanie AI"
-        }
-      },
-      {
-        "k": {
-          "en": "Languages",
-          "pl": "Języki"
-        },
-        "v": {
-          "en": "Polish, English",
-          "pl": "polski, angielski"
-        }
-      },
-      {
-        "k": {
-          "en": "Made with",
-          "pl": "Technologia"
-        },
-        "v": {
-          "en": "Flutter, Supabase, Claude",
-          "pl": "Flutter, Supabase, Claude"
-        }
-      }
-    ]
-  }
+    "d": {
+     "en": "No ads and no energy. Optional gem packs exist, but every level can be finished without them.",
+     "pl": "Bez reklam i bez energii. Są opcjonalne pakiety klejnotów, ale każdy poziom da się przejść bez nich."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "Free; optional gem packs",
+     "pl": "Darmowa; opcjonalne pakiety klejnotów"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "English, Polish",
+     "pl": "polski, angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "Flutter, all art and sounds made in-house",
+     "pl": "Flutter, cała grafika i dźwięki własne"
+    }
+   }
+  ],
+  "privacy": "https://tomaszmatusiak-stack.github.io/legal/sushi-rush/privacy-policy.html"
+ },
+ {
+  "slug": "bog-night",
+  "name": "Bog Night",
+  "type": "game",
+  "featured": true,
+  "color": "#40B5AA",
+  "genre": {
+   "en": "Lane defense",
+   "pl": "Obrona torów"
+  },
+  "tagline": {
+   "en": "Keep the hut standing until sunrise.",
+   "pl": "Dotrwaj z chatą do świtu."
+  },
+  "short": {
+   "en": "Creatures from Polish folklore walk the boardwalks toward your hut every night. Hold them off with torches, salt and a rowan bow. Three worlds, 36 nights.",
+   "pl": "Co noc po kładkach idą w stronę chaty stwory z polskich bagien. Odganiasz je pochodnią, solą i jarzębinowym łukiem. Trzy światy, 36 nocy."
+  },
+  "card_sub": {
+   "en": "Lane defense in Polish folklore",
+   "pl": "Obrona chaty w polskim folklorze"
+  },
+  "tags": [
+   {
+    "en": "Lane defense",
+    "pl": "Obrona torów"
+   },
+   {
+    "en": "Folklore",
+    "pl": "Folklor"
+   },
+   {
+    "en": "Landscape",
+    "pl": "Poziomo"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "open_beta",
+    "testflight": "https://testflight.apple.com/join/6S5ADs3W",
+    "limit": 50
+   },
+   "android": {
+    "status": "planned"
+   },
+   "web": {
+    "status": "live",
+    "url": "play/bog-night/"
+   }
+  },
+  "icon": "assets/icon-bog-night.webp",
+  "thumb": {
+   "src": "assets/shot-bog-night.webp",
+   "w": 1280,
+   "h": 720
+  },
+  "card": "assets/card-bog.webp",
+  "loop": {
+   "webm": "assets/bog-loop.webm",
+   "mp4": "assets/bog-loop.mp4",
+   "poster": "assets/shot-bog-night.webp",
+   "w": 1280,
+   "h": 720,
+   "label": {
+    "en": "Bog Night gameplay: creatures crossing the boardwalk toward the hut at night",
+    "pl": "Rozgrywka Bog Night: stwory idą nocą po kładce w stronę chaty"
+   }
+  },
+  "hero": "assets/card-bog.webp",
+  "hero_w": 720,
+  "hero_h": 960,
+  "og_art": "assets/card-bog.webp",
+  "landscape": true,
+  "intro": {
+   "en": "Creatures from Polish folklore — strzyga, utopiec, will-o'-the-wisps, a werewolf — walk the boardwalks toward your hut every night. You hold them off with torches, salt, a rowan bow and, when it gets bad, a powder keg. Three worlds, 36 nights, bosses that change form halfway through. A landscape game: best on a laptop or with the phone turned sideways.",
+   "pl": "Co noc po kładkach idą w stronę chaty stwory z polskich bagien: strzygi, utopce, ogniki, wilkołak. Odganiasz je pochodnią, solą, jarzębinowym łukiem, a jak jest źle, beczułką prochu. Trzy światy, 36 nocy, bossowie, którzy w połowie walki zmieniają postać. Gra pozioma: najlepiej na laptopie albo z telefonem obróconym bokiem."
+  },
+  "shots": [
+   {
+    "src": "assets/shot-bog-menu.webp",
+    "w": 1280,
+    "h": 720,
+    "alt": {
+     "en": "Main menu: the hut on the bog at night",
+     "pl": "Menu główne: chata na bagnie nocą"
+    }
+   },
+   {
+    "src": "assets/shot-bog-night.webp",
+    "w": 1280,
+    "h": 720,
+    "alt": {
+     "en": "A wave of creatures crossing the boardwalk",
+     "pl": "Fala stworów na kładce"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "Tap the weapon, tap the lane",
+     "pl": "Stuknij broń, stuknij kładkę"
+    },
+    "d": {
+     "en": "One hand, no joystick. Each weapon has a type the creatures are weak to; switching at the right moment is the whole skill.",
+     "pl": "Jedna ręka, bez joysticka. Każda broń ma typ, na który stwory są słabe; przełączenie w porę to cała sztuka."
+    }
+   },
+   {
+    "t": {
+     "en": "Slavic bestiary",
+     "pl": "Słowiański bestiariusz"
+    },
+    "d": {
+     "en": "Fifteen creatures with their own habits, and bosses with three phases that change what works against them.",
+     "pl": "Piętnaście stworów z własnymi nawykami i bossowie z trzema fazami, w których działa coś innego."
+    }
+   },
+   {
+    "t": {
+     "en": "Day and night",
+     "pl": "Dzień i noc"
+    },
+    "d": {
+     "en": "By day you repair, upgrade the homestead and pick herbs; by night you hold the door. Three regions, twelve nights each.",
+     "pl": "W dzień naprawiasz, ulepszasz zagrodę i zbierasz zioła; nocą trzymasz drzwi. Trzy krainy po dwanaście nocy."
+    }
+   },
+   {
+    "t": {
+     "en": "Hand-painted",
+     "pl": "Ręcznie malowane"
+    },
+    "d": {
+     "en": "Backgrounds, creatures and the hut are painted art, with music and sounds synthesized for the game.",
+     "pl": "Tła, stwory i chata to malowana grafika, a muzyka i dźwięki są syntetyzowane dla gry."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "Free in the browser",
+     "pl": "Darmowa w przeglądarce"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "English, Polish (as „Noc na Błotach”)",
+     "pl": "polski („Noc na Błotach”), angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "TypeScript, Phaser 3, Capacitor",
+     "pl": "TypeScript, Phaser 3, Capacitor"
+    }
+   }
+  ],
+  "privacy": "https://tomaszmatusiak-stack.github.io/legal/bog-night/privacy-policy.html"
+ },
+ {
+  "slug": "skip",
+  "name": "Skip: Lake Mayhem",
+  "type": "game",
+  "featured": true,
+  "color": "#A78BFA",
+  "genre": {
+   "en": "Physics puzzle",
+   "pl": "Łamigłówka fizyczna"
+  },
+  "tagline": {
+   "en": "Skip stones across the lake and topple the creatures' towers.",
+   "pl": "Puszczaj kaczki po jeziorze i burz wieże stworków."
+  },
+  "short": {
+   "en": "Skim a flat stone low across the lake, clip a stilt and watch the creatures' village go for a swim. 45 levels in three worlds, three kings. The first world is free.",
+   "pl": "Puszczasz płaski kamień nisko po jeziorze, podcinasz pal i patrzysz, jak osada stworków idzie popływać. 45 poziomów w trzech krainach, trzech królów. Pierwsza kraina za darmo."
+  },
+  "card_sub": {
+   "en": "Skip stones, topple towers",
+   "pl": "Puszczaj kaczki, burz wieże"
+  },
+  "tags": [
+   {
+    "en": "Physics",
+    "pl": "Fizyka"
+   },
+   {
+    "en": "Puzzle",
+    "pl": "Łamigłówka"
+   },
+   {
+    "en": "Landscape",
+    "pl": "Poziomo"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "open_beta",
+    "testflight": "https://testflight.apple.com/join/8UKEWkCj",
+    "limit": 50
+   },
+   "android": {
+    "status": "planned"
+   }
+  },
+  "icon": "assets/icon-skip.webp",
+  "thumb": {
+   "src": "assets/thumb-skip.webp",
+   "w": 960,
+   "h": 600
+  },
+  "card": "assets/card-skip.webp",
+  "hero": "assets/card-skip.webp",
+  "hero_w": 720,
+  "hero_h": 960,
+  "og_art": "assets/card-skip.webp",
+  "landscape": true,
+  "intro": {
+   "en": "The lake creatures have stolen the Lake Pearls, and you get them back one flat stone at a time. Drag to aim, let go to throw: skim the stone low and every skip charges it up. Clip a stilt, cut a rope, knock a boulder loose and watch the whole village go for a swim. 45 hand-built levels in three worlds, three kings, a daily lake. The first world is free, one purchase unlocks the rest, no ads.",
+   "pl": "Stworki z jeziora ukradły Perły Jeziora, a Ty odzyskujesz je płaskim kamieniem puszczanym po wodzie. Przeciągasz, żeby wycelować, puszczasz, żeby rzucić: nisko rzucony kamień odbija się od tafli i z każdym odbiciem się ładuje. Podcinasz pal, przecinasz linę, strącasz głaz i patrzysz, jak cała osada idzie popływać. 45 ręcznie zrobionych poziomów w trzech krainach, trzech królów, Jezioro dnia. Pierwsza kraina jest za darmo, jeden zakup odblokowuje resztę, bez reklam."
+  },
+  "privacy": "https://tomaszmatusiak-stack.github.io/legal/skip/privacy-policy.html",
+  "shots": [
+   {
+    "src": "assets/shot-skip-aim.webp",
+    "w": 1280,
+    "h": 600,
+    "alt": {
+     "en": "Aiming a throw at a lakeside castle",
+     "pl": "Celowanie w zamek nad jeziorem"
+    }
+   },
+   {
+    "src": "assets/shot-skip-chain.webp",
+    "w": 1280,
+    "h": 600,
+    "alt": {
+     "en": "A chain reaction brings a tower down",
+     "pl": "Reakcja łańcuchowa wali wieżę"
+    }
+   },
+   {
+    "src": "assets/shot-skip-king.webp",
+    "w": 1280,
+    "h": 600,
+    "alt": {
+     "en": "The Shell King on his platform",
+     "pl": "Król Skorup na swojej platformie"
+    }
+   },
+   {
+    "src": "assets/shot-skip-ice.webp",
+    "w": 1280,
+    "h": 600,
+    "alt": {
+     "en": "Moonfrost Lake under the northern lights",
+     "pl": "Księżycowe Jezioro pod zorzą"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "Skip, don't lob",
+     "pl": "Rzuć nisko, nie wysoko"
+    },
+    "d": {
+     "en": "A low throw skips across the water and charges up; a fully charged stone smashes through stone and armour.",
+     "pl": "Nisko rzucony kamień odbija się od wody i ładuje; w pełni naładowany przebija kamień i pancerz."
+    }
+   },
+   {
+    "t": {
+     "en": "Real physics",
+     "pl": "Prawdziwa fizyka"
+    },
+    "d": {
+     "en": "Towers topple, stilts snap, rafts sink, puffballs burst and ice cracks.",
+     "pl": "Wieże się przewracają, pale pękają, tratwy toną, purchawki wybuchają, lód się kruszy."
+    }
+   },
+   {
+    "t": {
+     "en": "Six kinds of stones",
+     "pl": "Sześć rodzajów kamieni"
+    },
+    "d": {
+     "en": "Tap while the stone flies: hop, dive, split in three or blow up.",
+     "pl": "Stuknij, gdy kamień leci: podskok, nurkowanie, rozdzielenie na trzy albo wybuch."
+    }
+   },
+   {
+    "t": {
+     "en": "Three worlds, three kings",
+     "pl": "Trzy krainy, trzech królów"
+    },
+    "d": {
+     "en": "Sunset Shore, the Reedworks and Moonfrost Lake, each with its own trick and a king who takes two hits.",
+     "pl": "Brzeg Zachodu, Trzcinowe Zakłady i Księżycowe Jezioro, każda z własnym pomysłem i królem na dwa trafienia."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "First world free; one purchase for the full game",
+     "pl": "Pierwsza kraina za darmo; jeden zakup za pełną grę"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "English, Polish",
+     "pl": "polski, angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "Godot 4",
+     "pl": "Godot 4"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "saltfire",
+  "name": "Saltfire",
+  "type": "game",
+  "featured": true,
+  "color": "#E9A23B",
+  "genre": {
+   "en": "Castaway strategy",
+   "pl": "Strategia o rozbitkach"
+  },
+  "tagline": {
+   "en": "Five castaways, one island, and choices that change it for good.",
+   "pl": "Pięcioro rozbitków, jedna wyspa i decyzje, które zmieniają ją na zawsze."
+  },
+  "short": {
+   "en": "Five castaways, one island. Build a camp, get through the nights and make choices the island remembers: dam the waterfall or leave the valley wild, build a raft or stay.",
+   "pl": "Pięcioro rozbitków, jedna wyspa. Stawiasz obóz, trzymasz się przez noce i podejmujesz decyzje, które wyspa pamięta: spiętrzyć wodospad czy zostawić dolinę dziką, zbudować tratwę czy zostać."
+  },
+  "card_sub": {
+   "en": "Five castaways, one island",
+   "pl": "Pięcioro rozbitków, jedna wyspa"
+  },
+  "tags": [
+   {
+    "en": "Strategy",
+    "pl": "Strategia"
+   },
+   {
+    "en": "Survival",
+    "pl": "Przetrwanie"
+   },
+   {
+    "en": "Offline",
+    "pl": "Offline"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "open_beta",
+    "testflight": "https://testflight.apple.com/join/dnSJ4ZAz",
+    "limit": 50
+   },
+   "android": {
+    "status": "planned"
+   }
+  },
+  "icon": "assets/icon-saltfire.webp",
+  "thumb": {
+   "src": "assets/thumb-saltfire.webp",
+   "w": 960,
+   "h": 600
+  },
+  "card": "assets/card-saltfire.webp",
+  "hero": "assets/card-saltfire.webp",
+  "hero_w": 720,
+  "hero_h": 960,
+  "og_art": "assets/card-saltfire.webp",
+  "landscape": true,
+  "intro": {
+   "en": "A storm, a wreck and five survivors on an unknown shore. Light a fire and raise a roof before the first night, send people to gather, fish and hunt, and push into an island still hidden under fog. Dam the waterfall into a lake or leave the valley wild, keep the boars out of the stores at night, then build a raft, light a signal fire or decide to stay. Free to start, one purchase opens the whole island, no ads.",
+   "pl": "Sztorm, wrak i pięcioro rozbitków na nieznanym brzegu. Przed pierwszą nocą trzeba rozpalić ognisko i postawić dach, potem zbieranie, łowienie, polowanie i wyprawy w głąb wyspy, którą wciąż zakrywa mgła. Spiętrzasz wodospad w jezioro albo zostawiasz dolinę dziką, nocą bronisz zapasów przed dzikami, a na końcu budujesz tratwę, rozpalasz ogień sygnałowy albo zostajesz. Start za darmo, jeden zakup otwiera całą wyspę, bez reklam."
+  },
+  "privacy": "https://tomaszmatusiak-stack.github.io/legal/saltfire/privacy-policy.html",
+  "shots": [
+   {
+    "src": "assets/shot-saltfire-camp.webp",
+    "w": 1280,
+    "h": 600,
+    "alt": {
+     "en": "The camp on the beach by day",
+     "pl": "Obóz na plaży za dnia"
+    }
+   },
+   {
+    "src": "assets/shot-saltfire-raid.webp",
+    "w": 1280,
+    "h": 600,
+    "alt": {
+     "en": "Boars raiding the stores at night",
+     "pl": "Dziki przy zapasach nocą"
+    }
+   },
+   {
+    "src": "assets/shot-saltfire-island.webp",
+    "w": 1280,
+    "h": 600,
+    "alt": {
+     "en": "The island map, still under fog",
+     "pl": "Mapa wyspy, wciąż we mgle"
+    }
+   },
+   {
+    "src": "assets/shot-saltfire-people.webp",
+    "w": 1280,
+    "h": 600,
+    "alt": {
+     "en": "The five survivors and their work",
+     "pl": "Pięcioro rozbitków i ich zajęcia"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "The island remembers",
+     "pl": "Wyspa pamięta"
+    },
+    "d": {
+     "en": "Dam the waterfall, dig canals or leave the valley wild. Fell too much forest on a slope and the hillside gives way.",
+     "pl": "Spiętrz wodospad, wykop kanały albo zostaw dolinę dziką. Wytniesz za dużo lasu na zboczu, a zejdzie osuwisko."
+    }
+   },
+   {
+    "t": {
+     "en": "People, not units",
+     "pl": "Ludzie, nie jednostki"
+    },
+    "d": {
+     "en": "Each survivor has traits, friends, quarrels and a mood. Nobody dies; people who push too hard need rest.",
+     "pl": "Każdy rozbitek ma cechy, przyjaźnie, kłótnie i humor. Nikt nie ginie; kto się przepracuje, musi odpocząć."
+    }
+   },
+   {
+    "t": {
+     "en": "Nights and weather",
+     "pl": "Noce i pogoda"
+    },
+    "d": {
+     "en": "Seasons, rain and storms wear down what you build, and boars come for the stores after dark.",
+     "pl": "Pory roku, deszcz i sztormy niszczą to, co postawisz, a po zmroku dziki idą po zapasy."
+    }
+   },
+   {
+    "t": {
+     "en": "Three ways to end it",
+     "pl": "Trzy zakończenia"
+    },
+    "d": {
+     "en": "A raft, a signal fire on the mountain, or staying. Each ending tells you what you did to the island.",
+     "pl": "Tratwa, ogień sygnałowy na górze albo zostanie na wyspie. Każde zakończenie mówi, co zrobiłeś z wyspą."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "Free to start; one purchase for the whole island",
+     "pl": "Start za darmo; jeden zakup za całą wyspę"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "English, Polish",
+     "pl": "polski, angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "Godot 4",
+     "pl": "Godot 4"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kropla",
+  "name": "Kropla",
+  "type": "app",
+  "featured": true,
+  "color": "#5AB3FF",
+  "genre": {
+   "en": "Water tracker",
+   "pl": "Licznik wody"
+  },
+  "tagline": {
+   "en": "Drink more water without thinking about it.",
+   "pl": "Pij więcej wody, nie myśląc o tym."
+  },
+  "short": {
+   "en": "One tap logs a glass. Kropla works out your daily goal, shows progress on a widget and nudges you when you forget. Nothing leaves your phone.",
+   "pl": "Jedno dotknięcie to jedna szklanka. Kropla liczy cel dzienny, pokazuje postęp na widżecie i przypomina, gdy zapomnisz. Nic nie wychodzi poza telefon."
+  },
+  "card_sub": {
+   "en": "A simple water tracker",
+   "pl": "Prosty licznik wody"
+  },
+  "tags": [
+   {
+    "en": "Health",
+    "pl": "Zdrowie"
+   },
+   {
+    "en": "Minimal",
+    "pl": "Minimalna"
+   },
+   {
+    "en": "Daily habit",
+    "pl": "Nawyk"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "released",
+    "app_store": "https://apps.apple.com/app/id6805807230"
+   },
+   "android": {
+    "status": "closed_beta"
+   }
+  },
+  "icon": "assets/icon-kropla.webp",
+  "thumb": {
+   "src": "assets/thumb-kropla.webp",
+   "w": 960,
+   "h": 600
+  },
+  "card": "assets/card-kropla.webp",
+  "hero": "assets/card-kropla.webp",
+  "hero_w": 720,
+  "hero_h": 960,
+  "og_art": "assets/card-kropla.webp",
+  "intro": {
+   "en": "One tap logs a glass. Kropla works out your daily goal from your weight and height, shows progress on a home-screen widget and nudges you when you forget. Nothing leaves your phone: no account, no cloud, no analytics.",
+   "pl": "Jedno dotknięcie to jedna szklanka. Kropla liczy cel dzienny z Twojej wagi i wzrostu, pokazuje postęp na widżecie i przypomina, gdy zapomnisz. Nic nie wychodzi poza telefon: bez konta, bez chmury, bez analityki."
+  },
+  "privacy": "https://tomaszmatusiak-stack.github.io/legal/kropla/polityka-prywatnosci.html",
+  "shots": [
+   {
+    "src": "assets/shot-kropla-onboarding.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Onboarding: weight and height set the daily goal",
+     "pl": "Start: waga i wzrost ustawiają cel dzienny"
+    }
+   },
+   {
+    "src": "assets/shot-kropla-today.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Today: the ring, quick-add buttons and the last 7 days",
+     "pl": "Dziś: pierścień, szybkie dodawanie i ostatnie 7 dni"
+    }
+   },
+   {
+    "src": "assets/shot-kropla-goal.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Goal reached for the day",
+     "pl": "Cel dnia osiągnięty"
+    }
+   },
+   {
+    "src": "assets/shot-kropla-dark.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Dark mode",
+     "pl": "Tryb ciemny"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "Goal from your body, not a guess",
+     "pl": "Cel z Twojego ciała, nie z sufitu"
+    },
+    "d": {
+     "en": "Weight and height set the daily amount; you can override it any time.",
+     "pl": "Waga i wzrost ustawiają dzienną ilość; w każdej chwili możesz ją zmienić."
+    }
+   },
+   {
+    "t": {
+     "en": "Widget and reminders",
+     "pl": "Widżet i przypomnienia"
+    },
+    "d": {
+     "en": "Progress on the home screen and gentle reminders only when you're behind.",
+     "pl": "Postęp na ekranie głównym i delikatne przypomnienia tylko wtedy, gdy jesteś w tyle."
+    }
+   },
+   {
+    "t": {
+     "en": "Seven-day history and streaks",
+     "pl": "Siedem dni historii i serie"
+    },
+    "d": {
+     "en": "See the week at a glance and keep the streak going.",
+     "pl": "Widzisz tydzień na jednym ekranie i trzymasz serię."
+    }
+   },
+   {
+    "t": {
+     "en": "Private by default",
+     "pl": "Prywatna z założenia"
+    },
+    "d": {
+     "en": "Data stays on the device. Kropla PRO is a one-time purchase for extras, nothing is locked behind a subscription.",
+     "pl": "Dane zostają na urządzeniu. Kropla PRO to jednorazowy zakup dodatków, nic nie jest zamknięte za subskrypcją."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "Free; Kropla PRO one-time",
+     "pl": "Darmowa; Kropla PRO jednorazowo"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "Polish, English",
+     "pl": "polski, angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "SwiftUI (iPhone), Kotlin + Compose (Android)",
+     "pl": "SwiftUI (iPhone), Kotlin + Compose (Android)"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "pendulum",
+  "name": "Pendulum: Rope Swing",
+  "type": "game",
+  "featured": true,
+  "color": "#F0C35C",
+  "genre": {
+   "en": "Timing game",
+   "pl": "Gra na timing"
+  },
+  "tagline": {
+   "en": "Hold to grab the rope, let go to fly. Timing is everything.",
+   "pl": "Przytrzymaj, żeby złapać linę, puść, żeby polecieć. Liczy się moment."
+  },
+  "short": {
+   "en": "Hold to grab the rope, let go to fly. A hundred levels in ten painted worlds and one daily run everyone plays the same day. Free to start, one purchase for the rest, no ads.",
+   "pl": "Przytrzymujesz, żeby złapać linę, puszczasz, żeby polecieć. Sto poziomów w dziesięciu światach i jeden dzienny poziom, ten sam dla wszystkich. Start za darmo, jeden zakup za resztę, bez reklam."
+  },
+  "card_sub": {
+   "en": "Hold, swing, let go",
+   "pl": "Złap linę, puść, leć"
+  },
+  "tags": [
+   {
+    "en": "Timing",
+    "pl": "Timing"
+   },
+   {
+    "en": "One tap",
+    "pl": "Jeden palec"
+   },
+   {
+    "en": "iPhone",
+    "pl": "iPhone"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "released",
+    "app_store": "https://apps.apple.com/app/id6805826905"
+   },
+   "web": {
+    "status": "prototype",
+    "url": "play/pendulum/"
+   }
+  },
+  "note": {
+   "en": "The browser prototype is an early cut; the iPhone game has 100 levels, ten worlds and a daily run.",
+   "pl": "Prototyp w przeglądarce to wczesna wersja; gra na iPhone'a ma 100 poziomów, dziesięć światów i poziom dnia."
+  },
+  "icon": "assets/icon-pendulum.webp",
+  "thumb": {
+   "src": "assets/thumb-pendulum.webp",
+   "w": 800,
+   "h": 800
+  },
+  "card": "assets/card-pendulum.webp",
+  "hero": "assets/shot-pendulum-swing.webp",
+  "hero_w": 720,
+  "hero_h": 1564,
+  "og_art": "assets/shot-pendulum-swing.webp",
+  "intro": {
+   "en": "A one-thumb momentum game: your release timing is graded EARLY, PERFECT or LATE, and momentum carries between swings. A hundred hand-made levels in ten painted worlds, hidden crystals on riskier routes, and one daily run that everyone plays the same day. Free to start, one purchase for the rest, no ads.",
+   "pl": "Gra na jeden kciuk: moment puszczenia liny jest oceniany jako EARLY, PERFECT albo LATE, a rozpęd przechodzi między huśtawkami. Sto ręcznie zrobionych poziomów w dziesięciu malowanych światach, ukryte kryształy na trudniejszych trasach i jeden dzienny poziom, ten sam dla wszystkich. Start za darmo, jeden zakup za resztę, bez reklam."
+  },
+  "privacy": "https://tomaszmatusiak-stack.github.io/legal/pendulum/privacy-policy.html",
+  "shots": [
+   {
+    "src": "assets/shot-pendulum.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Home screen with the world selector",
+     "pl": "Ekran główny z wyborem świata"
+    }
+   },
+   {
+    "src": "assets/shot-pendulum-swing.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Mid-swing in the canyon world",
+     "pl": "W locie w świecie kanionu"
+    }
+   },
+   {
+    "src": "assets/shot-pendulum-journey.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Journey map with stars per level",
+     "pl": "Mapa podróży z gwiazdkami poziomów"
+    }
+   },
+   {
+    "src": "assets/shot-pendulum-daily.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Daily challenge",
+     "pl": "Wyzwanie dnia"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "Every level is beatable",
+     "pl": "Każdy poziom da się przejść"
+    },
+    "d": {
+     "en": "A simulator plays each level thousands of times before it ships; unwinnable or trivial levels never make it in.",
+     "pl": "Symulator gra każdy poziom tysiące razy przed wydaniem; poziomy niemożliwe albo banalne nie wchodzą."
+    }
+   },
+   {
+    "t": {
+     "en": "Ten painted worlds",
+     "pl": "Dziesięć malowanych światów"
+    },
+    "d": {
+     "en": "Canyon, mountains, caverns, forest, desert, ocean, volcano, glacier, storm, cosmos, each with its own music.",
+     "pl": "Kanion, góry, jaskinie, las, pustynia, ocean, wulkan, lodowiec, burza, kosmos, każdy z własną muzyką."
+    }
+   },
+   {
+    "t": {
+     "en": "Daily run",
+     "pl": "Poziom dnia"
+    },
+    "d": {
+     "en": "One level seeded from the date, identical for every player, with a Game Center leaderboard.",
+     "pl": "Jeden poziom z daty, identyczny dla wszystkich, z tablicą wyników Game Center."
+    }
+   },
+   {
+    "t": {
+     "en": "Six skins",
+     "pl": "Sześć skinów"
+    },
+    "d": {
+     "en": "Three free, three with the one-time unlock that also opens worlds 4–10.",
+     "pl": "Trzy darmowe, trzy z jednorazowym odblokowaniem, które otwiera też światy 4–10."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "Free to start; one purchase for worlds 4–10",
+     "pl": "Start za darmo; jeden zakup za światy 4–10"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "English",
+     "pl": "angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "Native SwiftUI, no third-party SDKs",
+     "pl": "Natywny SwiftUI, bez zewnętrznych SDK"
+    }
+   }
+  ],
+  "trailer": {
+   "src": {
+    "en": "assets/pendulum-trailer-en.mp4",
+    "pl": "assets/pendulum-trailer-pl.mp4"
+   },
+   "poster": "assets/pendulum-trailer-poster.webp",
+   "w": 720,
+   "h": 1280
+  },
+  "app_store_id": "6805826905"
+ },
+ {
+  "slug": "tare",
+  "name": "Tare – Weight Tracker",
+  "type": "app",
+  "featured": false,
+  "color": "#16A05D",
+  "genre": {
+   "en": "Weight log",
+   "pl": "Dziennik wagi"
+  },
+  "tagline": {
+   "en": "One entry a day, a trend you can trust, nothing leaves your phone.",
+   "pl": "Jeden pomiar dziennie, trend, któremu ufasz, nic nie wychodzi poza telefon."
+  },
+  "short": {
+   "en": "A private weight log: one entry a day, a 7-day trend instead of bathroom-scale noise, body measurements and BMI with its WHO source. Fully offline, no account, no ads, free.",
+   "pl": "Prywatny dziennik wagi: jeden pomiar dziennie, trend 7-dniowy zamiast szumu z wagi, wymiary ciała i BMI ze źródłem WHO. W całości offline, bez konta, bez reklam, za darmo."
+  },
+  "card_sub": {
+   "en": "A private weight log",
+   "pl": "Prywatny dziennik wagi"
+  },
+  "tags": [
+   {
+    "en": "Health",
+    "pl": "Zdrowie"
+   },
+   {
+    "en": "Offline",
+    "pl": "Offline"
+   },
+   {
+    "en": "Free",
+    "pl": "Darmowa"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "released",
+    "app_store": "https://apps.apple.com/app/id6829693551"
+   },
+   "android": {
+    "status": "planned"
+   }
+  },
+  "icon": "assets/icon-tare.webp",
+  "thumb": {
+   "src": "assets/thumb-tare.webp",
+   "w": 800,
+   "h": 800
+  },
+  "hero": "assets/shot-tare.webp",
+  "hero_w": 720,
+  "hero_h": 1564,
+  "og_art": "assets/shot-tare.webp",
+  "intro": {
+   "en": "Tare is a private weight log. Enter today's weight in two taps and read the 7-day trend instead of the daily noise of a bathroom scale. Track waist and other measurements, see your BMI with the WHO classification and its source one tap away, set a goal and get a projected date. Fully offline: no account, no ads, no analytics, no in-app purchases. Your backup is a file you own.",
+   "pl": "Tare to prywatny dziennik wagi. Wpisujesz dzisiejszą wagę dwoma dotknięciami i czytasz trend 7-dniowy zamiast dziennego szumu z wagi łazienkowej. Mierzysz talię i inne obwody, widzisz BMI z klasyfikacją WHO i źródłem pod ręką, ustawiasz cel i dostajesz prognozowaną datę. W całości offline: bez konta, reklam, analityki i zakupów. Kopia zapasowa to plik, który należy do Ciebie."
+  },
+  "privacy": "https://tomaszmatusiak-stack.github.io/legal/weight-tracker/privacy-policy.html",
+  "shots": [
+   {
+    "src": "assets/shot-tare.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Home screen with the weight chart",
+     "pl": "Ekran główny z wykresem wagi"
+    }
+   },
+   {
+    "src": "assets/shot-tare-stats.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Statistics and weekly trend",
+     "pl": "Statystyki i trend tygodniowy"
+    }
+   },
+   {
+    "src": "assets/shot-tare-measurements.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Body measurements",
+     "pl": "Wymiary ciała"
+    }
+   },
+   {
+    "src": "assets/shot-tare-dark.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Dark mode",
+     "pl": "Tryb ciemny"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "Two taps a day",
+     "pl": "Dwa dotknięcia dziennie"
+    },
+    "d": {
+     "en": "A wheel with quick nudges or a keypad. One entry per day; a correction replaces it, so history stays clean.",
+     "pl": "Kółko z podpowiedziami albo klawiatura. Jeden pomiar dziennie; poprawka go zastępuje, więc historia zostaje czysta."
+    }
+   },
+   {
+    "t": {
+     "en": "Trend, not noise",
+     "pl": "Trend, nie szum"
+    },
+    "d": {
+     "en": "A 7-day average line, weekly pace and a projected date for your goal.",
+     "pl": "Linia średniej 7 dni, tempo tygodniowe i prognozowana data osiągnięcia celu."
+    }
+   },
+   {
+    "t": {
+     "en": "BMI with its source",
+     "pl": "BMI ze źródłem"
+    },
+    "d": {
+     "en": "WHO categories with the full ranges and a link to the source, marked as indicative, not medical advice.",
+     "pl": "Kategorie WHO z pełnymi zakresami i linkiem do źródła, oznaczone jako orientacyjne, nie porada medyczna."
+    }
+   },
+   {
+    "t": {
+     "en": "Yours, offline",
+     "pl": "Twoje, offline"
+    },
+    "d": {
+     "en": "No account, no ads, no analytics. Export and import your own backup file.",
+     "pl": "Bez konta, reklam i analityki. Eksport i import własnej kopii zapasowej."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "Free, no purchases",
+     "pl": "Darmowa, bez zakupów"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "English, Polish",
+     "pl": "polski, angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "Flutter, data stored only on the device",
+     "pl": "Flutter, dane tylko na urządzeniu"
+    }
+   }
+  ],
+  "signup_key": "weight-tracker"
+ },
+ {
+  "slug": "turniej",
+  "name": "Turniej",
+  "type": "app",
+  "featured": false,
+  "color": "#3ECF8E",
+  "genre": {
+   "en": "1v1 tournaments",
+   "pl": "Turnieje 1 na 1"
+  },
+  "tagline": {
+   "en": "Type the players, pick round-robin or knockout, draw the pairs. The table keeps itself.",
+   "pl": "Wpisz graczy, wybierz tryb, wylosuj pary. Tabela liczy się sama."
+  },
+  "short": {
+   "en": "Run a 1v1 football tournament in minutes: players, round robin or knockout, random pairs, match timer with a whistle. Works offline, no account.",
+   "pl": "Turniej piłkarski 1 na 1 w kilka minut: lista graczy, liga albo puchar, losowanie par, stoper meczu z gwizdkiem. Działa offline, bez konta."
+  },
+  "card_sub": {
+   "en": "Football tournaments in minutes",
+   "pl": "Turniej piłkarski w kilka minut"
+  },
+  "tags": [
+   {
+    "en": "Tool",
+    "pl": "Narzędzie"
+   },
+   {
+    "en": "Football",
+    "pl": "Piłka"
+   },
+   {
+    "en": "Offline",
+    "pl": "Offline"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "planned"
+   },
+   "android": {
+    "status": "soon"
+   },
+   "web": {
+    "status": "live",
+    "url": "play/turniej/"
+   }
+  },
+  "icon": "assets/icon-turniej.webp",
+  "thumb": {
+   "src": "assets/thumb-turniej.webp",
+   "w": 960,
+   "h": 600
+  },
+  "hero": "assets/shot-turniej-1.webp",
+  "hero_w": 720,
+  "hero_h": 1560,
+  "og_art": "assets/shot-turniej-1.webp",
+  "intro": {
+   "en": "Made for football evenings on the console or the table-football league at work: every player against every player, or a knockout bracket with byes. Enter results, the standings and the next matches update themselves, and a stopwatch is built in. Everything stays on the device.",
+   "pl": "Dla wieczorów z piłką na konsoli albo ligi piłkarzyków w pracy: każdy z każdym albo puchar z drabinką i wolnymi losami. Wpisujesz wyniki, tabela i kolejne mecze liczą się same, stoper jest wbudowany. Wszystko zostaje na urządzeniu."
+  },
+  "shots": [
+   {
+    "src": "assets/shot-turniej-1.webp",
+    "w": 720,
+    "h": 1560,
+    "alt": {
+     "en": "New tournament: players and mode",
+     "pl": "Nowy turniej: gracze i tryb"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "Two formats",
+     "pl": "Dwa formaty"
+    },
+    "d": {
+     "en": "Round-robin with a full table, or a knockout bracket that handles odd player counts with byes.",
+     "pl": "Każdy z każdym z pełną tabelą albo puchar z drabinką, która radzi sobie z nieparzystą liczbą graczy."
+    }
+   },
+   {
+    "t": {
+     "en": "Results in, table out",
+     "pl": "Wpisujesz wynik, reszta sama"
+    },
+    "d": {
+     "en": "Points, goal difference and head-to-head are sorted the football way.",
+     "pl": "Punkty, bilans bramek i bezpośrednie mecze liczone po piłkarsku."
+    }
+   },
+   {
+    "t": {
+     "en": "Built-in stopwatch",
+     "pl": "Wbudowany stoper"
+    },
+    "d": {
+     "en": "Match halves of any length, right next to the score.",
+     "pl": "Połowy dowolnej długości, tuż obok wyniku."
+    }
+   },
+   {
+    "t": {
+     "en": "No backend",
+     "pl": "Bez serwera"
+    },
+    "d": {
+     "en": "Nothing is sent anywhere; tournaments live on the device and can be exported.",
+     "pl": "Nic nie jest nigdzie wysyłane; turnieje zostają na urządzeniu i można je wyeksportować."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "Free",
+     "pl": "Darmowa"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "Polish, English",
+     "pl": "polski, angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "Flutter",
+     "pl": "Flutter"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "firewisp",
+  "name": "Firewisp",
+  "type": "app",
+  "featured": false,
+  "color": "#FF8A43",
+  "genre": {
+   "en": "Goals with Iskra",
+   "pl": "Cele z Iskrą"
+  },
+  "tagline": {
+   "en": "Tell Iskra what you want to achieve. She turns it into a route and keeps your streak alive.",
+   "pl": "Powiedz Iskrze, co chcesz osiągnąć. Rozpisze to na trasę i przypilnuje serii."
+  },
+  "short": {
+   "en": "Tell Iskra, your companion in the app, what you want to achieve. She asks a few questions, lays the goal out as a route of weeks and milestones, then keeps your streak alive. No forms, just talk.",
+   "pl": "Mówisz Iskrze, swojej towarzyszce w apce, co chcesz osiągnąć. Dopytuje, układa cel w trasę z tygodni i kamieni milowych, a potem pilnuje, żeby seria nie zgasła. Bez formularzy, po prostu piszesz."
+  },
+  "card_sub": {
+   "en": "Goals as a route, with a companion",
+   "pl": "Cele jako trasa, z towarzyszką"
+  },
+  "tags": [
+   {
+    "en": "Goals",
+    "pl": "Cele"
+   },
+   {
+    "en": "Streaks",
+    "pl": "Serie dni"
+   },
+   {
+    "en": "AI companion",
+    "pl": "Towarzyszka AI"
+   }
+  ],
+  "platforms": {
+   "ios": {
+    "status": "dev"
+   },
+   "android": {
+    "status": "dev"
+   }
+  },
+  "note": {
+   "en": "Firewisp is in development; a test build comes after the studio's first games are out. No date yet.",
+   "pl": "Firewisp jest w przygotowaniu; wersja testowa pojawi się po premierach pierwszych gier studia. Na razie bez daty."
+  },
+  "icon": "assets/icon-firewisp.webp",
+  "thumb": {
+   "src": "assets/thumb-firewisp.webp",
+   "w": 800,
+   "h": 800
+  },
+  "hero": "assets/thumb-firewisp.webp",
+  "hero_w": 800,
+  "hero_h": 800,
+  "og_art": "assets/thumb-firewisp.webp",
+  "intro": {
+   "en": "Iskra is a small flame and your companion in the app. You describe a goal in your own words, she asks a few questions and lays it out as weeks, milestones and concrete tasks for the next days. Finished steps light up, streaks keep you honest, and when you slip she adjusts instead of nagging. Goals, not forms.",
+   "pl": "Iskra to mały płomyk i Twoja towarzyszka w apce. Opisujesz cel własnymi słowami, ona dopytuje i układa go w tygodnie, kamienie milowe i konkretne zadania na najbliższe dni. Skończone kroki się zapalają, serie trzymają w ryzach, a gdy coś się posypie, Iskra przekłada plan zamiast marudzić. Cele, nie formularze."
+  },
+  "privacy": "https://tomaszmatusiak-stack.github.io/legal/firewisp/index.html",
+  "shots": [
+   {
+    "src": "assets/shot-firewisp-route.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "A goal as a route: weeks, steps, progress ring",
+     "pl": "Cel jako trasa: tygodnie, kroki, pierścień postępu"
+    }
+   },
+   {
+    "src": "assets/shot-firewisp-plan.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Editing the plan: reorder steps, set deadlines",
+     "pl": "Edycja planu: kolejność kroków, terminy"
+    }
+   },
+   {
+    "src": "assets/shot-firewisp-done.webp",
+    "w": 720,
+    "h": 1564,
+    "alt": {
+     "en": "Milestone completed",
+     "pl": "Etap ukończony"
+    }
+   }
+  ],
+  "features": [
+   {
+    "t": {
+     "en": "Talk, don't fill forms",
+     "pl": "Mówisz, nie wypełniasz"
+    },
+    "d": {
+     "en": "Describe the goal; Iskra asks what she needs and builds the route.",
+     "pl": "Opisujesz cel; Iskra dopytuje o to, czego jej brakuje, i buduje trasę."
+    }
+   },
+   {
+    "t": {
+     "en": "Weeks and milestones",
+     "pl": "Tygodnie i kamienie milowe"
+    },
+    "d": {
+     "en": "Big goals become small steps with deadlines you can move.",
+     "pl": "Duże cele stają się małymi krokami z terminami, które możesz przesuwać."
+    }
+   },
+   {
+    "t": {
+     "en": "Streaks and celebrations",
+     "pl": "Serie i świętowanie"
+    },
+    "d": {
+     "en": "Finished steps earn XP and a little confetti; missed days get a plan, not guilt.",
+     "pl": "Skończone kroki dają XP i konfetti; zaległe dni dostają plan, nie wyrzuty."
+    }
+   },
+   {
+    "t": {
+     "en": "Your data, your account",
+     "pl": "Twoje dane, Twoje konto"
+    },
+    "d": {
+     "en": "Sync between devices through your account; the AI key never lives on the phone.",
+     "pl": "Synchronizacja między urządzeniami przez Twoje konto; klucz AI nigdy nie jest w telefonie."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "k": {
+     "en": "Price",
+     "pl": "Cena"
+    },
+    "v": {
+     "en": "Free to start; flame packs for AI planning",
+     "pl": "Start za darmo; pakiety płomyków na planowanie AI"
+    }
+   },
+   {
+    "k": {
+     "en": "Languages",
+     "pl": "Języki"
+    },
+    "v": {
+     "en": "Polish, English",
+     "pl": "polski, angielski"
+    }
+   },
+   {
+    "k": {
+     "en": "Made with",
+     "pl": "Technologia"
+    },
+    "v": {
+     "en": "Flutter, Supabase, Claude",
+     "pl": "Flutter, Supabase, Claude"
+    }
+   }
+  ]
+ }
 ]

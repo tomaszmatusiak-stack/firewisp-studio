@@ -1,0 +1,2 @@
+/* generowane przez tools/build_site.py z src/products.json */
+window.FW_PRODUCTS = {"sushi-rush": {"n": "Sushi Rush", "ios": {"s": "open_beta", "url": "https://testflight.apple.com/join/V8ehNnvF"}, "android": {"s": "planned"}}, "bog-night": {"n": "Bog Night", "ios": {"s": "open_beta", "url": "https://testflight.apple.com/join/6S5ADs3W"}, "android": {"s": "planned"}}, "pendulum": {"n": "Pendulum", "ios": {"s": "released", "url": "https://apps.apple.com/app/id6805826905"}}, "turniej": {"n": "Turniej", "ios": {"s": "planned"}, "android": {"s": "soon"}}};

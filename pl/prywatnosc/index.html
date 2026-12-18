@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="pl">
 <head>
-<script>try{localStorage.setItem('fw-lang','pl');}catch(e){}</script>
 <meta charset="utf-8">
+<script>try{localStorage.setItem('fw-lang','pl');}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prywatność — Firewisp Studio</title>
-<meta name="description" content="Informacja o prywatności strony Firewisp Studio i listy beta.">
+<meta name="description" content="Co zapisuje strona Firewisp Studio i lista testerów, po co, i jak to usunąć.">
 <link rel="canonical" href="https://firewispstudio.com/pl/prywatnosc/">
 <link rel="alternate" hreflang="en" href="https://firewispstudio.com/privacy/">
 <link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/prywatnosc/">
@@ -13,16 +13,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Firewisp Studio">
 <meta property="og:title" content="Prywatność — Firewisp Studio">
-<meta property="og:description" content="Informacja o prywatności strony Firewisp Studio i listy beta.">
+<meta property="og:description" content="Co zapisuje strona Firewisp Studio i lista testerów, po co, i jak to usunąć.">
 <meta property="og:url" content="https://firewispstudio.com/pl/prywatnosc/">
 <meta property="og:image" content="https://firewispstudio.com/assets/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prywatność — Firewisp Studio">
 <meta property="og:locale" content="pl_PL"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Prywatność — Firewisp Studio">
-<meta name="twitter:description" content="Informacja o prywatności strony Firewisp Studio i listy beta.">
+<meta name="twitter:description" content="Co zapisuje strona Firewisp Studio i lista testerów, po co, i jak to usunąć.">
 <meta name="twitter:image" content="https://firewispstudio.com/assets/og.jpg">
-<meta name="theme-color" content="#0b0c10">
+<meta name="theme-color" content="#07131B">
 <link rel="icon" href="../../assets/icon-firewisp.webp" type="image/webp">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <link rel="preload" href="../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,23 +32,36 @@
 <script data-goatcounter="https://firewisp.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></symbol>
+  <symbol id="i-left" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l-6 6 6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l6 6-6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v11M5 9l5 5 5-5M4 17h12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10.5-6.5a1 1 0 0 0 0-1.8L9.5 4.6A1 1 0 0 0 8 5.5z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.6 3.2 2.3 4.9 4.1 6.6C17.9 10.3 19 12 19 14.4A7 7 0 0 1 5 14.4c0-1.9.7-3.4 1.9-4.8.3 1.3 1 2.2 2.1 2.8C8.8 9.2 9.6 6.1 12 2zm0 10.2c-1.5 1.5-2.4 2.7-2.4 4.1a2.4 2.4 0 1 0 4.8 0c0-1.4-.9-2.6-2.4-4.1z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 4-14 16-16-.5 10-5 15-14 15"/><path d="M4 20c3-4 6-7 10-10"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v3"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3.5 15 3.5 8.8A4.5 4.5 0 0 1 12 6.6a4.5 4.5 0 0 1 8.5 2.2c0 6.2-8.5 11.7-8.5 11.7z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8C6.9 7.5 5.4 8.4 4.6 9.8c-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8 2.1-1.2 2.9-2.4c.9-1.3 1.3-2.6 1.3-2.7 0 0-2.5-1-2.5-3.9zM14.1 5.9c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.2-.6 2.8-1.4z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="9" width="17" height="11.5" rx="2"/><path d="M3.5 13h17M12 9v11.5M12 9c-1.5-4-6-3.5-5 0M12 9c1.5-4 6-3.5 5 0"/></symbol>
+</svg>
 <a class="skip" href="#main">Przejdź do treści</a>
-<header class="site-header">
+<header class="site-header" id="top">
   <div class="container header-row">
-    <a class="brand" href="../" aria-label="Firewisp Studio"><img src="../../assets/icon-firewisp.webp" alt="" width="28" height="28"><span><b>Firewisp</b> <i>Studio</i></span></a>
-    <nav class="nav" id="nav" aria-label="Main">
-      <a href="../#games"><span>Gry</span></a>
-      <a href="../#apps"><span>Aplikacje</span></a>
-      <a href="../#about"><span>O studiu</span></a>
-      <a href="../#beta">Beta</a>
+    <a class="brand" href="../" aria-label="Firewisp Studio"><img src="../../assets/icon-firewisp.webp" alt="" width="30" height="30"><span>Firewisp <i>Studio</i></span></a>
+    <nav class="nav" id="nav" aria-label="Główna">
+      <a href="../#games" data-spy="games">Gry</a>
+      <a href="../#apps" data-spy="apps">Aplikacje</a>
+      <a href="../beta/" data-spy="beta">Testy beta</a>
+      <a href="../#about" data-spy="about">O studiu</a>
     </nav>
     <div class="header-actions">
-      <div class="lang" role="group" aria-label="Language / Język"><a href="../../privacy/" lang="en" aria-current="false" data-set-lang="en">EN</a><span class="sep" aria-hidden="true">/</span><a href="#" lang="pl" aria-current="page" data-set-lang="pl">PL</a></div>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">
-        <span class="sr-only">Menu</span>
-        <svg class="bars" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
-        <svg class="x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
-      </button>
+      <div class="lang" role="group" aria-label="Language / Język"><a href="#" lang="pl" hreflang="pl" aria-current="page" data-set-lang="pl">PL</a><span class="sep" aria-hidden="true">/</span><a href="../../privacy/" lang="en" hreflang="en" aria-current="false" data-set-lang="en">EN</a></div>
+      <a class="btn btn-primary btn-sm header-cta" href="../beta/#join" data-ev="hero_beta_click" data-place="header">Zostań testerem</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="sr-only">Menu</span><svg class="bars" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg><svg class="x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
     </div>
   </div>
 </header>
@@ -58,17 +72,20 @@
     <div>
       <span class="meta">Prywatność</span>
       <h1>Informacja o prywatności</h1>
-      <p class="muted">Ostatnia aktualizacja: 20 października 2026</p>
+      <p class="muted">Ostatnia aktualizacja: 18 grudnia 2026</p>
       <h2>Kto</h2>
       <p>Tę stronę i wymienione na niej aplikacje tworzy Tomasz Matusiak, działający jako Firewisp Studio, Polska. Kontakt: <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a>.</p>
       <h2>Ta strona</h2>
       <p>Strona jest statyczna. Jest hostowana na GitHub Pages, który prowadzi standardowe logi serwera (adres IP, czas żądania) przez ograniczony czas, zgodnie z polityką prywatności GitHuba. Czcionki są serwowane z tej strony, nie od firm trzecich. Wybór języka zapisujemy tylko w Twojej przeglądarce.</p>
-      <p>Żeby wiedzieć, ile osób wchodzi i które strony otwierają, strona używa <a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a>, otwartego licznika, który nie ustawia plików cookie i nie przechowuje danych osobowych: zapisuje stronę, źródło wejścia, rozmiar ekranu, typ przeglądarki i kraj, bez zachowywania adresu IP. Liczy też kliknięcia w przyciski prowadzące do App Store, bety w TestFlight albo gry w przeglądarce, jako samą liczbę dla każdego przycisku. Nie ma reklam ani śledzenia na innych stronach. Bez tego licznika nie dałoby się stwierdzić, czy ktokolwiek tu zagląda.</p>
-      <h2>Lista beta</h2>
-      <p>Jeśli dołączysz do listy beta, zapisujemy Twój adres e-mail, stronę, z której przyszło zgłoszenie, język przeglądarki i czas zapisu, w bazie hostowanej przez Supabase w UE (Irlandia). Używamy ich w jednym celu: żeby wysłać Ci linki do testowych wersji naszych gier i aplikacji, kilka razy w roku. Nie udostępniamy, nie sprzedajemy ani nie używamy ich do marketingu czegokolwiek innego.</p>
-      <p>Podstawa prawna: Twoja zgoda (art. 6 ust. 1 lit. a RODO). Możesz ją cofnąć w każdej chwili, odpowiadając na dowolny nasz mail albo pisząc na adres powyżej; wtedy usuwamy Twój wpis. Masz też prawo dostępu do danych, ich poprawienia, przeniesienia oraz skargi do organu nadzorczego (w Polsce: UODO).</p>
+      <p>Żeby wiedzieć, ile osób wchodzi i które strony otwierają, strona używa <a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a>, otwartego licznika, który nie ustawia plików cookie i nie przechowuje danych osobowych: zapisuje stronę, źródło wejścia, rozmiar ekranu, typ przeglądarki i kraj, bez zachowywania adresu IP. Liczy też kilka zdarzeń jako same liczby: kliknięcia w przyciski prowadzące do App Store, Google Play, bety w TestFlight albo gry w przeglądarce, otwarcie strony dla testerów oraz rozpoczęcie, wysłanie i ukończenie formularza zapisu. Każde zliczenie zawiera tylko nazwę gry lub aplikacji, platformę (iPhone albo Android) i miejsce na stronie, nigdy Twój adres e-mail ani nic innego, co wpisujesz.</p>
+      <p>Jeśli trafisz tu z reklamy albo wpisu, którego link ma etykietę kampanii (parametry <code>utm_…</code>), etykieta ta jest trzymana w przeglądarce do zamknięcia karty, dołączana do tych zliczeń i zapisywana razem z Twoim zgłoszeniem, jeśli je wyślesz, żebym wiedział, która kampania przyprowadziła testerów. Opisuje kampanię, nie Ciebie. Nie ma reklam ani śledzenia na innych stronach. Bez tego licznika nie dałoby się stwierdzić, czy ktokolwiek tu zagląda.</p>
+      <h2>Lista testerów i powiadomienia o premierach</h2>
+      <p>Formularz zapisu prosi o jedno: adres e-mail. Razem z nim zapisujemy to, co wybierasz w formularzu (czy chcesz testować, czy tylko dowiedzieć się o premierze, rodzaj telefonu: iPhone, Android albo oba, wybrane gry i aplikacje oraz to, czy chcesz zaproszenia do przyszłych testów), stronę, z której przyszło zgłoszenie, etykietę kampanii, jeśli była, język strony i czas zapisu. Dane są w bazie hostowanej przez Supabase w UE (Irlandia).</p>
+      <p>Używamy ich do tego, o co prosisz, i do niczego więcej: zaproszeń do wersji testowych i krótkiego pytania o to, jak poszedł test, albo, jeśli wybierasz tylko powiadomienie o premierze, jednej wiadomości, gdy produkt wyjdzie. Kilka maili w roku, każdy z linkiem do wypisania. Nie udostępniamy, nie sprzedajemy ani nie używamy ich do marketingu czegokolwiek innego. Ponowny zapis tym samym adresem aktualizuje Twoje wybory, zamiast tworzyć drugi wpis.</p>
+      <p>Otwarte bety nie wymagają zapisu: przyciski „Dołącz do testów” prowadzą prosto do TestFlight firmy Apple, który działa na zasadach jej polityki prywatności. Nie widzimy Twojego adresu e-mail z TestFlight, chyba że wyślesz przez niego opinię.</p>
+      <p>Podstawa prawna: Twoja zgoda (art. 6 ust. 1 lit. a RODO). Możesz ją cofnąć w każdej chwili, klikając link do wypisania, odpowiadając na dowolny nasz mail albo pisząc na adres powyżej; wtedy usuwamy Twój wpis. Masz też prawo dostępu do danych, ich poprawienia, przeniesienia oraz skargi do organu nadzorczego (w Polsce: UODO).</p>
       <h2>Granie w przeglądarce</h2>
-      <p>Sushi Rush uruchomiony w przeglądarce zapisuje postęp w pamięci lokalnej przeglądarki, tylko na Twoim urządzeniu. Nic nie jest wysyłane do nas.</p>
+      <p>Gry uruchamiane w przeglądarce (Sushi Rush, Bog Night, prototyp Pendulum, Turniej) zapisują postęp w pamięci lokalnej przeglądarki, tylko na Twoim urządzeniu. Nic z gry nie jest wysyłane do nas. Strona wokół gry zlicza, że została otwarta, i może pokazać małe zaproszenie do wersji testowej; to, że je zamykasz, jest pamiętane tylko w Twojej przeglądarce.</p>
       <h2>Nasze aplikacje</h2>
       <p>Każda aplikacja ma własną politykę prywatności, dostępną w aplikacji i na jej stronie w sklepie: <a href="https://tomaszmatusiak-stack.github.io/legal/kropla/polityka-prywatnosci.html">Kropla</a>, <a href="https://tomaszmatusiak-stack.github.io/legal/pendulum/privacy-policy.html">Pendulum</a>, <a href="https://tomaszmatusiak-stack.github.io/legal/firewisp/index.html">Iskra</a>.</p>
     </div>
@@ -76,27 +93,27 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
-    <span>© 2026 Firewisp Studio · Tomasz Matusiak</span>
-    <span><a href="../"><span>← Wróć do studia</span></a></span>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <a class="brand" href="../"><img src="../../assets/icon-firewisp.webp" alt="" width="30" height="30" loading="lazy"><span>Firewisp <i>Studio</i></span></a>
+        <span class="tagline">Niezależne gry i aplikacje z Polski.</span>
+      </div>
+      <nav class="footer-links" aria-label="Stopka">
+        <a href="../#games">Gry</a><a href="../#apps">Aplikacje</a><a href="../beta/">Testy beta</a><a href="../#about">O studiu</a>
+        <a href="../prywatnosc/">Prywatność</a>
+        <a href="mailto:hello@firewispstudio.com">hello@firewispstudio.com</a>
+      </nav>
+    </div>
+    <div class="footer-products"><a href="../sushi-rush/">Sushi Rush</a><a href="../bog-night/">Bog Night</a><a href="../skip/">Skip</a><a href="../saltfire/">Saltfire</a><a href="../kropla/">Kropla</a><a href="../pendulum/">Pendulum</a><a href="../tare/">Tare – Weight Tracker</a><a href="../turniej/">Turniej</a><a href="../firewisp/">Firewisp</a><a href="https://github.com/tomaszmatusiak-stack/firewisp-studio" rel="noopener">GitHub</a></div>
+    <div class="footer-bottom">
+      <span>© 2026 Firewisp Studio · Tomasz Matusiak</span>
+      <span>Zrobione w Polsce. Bez ciasteczek i reklam.</span>
+    </div>
   </div>
 </footer>
 
-<script>
-  const TITLES = { en: 'Privacy — Firewisp Studio', pl: 'Prywatność — Firewisp Studio' };
-  const setLang = (l) => { document.documentElement.lang = l; document.querySelectorAll('[data-l]').forEach(el => el.toggleAttribute('data-l-active', el.dataset.l === l)); document.querySelectorAll('[data-set-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === l))); document.title = TITLES[l]; try { localStorage.setItem('fw-lang', l); } catch (e) {} };
-  let lang = 'en'; try { lang = localStorage.getItem('fw-lang') || (navigator.language.toLowerCase().startsWith('pl') ? 'pl' : 'en'); } catch (e) {}
-  setLang(lang);
-  document.querySelectorAll('[data-set-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.setLang)));
-  const menuBtn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
-  menuBtn.addEventListener('click', () => { const open = nav.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', String(open)); });
-  const header = document.querySelector('.site-header'); const onScroll = () => header.classList.toggle('scrolled', scrollY > 8); addEventListener('scroll', onScroll, { passive: true }); onScroll();
-</script>
-<script>
-  // język strony = adres (/ = EN, /pl/ = PL); wybór zapisany dla gier; na "/" pierwsza wizyta z polską przeglądarką idzie do /pl/
-  (function(){ var L=document.documentElement.lang; try{ localStorage.setItem('fw-lang', L); }catch(e){}
-    document.querySelectorAll('[data-set-lang]').forEach(function(a){ a.addEventListener('click', function(){ try{ localStorage.setItem('fw-lang', a.dataset.setLang); sessionStorage.setItem('fw-lang-chosen','1'); }catch(e){} }); });
-  })();
-</script>
+<script>window.FW={"lang":"pl","home":"../","root":"../../","sb":["https://haixyslyqiwjqdjhffsu.supabase.co","sb_publishable_D4B8k0LfShWTMxfgq1AMHg_Zu3CjXid"],"contact":"hello@firewispstudio.com"};</script>
+<script src="../../assets/fw.js" defer></script>
 </body>
 </html>

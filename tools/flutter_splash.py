@@ -21,6 +21,7 @@ ap.add_argument('--landscape', action='store_true'); ap.add_argument('--descript
 a = ap.parse_args()
 web = pathlib.Path(a.dir) / 'web'
 T = html.escape(a.title)
+SLUG = pathlib.Path(a.dir).resolve().name   # play/<slug>: tak samo nazywa się produkt w src/products.json
 logo_html = f'<img class="logo" src="{a.logo}" alt="">' if a.logo else f'<div class="logo-text">{T}</div>'
 rot = ('<p class="hint" data-l="en">Best played with the phone turned sideways.</p>'
        '<p class="hint" data-l="pl">Najlepiej gra się z telefonem obróconym bokiem.</p>') if a.landscape else ''
@@ -136,6 +137,8 @@ index = f'''<!DOCTYPE html>
     }})();
   </script>
   <script src="flutter_bootstrap.js" async></script>
+<script src="../../assets/products.js" defer></script>
+<script src="../../assets/play-cta.js" defer data-game="{SLUG}"></script>
 </body>
 </html>
 '''

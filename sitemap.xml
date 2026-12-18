@@ -1,29 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://firewispstudio.com/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/privacy/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/prywatnosc/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/sushi-rush/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/bog-night/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/skip/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/saltfire/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/kropla/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pendulum/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/tare/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/turniej/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/firewisp/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/sushi-rush/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/bog-night/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/skip/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/saltfire/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/kropla/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/pendulum/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/tare/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/turniej/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/pl/firewisp/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/play/sushi-rush/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/play/bog-night/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/play/turniej/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://firewispstudio.com/play/pendulum/</loc><lastmod>2026-12-15</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://firewispstudio.com/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/"/></url>
+  <url><loc>https://firewispstudio.com/pl/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/"/></url>
+  <url><loc>https://firewispstudio.com/beta/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/beta/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/beta/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/beta/"/></url>
+  <url><loc>https://firewispstudio.com/pl/beta/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/beta/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/beta/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/beta/"/></url>
+  <url><loc>https://firewispstudio.com/privacy/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/privacy/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/prywatnosc/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/privacy/"/></url>
+  <url><loc>https://firewispstudio.com/pl/prywatnosc/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/privacy/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/prywatnosc/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/privacy/"/></url>
+  <url><loc>https://firewispstudio.com/sushi-rush/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/sushi-rush/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/sushi-rush/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/sushi-rush/"/></url>
+  <url><loc>https://firewispstudio.com/pl/sushi-rush/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/sushi-rush/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/sushi-rush/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/sushi-rush/"/></url>
+  <url><loc>https://firewispstudio.com/bog-night/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/bog-night/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/bog-night/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/bog-night/"/></url>
+  <url><loc>https://firewispstudio.com/pl/bog-night/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/bog-night/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/bog-night/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/bog-night/"/></url>
+  <url><loc>https://firewispstudio.com/skip/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/skip/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/skip/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/skip/"/></url>
+  <url><loc>https://firewispstudio.com/pl/skip/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/skip/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/skip/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/skip/"/></url>
+  <url><loc>https://firewispstudio.com/saltfire/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/saltfire/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/saltfire/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/saltfire/"/></url>
+  <url><loc>https://firewispstudio.com/pl/saltfire/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/saltfire/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/saltfire/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/saltfire/"/></url>
+  <url><loc>https://firewispstudio.com/kropla/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/kropla/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/kropla/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/kropla/"/></url>
+  <url><loc>https://firewispstudio.com/pl/kropla/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/kropla/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/kropla/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/kropla/"/></url>
+  <url><loc>https://firewispstudio.com/pendulum/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/pendulum/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/pendulum/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/pendulum/"/></url>
+  <url><loc>https://firewispstudio.com/pl/pendulum/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/pendulum/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/pendulum/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/pendulum/"/></url>
+  <url><loc>https://firewispstudio.com/tare/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/tare/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/tare/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/tare/"/></url>
+  <url><loc>https://firewispstudio.com/pl/tare/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/tare/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/tare/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/tare/"/></url>
+  <url><loc>https://firewispstudio.com/turniej/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/turniej/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/turniej/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/turniej/"/></url>
+  <url><loc>https://firewispstudio.com/pl/turniej/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/turniej/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/turniej/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/turniej/"/></url>
+  <url><loc>https://firewispstudio.com/firewisp/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/firewisp/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/firewisp/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/firewisp/"/></url>
+  <url><loc>https://firewispstudio.com/pl/firewisp/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://firewispstudio.com/firewisp/"/><xhtml:link rel="alternate" hreflang="pl" href="https://firewispstudio.com/pl/firewisp/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://firewispstudio.com/firewisp/"/></url>
+  <url><loc>https://firewispstudio.com/play/sushi-rush/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://firewispstudio.com/play/bog-night/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://firewispstudio.com/play/pendulum/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://firewispstudio.com/play/turniej/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

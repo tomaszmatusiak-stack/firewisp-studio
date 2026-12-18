@@ -3,6 +3,7 @@ Allow: /
 Disallow: /src/
 Disallow: /tools/
 Disallow: /lab/
+Disallow: /docs/
 Disallow: /feedback/
 Disallow: /pl/opinia/
 Sitemap: https://firewispstudio.com/sitemap.xml
