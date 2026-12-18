@@ -99,9 +99,9 @@ Formularz wywołuje funkcję `beta_signup` w projekcie Supabase wskazanym w `src
 
 Wdrożenie (jednorazowo, w katalogu `~/claude/mobile/firewisp`):
 
-1. Projekt Supabase musi być aktywny. **18.12.2026 projekt `iskra`, na który wskazuje strona, jest wstrzymany, więc formularz na produkcji nie zapisuje.** Trzeba go wznowić w panelu Supabase albo założyć osobny projekt i wpisać jego adres oraz klucz publiczny (`sb_publishable_…`) do `src/site.json`.
+1. Potrzebny jest osobny projekt Supabase `firewisp-studio` (decyzja z 5.11.2026, opis w `docs/beta-automat.md`): ta sama organizacja, Frankfurt, plan Free. Zakłada go właściciel w panelu Supabase. Projekt `iskra`, na który strona wskazuje dziś, jest celowo wstrzymany, więc **formularz na produkcji nie zapisuje, dopóki nowy projekt nie powstanie**. Potem `supabase link --project-ref NOWY_REF`, a adres i klucz publiczny (`sb_publishable_…`) trafiają do `src/site.json`.
 2. `supabase db push` wgrywa migrację `supabase/migrations/20261218120000_beta_signup_intents.sql`. Migracja tylko dodaje kolumny `intents`, `utm`, `updated_at` i funkcję `beta_signup`; niczego nie usuwa.
-3. `supabase functions deploy beta-mailer`: automat mailowy pomija zapisy „tylko premiera” i rozumie „zapraszaj mnie do przyszłych testów”.
+3. Automat mailowy (wymaga konta Resend, można później): `./tool/beta_mailer_deploy.sh …` według `docs/beta-automat.md`. Pomija zapisy „tylko premiera” i rozumie „zapraszaj mnie do przyszłych testów”.
 4. `python3 tools/build_site.py` i publikacja strony.
 
 W kodzie strony jest wyłącznie klucz publiczny. Klucza `service_role` nie wolno tam wpisywać.
