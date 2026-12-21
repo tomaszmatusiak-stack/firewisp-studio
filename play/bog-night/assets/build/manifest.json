@@ -1,38 +1,8972 @@
 {
- "wilkolak_run_0": {
-  "file": "anim/wilkolak_run_0.webp",
-  "w": 584,
-  "h": 329,
+ "bebok3d_attack_0": {
+  "file": "anim/bebok3d_attack_0.webp",
+  "w": 232,
+  "h": 256,
   "cat": "anim"
  },
- "wilkolak_run_1": {
-  "file": "anim/wilkolak_run_1.webp",
-  "w": 584,
-  "h": 329,
+ "bebok3d_attack_1": {
+  "file": "anim/bebok3d_attack_1.webp",
+  "w": 232,
+  "h": 256,
   "cat": "anim"
  },
- "wilkolak_run_2": {
-  "file": "anim/wilkolak_run_2.webp",
-  "w": 584,
-  "h": 329,
+ "bebok3d_attack_10": {
+  "file": "anim/bebok3d_attack_10.webp",
+  "w": 232,
+  "h": 256,
   "cat": "anim"
  },
- "wilkolak_run_3": {
-  "file": "anim/wilkolak_run_3.webp",
-  "w": 584,
-  "h": 329,
+ "bebok3d_attack_11": {
+  "file": "anim/bebok3d_attack_11.webp",
+  "w": 232,
+  "h": 256,
   "cat": "anim"
  },
- "wilkolak_run_4": {
-  "file": "anim/wilkolak_run_4.webp",
-  "w": 584,
-  "h": 329,
+ "bebok3d_attack_2": {
+  "file": "anim/bebok3d_attack_2.webp",
+  "w": 232,
+  "h": 256,
   "cat": "anim"
  },
- "wilkolak_run_5": {
-  "file": "anim/wilkolak_run_5.webp",
-  "w": 584,
-  "h": 329,
+ "bebok3d_attack_3": {
+  "file": "anim/bebok3d_attack_3.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_attack_4": {
+  "file": "anim/bebok3d_attack_4.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_attack_5": {
+  "file": "anim/bebok3d_attack_5.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_attack_6": {
+  "file": "anim/bebok3d_attack_6.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_attack_7": {
+  "file": "anim/bebok3d_attack_7.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_attack_8": {
+  "file": "anim/bebok3d_attack_8.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_attack_9": {
+  "file": "anim/bebok3d_attack_9.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_0": {
+  "file": "anim/bebok3d_death_0.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_1": {
+  "file": "anim/bebok3d_death_1.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_10": {
+  "file": "anim/bebok3d_death_10.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_11": {
+  "file": "anim/bebok3d_death_11.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_12": {
+  "file": "anim/bebok3d_death_12.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_13": {
+  "file": "anim/bebok3d_death_13.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_14": {
+  "file": "anim/bebok3d_death_14.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_15": {
+  "file": "anim/bebok3d_death_15.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_2": {
+  "file": "anim/bebok3d_death_2.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_3": {
+  "file": "anim/bebok3d_death_3.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_4": {
+  "file": "anim/bebok3d_death_4.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_5": {
+  "file": "anim/bebok3d_death_5.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_6": {
+  "file": "anim/bebok3d_death_6.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_7": {
+  "file": "anim/bebok3d_death_7.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_8": {
+  "file": "anim/bebok3d_death_8.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_death_9": {
+  "file": "anim/bebok3d_death_9.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_hit_0": {
+  "file": "anim/bebok3d_hit_0.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_hit_1": {
+  "file": "anim/bebok3d_hit_1.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_hit_2": {
+  "file": "anim/bebok3d_hit_2.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_hit_3": {
+  "file": "anim/bebok3d_hit_3.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_hit_4": {
+  "file": "anim/bebok3d_hit_4.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_hit_5": {
+  "file": "anim/bebok3d_hit_5.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_hit_6": {
+  "file": "anim/bebok3d_hit_6.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_hit_7": {
+  "file": "anim/bebok3d_hit_7.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_0": {
+  "file": "anim/bebok3d_walk_0.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_1": {
+  "file": "anim/bebok3d_walk_1.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_10": {
+  "file": "anim/bebok3d_walk_10.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_11": {
+  "file": "anim/bebok3d_walk_11.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_12": {
+  "file": "anim/bebok3d_walk_12.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_13": {
+  "file": "anim/bebok3d_walk_13.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_14": {
+  "file": "anim/bebok3d_walk_14.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_15": {
+  "file": "anim/bebok3d_walk_15.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_16": {
+  "file": "anim/bebok3d_walk_16.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_17": {
+  "file": "anim/bebok3d_walk_17.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_18": {
+  "file": "anim/bebok3d_walk_18.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_19": {
+  "file": "anim/bebok3d_walk_19.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_2": {
+  "file": "anim/bebok3d_walk_2.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_20": {
+  "file": "anim/bebok3d_walk_20.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_21": {
+  "file": "anim/bebok3d_walk_21.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_22": {
+  "file": "anim/bebok3d_walk_22.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_23": {
+  "file": "anim/bebok3d_walk_23.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_24": {
+  "file": "anim/bebok3d_walk_24.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_25": {
+  "file": "anim/bebok3d_walk_25.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_26": {
+  "file": "anim/bebok3d_walk_26.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_27": {
+  "file": "anim/bebok3d_walk_27.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_28": {
+  "file": "anim/bebok3d_walk_28.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_29": {
+  "file": "anim/bebok3d_walk_29.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_3": {
+  "file": "anim/bebok3d_walk_3.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_30": {
+  "file": "anim/bebok3d_walk_30.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_31": {
+  "file": "anim/bebok3d_walk_31.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_32": {
+  "file": "anim/bebok3d_walk_32.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_33": {
+  "file": "anim/bebok3d_walk_33.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_34": {
+  "file": "anim/bebok3d_walk_34.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_35": {
+  "file": "anim/bebok3d_walk_35.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_36": {
+  "file": "anim/bebok3d_walk_36.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_37": {
+  "file": "anim/bebok3d_walk_37.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_38": {
+  "file": "anim/bebok3d_walk_38.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_39": {
+  "file": "anim/bebok3d_walk_39.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_4": {
+  "file": "anim/bebok3d_walk_4.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_40": {
+  "file": "anim/bebok3d_walk_40.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_41": {
+  "file": "anim/bebok3d_walk_41.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_42": {
+  "file": "anim/bebok3d_walk_42.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_43": {
+  "file": "anim/bebok3d_walk_43.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_44": {
+  "file": "anim/bebok3d_walk_44.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_45": {
+  "file": "anim/bebok3d_walk_45.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_46": {
+  "file": "anim/bebok3d_walk_46.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_47": {
+  "file": "anim/bebok3d_walk_47.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_48": {
+  "file": "anim/bebok3d_walk_48.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_49": {
+  "file": "anim/bebok3d_walk_49.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_5": {
+  "file": "anim/bebok3d_walk_5.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_50": {
+  "file": "anim/bebok3d_walk_50.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_51": {
+  "file": "anim/bebok3d_walk_51.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_52": {
+  "file": "anim/bebok3d_walk_52.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_53": {
+  "file": "anim/bebok3d_walk_53.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_54": {
+  "file": "anim/bebok3d_walk_54.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_55": {
+  "file": "anim/bebok3d_walk_55.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_56": {
+  "file": "anim/bebok3d_walk_56.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_57": {
+  "file": "anim/bebok3d_walk_57.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_58": {
+  "file": "anim/bebok3d_walk_58.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_59": {
+  "file": "anim/bebok3d_walk_59.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_6": {
+  "file": "anim/bebok3d_walk_6.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_60": {
+  "file": "anim/bebok3d_walk_60.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_61": {
+  "file": "anim/bebok3d_walk_61.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_7": {
+  "file": "anim/bebok3d_walk_7.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_8": {
+  "file": "anim/bebok3d_walk_8.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bebok3d_walk_9": {
+  "file": "anim/bebok3d_walk_9.webp",
+  "w": 232,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_0": {
+  "file": "anim/bies3d_attack_0.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_1": {
+  "file": "anim/bies3d_attack_1.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_10": {
+  "file": "anim/bies3d_attack_10.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_11": {
+  "file": "anim/bies3d_attack_11.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_2": {
+  "file": "anim/bies3d_attack_2.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_3": {
+  "file": "anim/bies3d_attack_3.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_4": {
+  "file": "anim/bies3d_attack_4.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_5": {
+  "file": "anim/bies3d_attack_5.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_6": {
+  "file": "anim/bies3d_attack_6.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_7": {
+  "file": "anim/bies3d_attack_7.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_8": {
+  "file": "anim/bies3d_attack_8.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_attack_9": {
+  "file": "anim/bies3d_attack_9.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_0": {
+  "file": "anim/bies3d_death_0.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_1": {
+  "file": "anim/bies3d_death_1.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_10": {
+  "file": "anim/bies3d_death_10.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_11": {
+  "file": "anim/bies3d_death_11.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_12": {
+  "file": "anim/bies3d_death_12.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_13": {
+  "file": "anim/bies3d_death_13.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_14": {
+  "file": "anim/bies3d_death_14.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_15": {
+  "file": "anim/bies3d_death_15.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_2": {
+  "file": "anim/bies3d_death_2.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_3": {
+  "file": "anim/bies3d_death_3.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_4": {
+  "file": "anim/bies3d_death_4.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_5": {
+  "file": "anim/bies3d_death_5.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_6": {
+  "file": "anim/bies3d_death_6.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_7": {
+  "file": "anim/bies3d_death_7.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_8": {
+  "file": "anim/bies3d_death_8.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_death_9": {
+  "file": "anim/bies3d_death_9.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_hit_0": {
+  "file": "anim/bies3d_hit_0.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_hit_1": {
+  "file": "anim/bies3d_hit_1.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_hit_2": {
+  "file": "anim/bies3d_hit_2.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_hit_3": {
+  "file": "anim/bies3d_hit_3.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_hit_4": {
+  "file": "anim/bies3d_hit_4.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_hit_5": {
+  "file": "anim/bies3d_hit_5.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_hit_6": {
+  "file": "anim/bies3d_hit_6.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_hit_7": {
+  "file": "anim/bies3d_hit_7.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_0": {
+  "file": "anim/bies3d_walk_0.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_1": {
+  "file": "anim/bies3d_walk_1.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_10": {
+  "file": "anim/bies3d_walk_10.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_11": {
+  "file": "anim/bies3d_walk_11.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_12": {
+  "file": "anim/bies3d_walk_12.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_13": {
+  "file": "anim/bies3d_walk_13.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_14": {
+  "file": "anim/bies3d_walk_14.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_15": {
+  "file": "anim/bies3d_walk_15.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_16": {
+  "file": "anim/bies3d_walk_16.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_17": {
+  "file": "anim/bies3d_walk_17.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_18": {
+  "file": "anim/bies3d_walk_18.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_19": {
+  "file": "anim/bies3d_walk_19.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_2": {
+  "file": "anim/bies3d_walk_2.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_20": {
+  "file": "anim/bies3d_walk_20.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_21": {
+  "file": "anim/bies3d_walk_21.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_22": {
+  "file": "anim/bies3d_walk_22.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_23": {
+  "file": "anim/bies3d_walk_23.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_24": {
+  "file": "anim/bies3d_walk_24.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_25": {
+  "file": "anim/bies3d_walk_25.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_3": {
+  "file": "anim/bies3d_walk_3.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_4": {
+  "file": "anim/bies3d_walk_4.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_5": {
+  "file": "anim/bies3d_walk_5.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_6": {
+  "file": "anim/bies3d_walk_6.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_7": {
+  "file": "anim/bies3d_walk_7.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_8": {
+  "file": "anim/bies3d_walk_8.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "bies3d_walk_9": {
+  "file": "anim/bies3d_walk_9.webp",
+  "w": 244,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_0": {
+  "file": "anim/blotniczek3d_attack_0.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_1": {
+  "file": "anim/blotniczek3d_attack_1.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_10": {
+  "file": "anim/blotniczek3d_attack_10.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_11": {
+  "file": "anim/blotniczek3d_attack_11.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_2": {
+  "file": "anim/blotniczek3d_attack_2.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_3": {
+  "file": "anim/blotniczek3d_attack_3.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_4": {
+  "file": "anim/blotniczek3d_attack_4.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_5": {
+  "file": "anim/blotniczek3d_attack_5.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_6": {
+  "file": "anim/blotniczek3d_attack_6.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_7": {
+  "file": "anim/blotniczek3d_attack_7.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_8": {
+  "file": "anim/blotniczek3d_attack_8.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_attack_9": {
+  "file": "anim/blotniczek3d_attack_9.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_0": {
+  "file": "anim/blotniczek3d_death_0.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_1": {
+  "file": "anim/blotniczek3d_death_1.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_10": {
+  "file": "anim/blotniczek3d_death_10.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_11": {
+  "file": "anim/blotniczek3d_death_11.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_12": {
+  "file": "anim/blotniczek3d_death_12.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_13": {
+  "file": "anim/blotniczek3d_death_13.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_14": {
+  "file": "anim/blotniczek3d_death_14.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_15": {
+  "file": "anim/blotniczek3d_death_15.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_2": {
+  "file": "anim/blotniczek3d_death_2.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_3": {
+  "file": "anim/blotniczek3d_death_3.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_4": {
+  "file": "anim/blotniczek3d_death_4.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_5": {
+  "file": "anim/blotniczek3d_death_5.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_6": {
+  "file": "anim/blotniczek3d_death_6.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_7": {
+  "file": "anim/blotniczek3d_death_7.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_8": {
+  "file": "anim/blotniczek3d_death_8.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_death_9": {
+  "file": "anim/blotniczek3d_death_9.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_hit_0": {
+  "file": "anim/blotniczek3d_hit_0.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_hit_1": {
+  "file": "anim/blotniczek3d_hit_1.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_hit_2": {
+  "file": "anim/blotniczek3d_hit_2.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_hit_3": {
+  "file": "anim/blotniczek3d_hit_3.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_hit_4": {
+  "file": "anim/blotniczek3d_hit_4.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_hit_5": {
+  "file": "anim/blotniczek3d_hit_5.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_hit_6": {
+  "file": "anim/blotniczek3d_hit_6.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_hit_7": {
+  "file": "anim/blotniczek3d_hit_7.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_0": {
+  "file": "anim/blotniczek3d_walk_0.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_1": {
+  "file": "anim/blotniczek3d_walk_1.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_10": {
+  "file": "anim/blotniczek3d_walk_10.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_11": {
+  "file": "anim/blotniczek3d_walk_11.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_12": {
+  "file": "anim/blotniczek3d_walk_12.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_13": {
+  "file": "anim/blotniczek3d_walk_13.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_14": {
+  "file": "anim/blotniczek3d_walk_14.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_15": {
+  "file": "anim/blotniczek3d_walk_15.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_16": {
+  "file": "anim/blotniczek3d_walk_16.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_17": {
+  "file": "anim/blotniczek3d_walk_17.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_18": {
+  "file": "anim/blotniczek3d_walk_18.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_19": {
+  "file": "anim/blotniczek3d_walk_19.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_2": {
+  "file": "anim/blotniczek3d_walk_2.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_3": {
+  "file": "anim/blotniczek3d_walk_3.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_4": {
+  "file": "anim/blotniczek3d_walk_4.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_5": {
+  "file": "anim/blotniczek3d_walk_5.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_6": {
+  "file": "anim/blotniczek3d_walk_6.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_7": {
+  "file": "anim/blotniczek3d_walk_7.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_8": {
+  "file": "anim/blotniczek3d_walk_8.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotniczek3d_walk_9": {
+  "file": "anim/blotniczek3d_walk_9.webp",
+  "w": 206,
+  "h": 256,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_0": {
+  "file": "anim/blotnik3d_attack_0.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_1": {
+  "file": "anim/blotnik3d_attack_1.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_10": {
+  "file": "anim/blotnik3d_attack_10.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_11": {
+  "file": "anim/blotnik3d_attack_11.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_2": {
+  "file": "anim/blotnik3d_attack_2.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_3": {
+  "file": "anim/blotnik3d_attack_3.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_4": {
+  "file": "anim/blotnik3d_attack_4.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_5": {
+  "file": "anim/blotnik3d_attack_5.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_6": {
+  "file": "anim/blotnik3d_attack_6.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_7": {
+  "file": "anim/blotnik3d_attack_7.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_8": {
+  "file": "anim/blotnik3d_attack_8.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_attack_9": {
+  "file": "anim/blotnik3d_attack_9.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_0": {
+  "file": "anim/blotnik3d_death_0.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_1": {
+  "file": "anim/blotnik3d_death_1.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_10": {
+  "file": "anim/blotnik3d_death_10.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_11": {
+  "file": "anim/blotnik3d_death_11.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_12": {
+  "file": "anim/blotnik3d_death_12.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_13": {
+  "file": "anim/blotnik3d_death_13.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_14": {
+  "file": "anim/blotnik3d_death_14.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_15": {
+  "file": "anim/blotnik3d_death_15.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_2": {
+  "file": "anim/blotnik3d_death_2.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_3": {
+  "file": "anim/blotnik3d_death_3.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_4": {
+  "file": "anim/blotnik3d_death_4.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_5": {
+  "file": "anim/blotnik3d_death_5.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_6": {
+  "file": "anim/blotnik3d_death_6.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_7": {
+  "file": "anim/blotnik3d_death_7.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_8": {
+  "file": "anim/blotnik3d_death_8.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_death_9": {
+  "file": "anim/blotnik3d_death_9.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_hit_0": {
+  "file": "anim/blotnik3d_hit_0.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_hit_1": {
+  "file": "anim/blotnik3d_hit_1.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_hit_2": {
+  "file": "anim/blotnik3d_hit_2.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_hit_3": {
+  "file": "anim/blotnik3d_hit_3.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_hit_4": {
+  "file": "anim/blotnik3d_hit_4.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_hit_5": {
+  "file": "anim/blotnik3d_hit_5.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_hit_6": {
+  "file": "anim/blotnik3d_hit_6.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_hit_7": {
+  "file": "anim/blotnik3d_hit_7.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_0": {
+  "file": "anim/blotnik3d_walk_0.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_1": {
+  "file": "anim/blotnik3d_walk_1.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_10": {
+  "file": "anim/blotnik3d_walk_10.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_11": {
+  "file": "anim/blotnik3d_walk_11.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_12": {
+  "file": "anim/blotnik3d_walk_12.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_13": {
+  "file": "anim/blotnik3d_walk_13.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_14": {
+  "file": "anim/blotnik3d_walk_14.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_15": {
+  "file": "anim/blotnik3d_walk_15.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_16": {
+  "file": "anim/blotnik3d_walk_16.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_17": {
+  "file": "anim/blotnik3d_walk_17.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_18": {
+  "file": "anim/blotnik3d_walk_18.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_19": {
+  "file": "anim/blotnik3d_walk_19.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_2": {
+  "file": "anim/blotnik3d_walk_2.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_20": {
+  "file": "anim/blotnik3d_walk_20.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_21": {
+  "file": "anim/blotnik3d_walk_21.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_22": {
+  "file": "anim/blotnik3d_walk_22.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_23": {
+  "file": "anim/blotnik3d_walk_23.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_3": {
+  "file": "anim/blotnik3d_walk_3.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_4": {
+  "file": "anim/blotnik3d_walk_4.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_5": {
+  "file": "anim/blotnik3d_walk_5.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_6": {
+  "file": "anim/blotnik3d_walk_6.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_7": {
+  "file": "anim/blotnik3d_walk_7.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_8": {
+  "file": "anim/blotnik3d_walk_8.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "blotnik3d_walk_9": {
+  "file": "anim/blotnik3d_walk_9.webp",
+  "w": 256,
+  "h": 219,
+  "cat": "anim"
+ },
+ "boginka3d_attack_0": {
+  "file": "anim/boginka3d_attack_0.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_1": {
+  "file": "anim/boginka3d_attack_1.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_10": {
+  "file": "anim/boginka3d_attack_10.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_11": {
+  "file": "anim/boginka3d_attack_11.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_2": {
+  "file": "anim/boginka3d_attack_2.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_3": {
+  "file": "anim/boginka3d_attack_3.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_4": {
+  "file": "anim/boginka3d_attack_4.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_5": {
+  "file": "anim/boginka3d_attack_5.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_6": {
+  "file": "anim/boginka3d_attack_6.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_7": {
+  "file": "anim/boginka3d_attack_7.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_8": {
+  "file": "anim/boginka3d_attack_8.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_attack_9": {
+  "file": "anim/boginka3d_attack_9.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_0": {
+  "file": "anim/boginka3d_death_0.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_1": {
+  "file": "anim/boginka3d_death_1.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_10": {
+  "file": "anim/boginka3d_death_10.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_11": {
+  "file": "anim/boginka3d_death_11.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_12": {
+  "file": "anim/boginka3d_death_12.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_13": {
+  "file": "anim/boginka3d_death_13.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_14": {
+  "file": "anim/boginka3d_death_14.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_15": {
+  "file": "anim/boginka3d_death_15.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_2": {
+  "file": "anim/boginka3d_death_2.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_3": {
+  "file": "anim/boginka3d_death_3.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_4": {
+  "file": "anim/boginka3d_death_4.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_5": {
+  "file": "anim/boginka3d_death_5.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_6": {
+  "file": "anim/boginka3d_death_6.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_7": {
+  "file": "anim/boginka3d_death_7.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_8": {
+  "file": "anim/boginka3d_death_8.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_death_9": {
+  "file": "anim/boginka3d_death_9.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_hit_0": {
+  "file": "anim/boginka3d_hit_0.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_hit_1": {
+  "file": "anim/boginka3d_hit_1.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_hit_2": {
+  "file": "anim/boginka3d_hit_2.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_hit_3": {
+  "file": "anim/boginka3d_hit_3.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_hit_4": {
+  "file": "anim/boginka3d_hit_4.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_hit_5": {
+  "file": "anim/boginka3d_hit_5.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_hit_6": {
+  "file": "anim/boginka3d_hit_6.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_hit_7": {
+  "file": "anim/boginka3d_hit_7.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_0": {
+  "file": "anim/boginka3d_walk_0.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_1": {
+  "file": "anim/boginka3d_walk_1.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_10": {
+  "file": "anim/boginka3d_walk_10.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_11": {
+  "file": "anim/boginka3d_walk_11.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_12": {
+  "file": "anim/boginka3d_walk_12.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_13": {
+  "file": "anim/boginka3d_walk_13.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_14": {
+  "file": "anim/boginka3d_walk_14.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_15": {
+  "file": "anim/boginka3d_walk_15.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_16": {
+  "file": "anim/boginka3d_walk_16.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_17": {
+  "file": "anim/boginka3d_walk_17.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_18": {
+  "file": "anim/boginka3d_walk_18.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_19": {
+  "file": "anim/boginka3d_walk_19.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_2": {
+  "file": "anim/boginka3d_walk_2.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_20": {
+  "file": "anim/boginka3d_walk_20.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_21": {
+  "file": "anim/boginka3d_walk_21.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_22": {
+  "file": "anim/boginka3d_walk_22.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_23": {
+  "file": "anim/boginka3d_walk_23.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_24": {
+  "file": "anim/boginka3d_walk_24.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_25": {
+  "file": "anim/boginka3d_walk_25.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_26": {
+  "file": "anim/boginka3d_walk_26.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_27": {
+  "file": "anim/boginka3d_walk_27.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_28": {
+  "file": "anim/boginka3d_walk_28.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_29": {
+  "file": "anim/boginka3d_walk_29.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_3": {
+  "file": "anim/boginka3d_walk_3.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_30": {
+  "file": "anim/boginka3d_walk_30.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_31": {
+  "file": "anim/boginka3d_walk_31.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_32": {
+  "file": "anim/boginka3d_walk_32.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_33": {
+  "file": "anim/boginka3d_walk_33.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_34": {
+  "file": "anim/boginka3d_walk_34.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_35": {
+  "file": "anim/boginka3d_walk_35.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_36": {
+  "file": "anim/boginka3d_walk_36.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_37": {
+  "file": "anim/boginka3d_walk_37.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_38": {
+  "file": "anim/boginka3d_walk_38.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_39": {
+  "file": "anim/boginka3d_walk_39.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_4": {
+  "file": "anim/boginka3d_walk_4.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_40": {
+  "file": "anim/boginka3d_walk_40.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_41": {
+  "file": "anim/boginka3d_walk_41.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_42": {
+  "file": "anim/boginka3d_walk_42.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_5": {
+  "file": "anim/boginka3d_walk_5.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_6": {
+  "file": "anim/boginka3d_walk_6.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_7": {
+  "file": "anim/boginka3d_walk_7.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_8": {
+  "file": "anim/boginka3d_walk_8.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "boginka3d_walk_9": {
+  "file": "anim/boginka3d_walk_9.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_0": {
+  "file": "anim/jaga_hut3d_attack_0.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_1": {
+  "file": "anim/jaga_hut3d_attack_1.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_10": {
+  "file": "anim/jaga_hut3d_attack_10.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_11": {
+  "file": "anim/jaga_hut3d_attack_11.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_2": {
+  "file": "anim/jaga_hut3d_attack_2.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_3": {
+  "file": "anim/jaga_hut3d_attack_3.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_4": {
+  "file": "anim/jaga_hut3d_attack_4.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_5": {
+  "file": "anim/jaga_hut3d_attack_5.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_6": {
+  "file": "anim/jaga_hut3d_attack_6.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_7": {
+  "file": "anim/jaga_hut3d_attack_7.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_8": {
+  "file": "anim/jaga_hut3d_attack_8.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_attack_9": {
+  "file": "anim/jaga_hut3d_attack_9.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_0": {
+  "file": "anim/jaga_hut3d_death_0.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_1": {
+  "file": "anim/jaga_hut3d_death_1.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_10": {
+  "file": "anim/jaga_hut3d_death_10.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_11": {
+  "file": "anim/jaga_hut3d_death_11.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_12": {
+  "file": "anim/jaga_hut3d_death_12.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_13": {
+  "file": "anim/jaga_hut3d_death_13.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_14": {
+  "file": "anim/jaga_hut3d_death_14.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_15": {
+  "file": "anim/jaga_hut3d_death_15.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_2": {
+  "file": "anim/jaga_hut3d_death_2.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_3": {
+  "file": "anim/jaga_hut3d_death_3.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_4": {
+  "file": "anim/jaga_hut3d_death_4.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_5": {
+  "file": "anim/jaga_hut3d_death_5.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_6": {
+  "file": "anim/jaga_hut3d_death_6.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_7": {
+  "file": "anim/jaga_hut3d_death_7.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_8": {
+  "file": "anim/jaga_hut3d_death_8.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_death_9": {
+  "file": "anim/jaga_hut3d_death_9.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_hit_0": {
+  "file": "anim/jaga_hut3d_hit_0.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_hit_1": {
+  "file": "anim/jaga_hut3d_hit_1.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_hit_2": {
+  "file": "anim/jaga_hut3d_hit_2.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_hit_3": {
+  "file": "anim/jaga_hut3d_hit_3.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_hit_4": {
+  "file": "anim/jaga_hut3d_hit_4.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_hit_5": {
+  "file": "anim/jaga_hut3d_hit_5.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_hit_6": {
+  "file": "anim/jaga_hut3d_hit_6.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_hit_7": {
+  "file": "anim/jaga_hut3d_hit_7.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_0": {
+  "file": "anim/jaga_hut3d_walk_0.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_1": {
+  "file": "anim/jaga_hut3d_walk_1.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_10": {
+  "file": "anim/jaga_hut3d_walk_10.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_11": {
+  "file": "anim/jaga_hut3d_walk_11.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_12": {
+  "file": "anim/jaga_hut3d_walk_12.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_13": {
+  "file": "anim/jaga_hut3d_walk_13.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_14": {
+  "file": "anim/jaga_hut3d_walk_14.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_15": {
+  "file": "anim/jaga_hut3d_walk_15.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_16": {
+  "file": "anim/jaga_hut3d_walk_16.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_17": {
+  "file": "anim/jaga_hut3d_walk_17.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_18": {
+  "file": "anim/jaga_hut3d_walk_18.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_19": {
+  "file": "anim/jaga_hut3d_walk_19.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_2": {
+  "file": "anim/jaga_hut3d_walk_2.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_20": {
+  "file": "anim/jaga_hut3d_walk_20.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_21": {
+  "file": "anim/jaga_hut3d_walk_21.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_22": {
+  "file": "anim/jaga_hut3d_walk_22.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_23": {
+  "file": "anim/jaga_hut3d_walk_23.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_24": {
+  "file": "anim/jaga_hut3d_walk_24.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_25": {
+  "file": "anim/jaga_hut3d_walk_25.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_26": {
+  "file": "anim/jaga_hut3d_walk_26.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_27": {
+  "file": "anim/jaga_hut3d_walk_27.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_28": {
+  "file": "anim/jaga_hut3d_walk_28.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_29": {
+  "file": "anim/jaga_hut3d_walk_29.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_3": {
+  "file": "anim/jaga_hut3d_walk_3.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_30": {
+  "file": "anim/jaga_hut3d_walk_30.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_31": {
+  "file": "anim/jaga_hut3d_walk_31.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_32": {
+  "file": "anim/jaga_hut3d_walk_32.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_33": {
+  "file": "anim/jaga_hut3d_walk_33.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_34": {
+  "file": "anim/jaga_hut3d_walk_34.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_35": {
+  "file": "anim/jaga_hut3d_walk_35.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_36": {
+  "file": "anim/jaga_hut3d_walk_36.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_37": {
+  "file": "anim/jaga_hut3d_walk_37.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_38": {
+  "file": "anim/jaga_hut3d_walk_38.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_39": {
+  "file": "anim/jaga_hut3d_walk_39.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_4": {
+  "file": "anim/jaga_hut3d_walk_4.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_40": {
+  "file": "anim/jaga_hut3d_walk_40.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_41": {
+  "file": "anim/jaga_hut3d_walk_41.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_42": {
+  "file": "anim/jaga_hut3d_walk_42.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_43": {
+  "file": "anim/jaga_hut3d_walk_43.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_44": {
+  "file": "anim/jaga_hut3d_walk_44.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_45": {
+  "file": "anim/jaga_hut3d_walk_45.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_46": {
+  "file": "anim/jaga_hut3d_walk_46.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_47": {
+  "file": "anim/jaga_hut3d_walk_47.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_48": {
+  "file": "anim/jaga_hut3d_walk_48.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_49": {
+  "file": "anim/jaga_hut3d_walk_49.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_5": {
+  "file": "anim/jaga_hut3d_walk_5.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_50": {
+  "file": "anim/jaga_hut3d_walk_50.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_51": {
+  "file": "anim/jaga_hut3d_walk_51.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_52": {
+  "file": "anim/jaga_hut3d_walk_52.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_53": {
+  "file": "anim/jaga_hut3d_walk_53.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_54": {
+  "file": "anim/jaga_hut3d_walk_54.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_55": {
+  "file": "anim/jaga_hut3d_walk_55.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_56": {
+  "file": "anim/jaga_hut3d_walk_56.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_57": {
+  "file": "anim/jaga_hut3d_walk_57.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_58": {
+  "file": "anim/jaga_hut3d_walk_58.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_59": {
+  "file": "anim/jaga_hut3d_walk_59.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_6": {
+  "file": "anim/jaga_hut3d_walk_6.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_60": {
+  "file": "anim/jaga_hut3d_walk_60.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_61": {
+  "file": "anim/jaga_hut3d_walk_61.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_62": {
+  "file": "anim/jaga_hut3d_walk_62.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_63": {
+  "file": "anim/jaga_hut3d_walk_63.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_64": {
+  "file": "anim/jaga_hut3d_walk_64.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_65": {
+  "file": "anim/jaga_hut3d_walk_65.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_66": {
+  "file": "anim/jaga_hut3d_walk_66.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_67": {
+  "file": "anim/jaga_hut3d_walk_67.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_68": {
+  "file": "anim/jaga_hut3d_walk_68.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_69": {
+  "file": "anim/jaga_hut3d_walk_69.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_7": {
+  "file": "anim/jaga_hut3d_walk_7.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_70": {
+  "file": "anim/jaga_hut3d_walk_70.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_71": {
+  "file": "anim/jaga_hut3d_walk_71.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_8": {
+  "file": "anim/jaga_hut3d_walk_8.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "jaga_hut3d_walk_9": {
+  "file": "anim/jaga_hut3d_walk_9.webp",
+  "w": 416,
+  "h": 480,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_0": {
+  "file": "anim/klobuk3d_attack_0.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_1": {
+  "file": "anim/klobuk3d_attack_1.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_10": {
+  "file": "anim/klobuk3d_attack_10.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_11": {
+  "file": "anim/klobuk3d_attack_11.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_2": {
+  "file": "anim/klobuk3d_attack_2.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_3": {
+  "file": "anim/klobuk3d_attack_3.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_4": {
+  "file": "anim/klobuk3d_attack_4.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_5": {
+  "file": "anim/klobuk3d_attack_5.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_6": {
+  "file": "anim/klobuk3d_attack_6.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_7": {
+  "file": "anim/klobuk3d_attack_7.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_8": {
+  "file": "anim/klobuk3d_attack_8.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_attack_9": {
+  "file": "anim/klobuk3d_attack_9.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_0": {
+  "file": "anim/klobuk3d_death_0.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_1": {
+  "file": "anim/klobuk3d_death_1.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_10": {
+  "file": "anim/klobuk3d_death_10.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_11": {
+  "file": "anim/klobuk3d_death_11.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_12": {
+  "file": "anim/klobuk3d_death_12.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_13": {
+  "file": "anim/klobuk3d_death_13.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_14": {
+  "file": "anim/klobuk3d_death_14.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_15": {
+  "file": "anim/klobuk3d_death_15.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_2": {
+  "file": "anim/klobuk3d_death_2.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_3": {
+  "file": "anim/klobuk3d_death_3.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_4": {
+  "file": "anim/klobuk3d_death_4.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_5": {
+  "file": "anim/klobuk3d_death_5.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_6": {
+  "file": "anim/klobuk3d_death_6.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_7": {
+  "file": "anim/klobuk3d_death_7.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_8": {
+  "file": "anim/klobuk3d_death_8.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_death_9": {
+  "file": "anim/klobuk3d_death_9.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_hit_0": {
+  "file": "anim/klobuk3d_hit_0.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_hit_1": {
+  "file": "anim/klobuk3d_hit_1.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_hit_2": {
+  "file": "anim/klobuk3d_hit_2.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_hit_3": {
+  "file": "anim/klobuk3d_hit_3.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_hit_4": {
+  "file": "anim/klobuk3d_hit_4.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_hit_5": {
+  "file": "anim/klobuk3d_hit_5.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_hit_6": {
+  "file": "anim/klobuk3d_hit_6.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_hit_7": {
+  "file": "anim/klobuk3d_hit_7.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_0": {
+  "file": "anim/klobuk3d_walk_0.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_1": {
+  "file": "anim/klobuk3d_walk_1.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_10": {
+  "file": "anim/klobuk3d_walk_10.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_11": {
+  "file": "anim/klobuk3d_walk_11.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_12": {
+  "file": "anim/klobuk3d_walk_12.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_13": {
+  "file": "anim/klobuk3d_walk_13.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_14": {
+  "file": "anim/klobuk3d_walk_14.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_15": {
+  "file": "anim/klobuk3d_walk_15.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_16": {
+  "file": "anim/klobuk3d_walk_16.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_17": {
+  "file": "anim/klobuk3d_walk_17.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_18": {
+  "file": "anim/klobuk3d_walk_18.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_19": {
+  "file": "anim/klobuk3d_walk_19.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_2": {
+  "file": "anim/klobuk3d_walk_2.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_20": {
+  "file": "anim/klobuk3d_walk_20.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_21": {
+  "file": "anim/klobuk3d_walk_21.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_22": {
+  "file": "anim/klobuk3d_walk_22.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_23": {
+  "file": "anim/klobuk3d_walk_23.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_3": {
+  "file": "anim/klobuk3d_walk_3.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_4": {
+  "file": "anim/klobuk3d_walk_4.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_5": {
+  "file": "anim/klobuk3d_walk_5.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_6": {
+  "file": "anim/klobuk3d_walk_6.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_7": {
+  "file": "anim/klobuk3d_walk_7.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_8": {
+  "file": "anim/klobuk3d_walk_8.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "klobuk3d_walk_9": {
+  "file": "anim/klobuk3d_walk_9.webp",
+  "w": 256,
+  "h": 232,
+  "cat": "anim"
+ },
+ "latawiec_spin_0": {
+  "file": "anim/latawiec_spin_0.webp",
+  "w": 230,
+  "h": 256,
+  "cat": "anim"
+ },
+ "latawiec_spin_1": {
+  "file": "anim/latawiec_spin_1.webp",
+  "w": 230,
+  "h": 256,
+  "cat": "anim"
+ },
+ "latawiec_spin_2": {
+  "file": "anim/latawiec_spin_2.webp",
+  "w": 230,
+  "h": 256,
+  "cat": "anim"
+ },
+ "latawiec_spin_3": {
+  "file": "anim/latawiec_spin_3.webp",
+  "w": 230,
+  "h": 256,
+  "cat": "anim"
+ },
+ "latawiec_spin_4": {
+  "file": "anim/latawiec_spin_4.webp",
+  "w": 230,
+  "h": 256,
+  "cat": "anim"
+ },
+ "latawiec_spin_5": {
+  "file": "anim/latawiec_spin_5.webp",
+  "w": 230,
+  "h": 256,
+  "cat": "anim"
+ },
+ "latawiec_spin_6": {
+  "file": "anim/latawiec_spin_6.webp",
+  "w": 230,
+  "h": 256,
+  "cat": "anim"
+ },
+ "latawiec_spin_7": {
+  "file": "anim/latawiec_spin_7.webp",
+  "w": 230,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_0": {
+  "file": "anim/leszy3d_attack_0.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_1": {
+  "file": "anim/leszy3d_attack_1.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_10": {
+  "file": "anim/leszy3d_attack_10.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_11": {
+  "file": "anim/leszy3d_attack_11.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_2": {
+  "file": "anim/leszy3d_attack_2.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_3": {
+  "file": "anim/leszy3d_attack_3.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_4": {
+  "file": "anim/leszy3d_attack_4.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_5": {
+  "file": "anim/leszy3d_attack_5.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_6": {
+  "file": "anim/leszy3d_attack_6.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_7": {
+  "file": "anim/leszy3d_attack_7.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_8": {
+  "file": "anim/leszy3d_attack_8.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_attack_9": {
+  "file": "anim/leszy3d_attack_9.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_0": {
+  "file": "anim/leszy3d_death_0.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_1": {
+  "file": "anim/leszy3d_death_1.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_10": {
+  "file": "anim/leszy3d_death_10.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_11": {
+  "file": "anim/leszy3d_death_11.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_12": {
+  "file": "anim/leszy3d_death_12.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_13": {
+  "file": "anim/leszy3d_death_13.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_14": {
+  "file": "anim/leszy3d_death_14.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_15": {
+  "file": "anim/leszy3d_death_15.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_2": {
+  "file": "anim/leszy3d_death_2.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_3": {
+  "file": "anim/leszy3d_death_3.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_4": {
+  "file": "anim/leszy3d_death_4.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_5": {
+  "file": "anim/leszy3d_death_5.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_6": {
+  "file": "anim/leszy3d_death_6.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_7": {
+  "file": "anim/leszy3d_death_7.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_8": {
+  "file": "anim/leszy3d_death_8.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_death_9": {
+  "file": "anim/leszy3d_death_9.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_hit_0": {
+  "file": "anim/leszy3d_hit_0.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_hit_1": {
+  "file": "anim/leszy3d_hit_1.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_hit_2": {
+  "file": "anim/leszy3d_hit_2.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_hit_3": {
+  "file": "anim/leszy3d_hit_3.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_hit_4": {
+  "file": "anim/leszy3d_hit_4.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_hit_5": {
+  "file": "anim/leszy3d_hit_5.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_hit_6": {
+  "file": "anim/leszy3d_hit_6.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_hit_7": {
+  "file": "anim/leszy3d_hit_7.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_0": {
+  "file": "anim/leszy3d_walk_0.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_1": {
+  "file": "anim/leszy3d_walk_1.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_10": {
+  "file": "anim/leszy3d_walk_10.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_11": {
+  "file": "anim/leszy3d_walk_11.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_12": {
+  "file": "anim/leszy3d_walk_12.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_13": {
+  "file": "anim/leszy3d_walk_13.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_14": {
+  "file": "anim/leszy3d_walk_14.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_15": {
+  "file": "anim/leszy3d_walk_15.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_16": {
+  "file": "anim/leszy3d_walk_16.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_17": {
+  "file": "anim/leszy3d_walk_17.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_18": {
+  "file": "anim/leszy3d_walk_18.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_19": {
+  "file": "anim/leszy3d_walk_19.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_2": {
+  "file": "anim/leszy3d_walk_2.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_20": {
+  "file": "anim/leszy3d_walk_20.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_21": {
+  "file": "anim/leszy3d_walk_21.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_22": {
+  "file": "anim/leszy3d_walk_22.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_23": {
+  "file": "anim/leszy3d_walk_23.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_24": {
+  "file": "anim/leszy3d_walk_24.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_25": {
+  "file": "anim/leszy3d_walk_25.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_26": {
+  "file": "anim/leszy3d_walk_26.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_27": {
+  "file": "anim/leszy3d_walk_27.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_28": {
+  "file": "anim/leszy3d_walk_28.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_29": {
+  "file": "anim/leszy3d_walk_29.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_3": {
+  "file": "anim/leszy3d_walk_3.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_30": {
+  "file": "anim/leszy3d_walk_30.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_31": {
+  "file": "anim/leszy3d_walk_31.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_32": {
+  "file": "anim/leszy3d_walk_32.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_33": {
+  "file": "anim/leszy3d_walk_33.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_34": {
+  "file": "anim/leszy3d_walk_34.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_35": {
+  "file": "anim/leszy3d_walk_35.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_36": {
+  "file": "anim/leszy3d_walk_36.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_37": {
+  "file": "anim/leszy3d_walk_37.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_38": {
+  "file": "anim/leszy3d_walk_38.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_39": {
+  "file": "anim/leszy3d_walk_39.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_4": {
+  "file": "anim/leszy3d_walk_4.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_40": {
+  "file": "anim/leszy3d_walk_40.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_41": {
+  "file": "anim/leszy3d_walk_41.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_42": {
+  "file": "anim/leszy3d_walk_42.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_43": {
+  "file": "anim/leszy3d_walk_43.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_44": {
+  "file": "anim/leszy3d_walk_44.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_45": {
+  "file": "anim/leszy3d_walk_45.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_46": {
+  "file": "anim/leszy3d_walk_46.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_47": {
+  "file": "anim/leszy3d_walk_47.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_48": {
+  "file": "anim/leszy3d_walk_48.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_49": {
+  "file": "anim/leszy3d_walk_49.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_5": {
+  "file": "anim/leszy3d_walk_5.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_50": {
+  "file": "anim/leszy3d_walk_50.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_51": {
+  "file": "anim/leszy3d_walk_51.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_52": {
+  "file": "anim/leszy3d_walk_52.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_53": {
+  "file": "anim/leszy3d_walk_53.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_54": {
+  "file": "anim/leszy3d_walk_54.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_55": {
+  "file": "anim/leszy3d_walk_55.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_56": {
+  "file": "anim/leszy3d_walk_56.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_57": {
+  "file": "anim/leszy3d_walk_57.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_58": {
+  "file": "anim/leszy3d_walk_58.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_59": {
+  "file": "anim/leszy3d_walk_59.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_6": {
+  "file": "anim/leszy3d_walk_6.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_60": {
+  "file": "anim/leszy3d_walk_60.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_61": {
+  "file": "anim/leszy3d_walk_61.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_62": {
+  "file": "anim/leszy3d_walk_62.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_63": {
+  "file": "anim/leszy3d_walk_63.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_64": {
+  "file": "anim/leszy3d_walk_64.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_65": {
+  "file": "anim/leszy3d_walk_65.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_66": {
+  "file": "anim/leszy3d_walk_66.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_67": {
+  "file": "anim/leszy3d_walk_67.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_68": {
+  "file": "anim/leszy3d_walk_68.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_69": {
+  "file": "anim/leszy3d_walk_69.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_7": {
+  "file": "anim/leszy3d_walk_7.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_70": {
+  "file": "anim/leszy3d_walk_70.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_71": {
+  "file": "anim/leszy3d_walk_71.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_8": {
+  "file": "anim/leszy3d_walk_8.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "leszy3d_walk_9": {
+  "file": "anim/leszy3d_walk_9.webp",
+  "w": 243,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_0": {
+  "file": "anim/licho3d_attack_0.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_1": {
+  "file": "anim/licho3d_attack_1.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_10": {
+  "file": "anim/licho3d_attack_10.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_11": {
+  "file": "anim/licho3d_attack_11.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_2": {
+  "file": "anim/licho3d_attack_2.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_3": {
+  "file": "anim/licho3d_attack_3.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_4": {
+  "file": "anim/licho3d_attack_4.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_5": {
+  "file": "anim/licho3d_attack_5.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_6": {
+  "file": "anim/licho3d_attack_6.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_7": {
+  "file": "anim/licho3d_attack_7.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_8": {
+  "file": "anim/licho3d_attack_8.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_attack_9": {
+  "file": "anim/licho3d_attack_9.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_0": {
+  "file": "anim/licho3d_death_0.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_1": {
+  "file": "anim/licho3d_death_1.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_10": {
+  "file": "anim/licho3d_death_10.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_11": {
+  "file": "anim/licho3d_death_11.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_12": {
+  "file": "anim/licho3d_death_12.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_13": {
+  "file": "anim/licho3d_death_13.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_14": {
+  "file": "anim/licho3d_death_14.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_15": {
+  "file": "anim/licho3d_death_15.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_2": {
+  "file": "anim/licho3d_death_2.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_3": {
+  "file": "anim/licho3d_death_3.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_4": {
+  "file": "anim/licho3d_death_4.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_5": {
+  "file": "anim/licho3d_death_5.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_6": {
+  "file": "anim/licho3d_death_6.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_7": {
+  "file": "anim/licho3d_death_7.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_8": {
+  "file": "anim/licho3d_death_8.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_death_9": {
+  "file": "anim/licho3d_death_9.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_hit_0": {
+  "file": "anim/licho3d_hit_0.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_hit_1": {
+  "file": "anim/licho3d_hit_1.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_hit_2": {
+  "file": "anim/licho3d_hit_2.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_hit_3": {
+  "file": "anim/licho3d_hit_3.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_hit_4": {
+  "file": "anim/licho3d_hit_4.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_hit_5": {
+  "file": "anim/licho3d_hit_5.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_hit_6": {
+  "file": "anim/licho3d_hit_6.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_hit_7": {
+  "file": "anim/licho3d_hit_7.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_0": {
+  "file": "anim/licho3d_walk_0.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_1": {
+  "file": "anim/licho3d_walk_1.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_10": {
+  "file": "anim/licho3d_walk_10.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_11": {
+  "file": "anim/licho3d_walk_11.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_12": {
+  "file": "anim/licho3d_walk_12.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_13": {
+  "file": "anim/licho3d_walk_13.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_14": {
+  "file": "anim/licho3d_walk_14.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_15": {
+  "file": "anim/licho3d_walk_15.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_2": {
+  "file": "anim/licho3d_walk_2.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_3": {
+  "file": "anim/licho3d_walk_3.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_4": {
+  "file": "anim/licho3d_walk_4.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_5": {
+  "file": "anim/licho3d_walk_5.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_6": {
+  "file": "anim/licho3d_walk_6.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_7": {
+  "file": "anim/licho3d_walk_7.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_8": {
+  "file": "anim/licho3d_walk_8.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "licho3d_walk_9": {
+  "file": "anim/licho3d_walk_9.webp",
+  "w": 238,
+  "h": 256,
+  "cat": "anim"
+ },
+ "ognik_fly_0": {
+  "file": "anim/ognik_fly_0.webp",
+  "w": 256,
+  "h": 252,
+  "cat": "anim"
+ },
+ "ognik_fly_1": {
+  "file": "anim/ognik_fly_1.webp",
+  "w": 256,
+  "h": 252,
+  "cat": "anim"
+ },
+ "ognik_fly_2": {
+  "file": "anim/ognik_fly_2.webp",
+  "w": 256,
+  "h": 252,
+  "cat": "anim"
+ },
+ "ognik_fly_3": {
+  "file": "anim/ognik_fly_3.webp",
+  "w": 256,
+  "h": 252,
+  "cat": "anim"
+ },
+ "ognik_fly_4": {
+  "file": "anim/ognik_fly_4.webp",
+  "w": 256,
+  "h": 252,
+  "cat": "anim"
+ },
+ "ognik_fly_5": {
+  "file": "anim/ognik_fly_5.webp",
+  "w": 256,
+  "h": 252,
+  "cat": "anim"
+ },
+ "ognik_fly_6": {
+  "file": "anim/ognik_fly_6.webp",
+  "w": 256,
+  "h": 252,
+  "cat": "anim"
+ },
+ "ognik_fly_7": {
+  "file": "anim/ognik_fly_7.webp",
+  "w": 256,
+  "h": 252,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_0": {
+  "file": "anim/planetnik3d_attack_0.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_1": {
+  "file": "anim/planetnik3d_attack_1.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_10": {
+  "file": "anim/planetnik3d_attack_10.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_11": {
+  "file": "anim/planetnik3d_attack_11.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_2": {
+  "file": "anim/planetnik3d_attack_2.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_3": {
+  "file": "anim/planetnik3d_attack_3.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_4": {
+  "file": "anim/planetnik3d_attack_4.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_5": {
+  "file": "anim/planetnik3d_attack_5.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_6": {
+  "file": "anim/planetnik3d_attack_6.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_7": {
+  "file": "anim/planetnik3d_attack_7.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_8": {
+  "file": "anim/planetnik3d_attack_8.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_attack_9": {
+  "file": "anim/planetnik3d_attack_9.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_0": {
+  "file": "anim/planetnik3d_death_0.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_1": {
+  "file": "anim/planetnik3d_death_1.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_10": {
+  "file": "anim/planetnik3d_death_10.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_11": {
+  "file": "anim/planetnik3d_death_11.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_12": {
+  "file": "anim/planetnik3d_death_12.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_13": {
+  "file": "anim/planetnik3d_death_13.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_14": {
+  "file": "anim/planetnik3d_death_14.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_15": {
+  "file": "anim/planetnik3d_death_15.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_2": {
+  "file": "anim/planetnik3d_death_2.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_3": {
+  "file": "anim/planetnik3d_death_3.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_4": {
+  "file": "anim/planetnik3d_death_4.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_5": {
+  "file": "anim/planetnik3d_death_5.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_6": {
+  "file": "anim/planetnik3d_death_6.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_7": {
+  "file": "anim/planetnik3d_death_7.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_8": {
+  "file": "anim/planetnik3d_death_8.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_death_9": {
+  "file": "anim/planetnik3d_death_9.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_0": {
+  "file": "anim/planetnik3d_fly_0.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_1": {
+  "file": "anim/planetnik3d_fly_1.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_10": {
+  "file": "anim/planetnik3d_fly_10.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_11": {
+  "file": "anim/planetnik3d_fly_11.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_12": {
+  "file": "anim/planetnik3d_fly_12.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_13": {
+  "file": "anim/planetnik3d_fly_13.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_14": {
+  "file": "anim/planetnik3d_fly_14.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_15": {
+  "file": "anim/planetnik3d_fly_15.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_16": {
+  "file": "anim/planetnik3d_fly_16.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_17": {
+  "file": "anim/planetnik3d_fly_17.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_18": {
+  "file": "anim/planetnik3d_fly_18.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_19": {
+  "file": "anim/planetnik3d_fly_19.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_2": {
+  "file": "anim/planetnik3d_fly_2.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_20": {
+  "file": "anim/planetnik3d_fly_20.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_21": {
+  "file": "anim/planetnik3d_fly_21.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_22": {
+  "file": "anim/planetnik3d_fly_22.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_23": {
+  "file": "anim/planetnik3d_fly_23.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_24": {
+  "file": "anim/planetnik3d_fly_24.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_25": {
+  "file": "anim/planetnik3d_fly_25.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_26": {
+  "file": "anim/planetnik3d_fly_26.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_27": {
+  "file": "anim/planetnik3d_fly_27.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_28": {
+  "file": "anim/planetnik3d_fly_28.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_29": {
+  "file": "anim/planetnik3d_fly_29.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_3": {
+  "file": "anim/planetnik3d_fly_3.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_30": {
+  "file": "anim/planetnik3d_fly_30.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_31": {
+  "file": "anim/planetnik3d_fly_31.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_32": {
+  "file": "anim/planetnik3d_fly_32.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_33": {
+  "file": "anim/planetnik3d_fly_33.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_34": {
+  "file": "anim/planetnik3d_fly_34.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_35": {
+  "file": "anim/planetnik3d_fly_35.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_36": {
+  "file": "anim/planetnik3d_fly_36.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_37": {
+  "file": "anim/planetnik3d_fly_37.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_38": {
+  "file": "anim/planetnik3d_fly_38.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_39": {
+  "file": "anim/planetnik3d_fly_39.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_4": {
+  "file": "anim/planetnik3d_fly_4.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_40": {
+  "file": "anim/planetnik3d_fly_40.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_41": {
+  "file": "anim/planetnik3d_fly_41.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_42": {
+  "file": "anim/planetnik3d_fly_42.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_43": {
+  "file": "anim/planetnik3d_fly_43.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_44": {
+  "file": "anim/planetnik3d_fly_44.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_45": {
+  "file": "anim/planetnik3d_fly_45.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_46": {
+  "file": "anim/planetnik3d_fly_46.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_47": {
+  "file": "anim/planetnik3d_fly_47.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_5": {
+  "file": "anim/planetnik3d_fly_5.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_6": {
+  "file": "anim/planetnik3d_fly_6.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_7": {
+  "file": "anim/planetnik3d_fly_7.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_8": {
+  "file": "anim/planetnik3d_fly_8.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_fly_9": {
+  "file": "anim/planetnik3d_fly_9.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_hit_0": {
+  "file": "anim/planetnik3d_hit_0.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_hit_1": {
+  "file": "anim/planetnik3d_hit_1.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_hit_2": {
+  "file": "anim/planetnik3d_hit_2.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_hit_3": {
+  "file": "anim/planetnik3d_hit_3.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_hit_4": {
+  "file": "anim/planetnik3d_hit_4.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_hit_5": {
+  "file": "anim/planetnik3d_hit_5.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_hit_6": {
+  "file": "anim/planetnik3d_hit_6.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "planetnik3d_hit_7": {
+  "file": "anim/planetnik3d_hit_7.webp",
+  "w": 184,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_0": {
+  "file": "anim/purtk3d_attack_0.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_1": {
+  "file": "anim/purtk3d_attack_1.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_10": {
+  "file": "anim/purtk3d_attack_10.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_11": {
+  "file": "anim/purtk3d_attack_11.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_2": {
+  "file": "anim/purtk3d_attack_2.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_3": {
+  "file": "anim/purtk3d_attack_3.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_4": {
+  "file": "anim/purtk3d_attack_4.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_5": {
+  "file": "anim/purtk3d_attack_5.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_6": {
+  "file": "anim/purtk3d_attack_6.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_7": {
+  "file": "anim/purtk3d_attack_7.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_8": {
+  "file": "anim/purtk3d_attack_8.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_attack_9": {
+  "file": "anim/purtk3d_attack_9.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_0": {
+  "file": "anim/purtk3d_death_0.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_1": {
+  "file": "anim/purtk3d_death_1.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_10": {
+  "file": "anim/purtk3d_death_10.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_11": {
+  "file": "anim/purtk3d_death_11.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_12": {
+  "file": "anim/purtk3d_death_12.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_13": {
+  "file": "anim/purtk3d_death_13.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_14": {
+  "file": "anim/purtk3d_death_14.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_15": {
+  "file": "anim/purtk3d_death_15.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_2": {
+  "file": "anim/purtk3d_death_2.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_3": {
+  "file": "anim/purtk3d_death_3.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_4": {
+  "file": "anim/purtk3d_death_4.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_5": {
+  "file": "anim/purtk3d_death_5.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_6": {
+  "file": "anim/purtk3d_death_6.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_7": {
+  "file": "anim/purtk3d_death_7.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_8": {
+  "file": "anim/purtk3d_death_8.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_death_9": {
+  "file": "anim/purtk3d_death_9.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_hit_0": {
+  "file": "anim/purtk3d_hit_0.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_hit_1": {
+  "file": "anim/purtk3d_hit_1.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_hit_2": {
+  "file": "anim/purtk3d_hit_2.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_hit_3": {
+  "file": "anim/purtk3d_hit_3.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_hit_4": {
+  "file": "anim/purtk3d_hit_4.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_hit_5": {
+  "file": "anim/purtk3d_hit_5.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_hit_6": {
+  "file": "anim/purtk3d_hit_6.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_hit_7": {
+  "file": "anim/purtk3d_hit_7.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_0": {
+  "file": "anim/purtk3d_walk_0.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_1": {
+  "file": "anim/purtk3d_walk_1.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_10": {
+  "file": "anim/purtk3d_walk_10.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_11": {
+  "file": "anim/purtk3d_walk_11.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_12": {
+  "file": "anim/purtk3d_walk_12.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_13": {
+  "file": "anim/purtk3d_walk_13.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_14": {
+  "file": "anim/purtk3d_walk_14.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_15": {
+  "file": "anim/purtk3d_walk_15.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_16": {
+  "file": "anim/purtk3d_walk_16.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_17": {
+  "file": "anim/purtk3d_walk_17.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_18": {
+  "file": "anim/purtk3d_walk_18.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_19": {
+  "file": "anim/purtk3d_walk_19.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_2": {
+  "file": "anim/purtk3d_walk_2.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_20": {
+  "file": "anim/purtk3d_walk_20.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_21": {
+  "file": "anim/purtk3d_walk_21.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_22": {
+  "file": "anim/purtk3d_walk_22.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_23": {
+  "file": "anim/purtk3d_walk_23.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_24": {
+  "file": "anim/purtk3d_walk_24.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_3": {
+  "file": "anim/purtk3d_walk_3.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_4": {
+  "file": "anim/purtk3d_walk_4.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_5": {
+  "file": "anim/purtk3d_walk_5.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_6": {
+  "file": "anim/purtk3d_walk_6.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_7": {
+  "file": "anim/purtk3d_walk_7.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_8": {
+  "file": "anim/purtk3d_walk_8.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "purtk3d_walk_9": {
+  "file": "anim/purtk3d_walk_9.webp",
+  "w": 218,
+  "h": 256,
+  "cat": "anim"
+ },
+ "stolem3d_attack_0": {
+  "file": "anim/stolem3d_attack_0.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_1": {
+  "file": "anim/stolem3d_attack_1.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_10": {
+  "file": "anim/stolem3d_attack_10.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_11": {
+  "file": "anim/stolem3d_attack_11.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_2": {
+  "file": "anim/stolem3d_attack_2.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_3": {
+  "file": "anim/stolem3d_attack_3.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_4": {
+  "file": "anim/stolem3d_attack_4.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_5": {
+  "file": "anim/stolem3d_attack_5.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_6": {
+  "file": "anim/stolem3d_attack_6.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_7": {
+  "file": "anim/stolem3d_attack_7.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_8": {
+  "file": "anim/stolem3d_attack_8.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_attack_9": {
+  "file": "anim/stolem3d_attack_9.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_0": {
+  "file": "anim/stolem3d_death_0.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_1": {
+  "file": "anim/stolem3d_death_1.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_10": {
+  "file": "anim/stolem3d_death_10.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_11": {
+  "file": "anim/stolem3d_death_11.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_12": {
+  "file": "anim/stolem3d_death_12.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_13": {
+  "file": "anim/stolem3d_death_13.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_14": {
+  "file": "anim/stolem3d_death_14.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_15": {
+  "file": "anim/stolem3d_death_15.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_2": {
+  "file": "anim/stolem3d_death_2.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_3": {
+  "file": "anim/stolem3d_death_3.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_4": {
+  "file": "anim/stolem3d_death_4.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_5": {
+  "file": "anim/stolem3d_death_5.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_6": {
+  "file": "anim/stolem3d_death_6.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_7": {
+  "file": "anim/stolem3d_death_7.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_8": {
+  "file": "anim/stolem3d_death_8.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_death_9": {
+  "file": "anim/stolem3d_death_9.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_hit_0": {
+  "file": "anim/stolem3d_hit_0.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_hit_1": {
+  "file": "anim/stolem3d_hit_1.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_hit_2": {
+  "file": "anim/stolem3d_hit_2.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_hit_3": {
+  "file": "anim/stolem3d_hit_3.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_hit_4": {
+  "file": "anim/stolem3d_hit_4.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_hit_5": {
+  "file": "anim/stolem3d_hit_5.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_hit_6": {
+  "file": "anim/stolem3d_hit_6.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_hit_7": {
+  "file": "anim/stolem3d_hit_7.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_0": {
+  "file": "anim/stolem3d_walk_0.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_1": {
+  "file": "anim/stolem3d_walk_1.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_10": {
+  "file": "anim/stolem3d_walk_10.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_11": {
+  "file": "anim/stolem3d_walk_11.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_12": {
+  "file": "anim/stolem3d_walk_12.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_13": {
+  "file": "anim/stolem3d_walk_13.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_14": {
+  "file": "anim/stolem3d_walk_14.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_15": {
+  "file": "anim/stolem3d_walk_15.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_16": {
+  "file": "anim/stolem3d_walk_16.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_17": {
+  "file": "anim/stolem3d_walk_17.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_18": {
+  "file": "anim/stolem3d_walk_18.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_19": {
+  "file": "anim/stolem3d_walk_19.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_2": {
+  "file": "anim/stolem3d_walk_2.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_20": {
+  "file": "anim/stolem3d_walk_20.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_21": {
+  "file": "anim/stolem3d_walk_21.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_22": {
+  "file": "anim/stolem3d_walk_22.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_23": {
+  "file": "anim/stolem3d_walk_23.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_24": {
+  "file": "anim/stolem3d_walk_24.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_25": {
+  "file": "anim/stolem3d_walk_25.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_26": {
+  "file": "anim/stolem3d_walk_26.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_27": {
+  "file": "anim/stolem3d_walk_27.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_28": {
+  "file": "anim/stolem3d_walk_28.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_29": {
+  "file": "anim/stolem3d_walk_29.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_3": {
+  "file": "anim/stolem3d_walk_3.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_30": {
+  "file": "anim/stolem3d_walk_30.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_31": {
+  "file": "anim/stolem3d_walk_31.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_32": {
+  "file": "anim/stolem3d_walk_32.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_33": {
+  "file": "anim/stolem3d_walk_33.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_34": {
+  "file": "anim/stolem3d_walk_34.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_35": {
+  "file": "anim/stolem3d_walk_35.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_36": {
+  "file": "anim/stolem3d_walk_36.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_37": {
+  "file": "anim/stolem3d_walk_37.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_38": {
+  "file": "anim/stolem3d_walk_38.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_39": {
+  "file": "anim/stolem3d_walk_39.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_4": {
+  "file": "anim/stolem3d_walk_4.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_40": {
+  "file": "anim/stolem3d_walk_40.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_41": {
+  "file": "anim/stolem3d_walk_41.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_42": {
+  "file": "anim/stolem3d_walk_42.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_43": {
+  "file": "anim/stolem3d_walk_43.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_44": {
+  "file": "anim/stolem3d_walk_44.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_45": {
+  "file": "anim/stolem3d_walk_45.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_46": {
+  "file": "anim/stolem3d_walk_46.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_47": {
+  "file": "anim/stolem3d_walk_47.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_48": {
+  "file": "anim/stolem3d_walk_48.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_49": {
+  "file": "anim/stolem3d_walk_49.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_5": {
+  "file": "anim/stolem3d_walk_5.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_50": {
+  "file": "anim/stolem3d_walk_50.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_51": {
+  "file": "anim/stolem3d_walk_51.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_52": {
+  "file": "anim/stolem3d_walk_52.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_53": {
+  "file": "anim/stolem3d_walk_53.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_54": {
+  "file": "anim/stolem3d_walk_54.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_55": {
+  "file": "anim/stolem3d_walk_55.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_56": {
+  "file": "anim/stolem3d_walk_56.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_57": {
+  "file": "anim/stolem3d_walk_57.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_58": {
+  "file": "anim/stolem3d_walk_58.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_59": {
+  "file": "anim/stolem3d_walk_59.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_6": {
+  "file": "anim/stolem3d_walk_6.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_60": {
+  "file": "anim/stolem3d_walk_60.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_61": {
+  "file": "anim/stolem3d_walk_61.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_62": {
+  "file": "anim/stolem3d_walk_62.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_63": {
+  "file": "anim/stolem3d_walk_63.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_64": {
+  "file": "anim/stolem3d_walk_64.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_65": {
+  "file": "anim/stolem3d_walk_65.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_66": {
+  "file": "anim/stolem3d_walk_66.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_67": {
+  "file": "anim/stolem3d_walk_67.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_68": {
+  "file": "anim/stolem3d_walk_68.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_69": {
+  "file": "anim/stolem3d_walk_69.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_7": {
+  "file": "anim/stolem3d_walk_7.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_70": {
+  "file": "anim/stolem3d_walk_70.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_71": {
+  "file": "anim/stolem3d_walk_71.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_8": {
+  "file": "anim/stolem3d_walk_8.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "stolem3d_walk_9": {
+  "file": "anim/stolem3d_walk_9.webp",
+  "w": 480,
+  "h": 425,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_0": {
+  "file": "anim/strzyga3d_attack_0.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_1": {
+  "file": "anim/strzyga3d_attack_1.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_10": {
+  "file": "anim/strzyga3d_attack_10.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_11": {
+  "file": "anim/strzyga3d_attack_11.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_2": {
+  "file": "anim/strzyga3d_attack_2.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_3": {
+  "file": "anim/strzyga3d_attack_3.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_4": {
+  "file": "anim/strzyga3d_attack_4.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_5": {
+  "file": "anim/strzyga3d_attack_5.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_6": {
+  "file": "anim/strzyga3d_attack_6.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_7": {
+  "file": "anim/strzyga3d_attack_7.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_8": {
+  "file": "anim/strzyga3d_attack_8.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_attack_9": {
+  "file": "anim/strzyga3d_attack_9.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_0": {
+  "file": "anim/strzyga3d_death_0.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_1": {
+  "file": "anim/strzyga3d_death_1.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_10": {
+  "file": "anim/strzyga3d_death_10.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_11": {
+  "file": "anim/strzyga3d_death_11.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_12": {
+  "file": "anim/strzyga3d_death_12.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_13": {
+  "file": "anim/strzyga3d_death_13.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_14": {
+  "file": "anim/strzyga3d_death_14.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_15": {
+  "file": "anim/strzyga3d_death_15.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_2": {
+  "file": "anim/strzyga3d_death_2.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_3": {
+  "file": "anim/strzyga3d_death_3.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_4": {
+  "file": "anim/strzyga3d_death_4.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_5": {
+  "file": "anim/strzyga3d_death_5.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_6": {
+  "file": "anim/strzyga3d_death_6.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_7": {
+  "file": "anim/strzyga3d_death_7.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_8": {
+  "file": "anim/strzyga3d_death_8.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_death_9": {
+  "file": "anim/strzyga3d_death_9.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_0": {
+  "file": "anim/strzyga3d_fly_0.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_1": {
+  "file": "anim/strzyga3d_fly_1.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_10": {
+  "file": "anim/strzyga3d_fly_10.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_11": {
+  "file": "anim/strzyga3d_fly_11.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_12": {
+  "file": "anim/strzyga3d_fly_12.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_13": {
+  "file": "anim/strzyga3d_fly_13.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_14": {
+  "file": "anim/strzyga3d_fly_14.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_15": {
+  "file": "anim/strzyga3d_fly_15.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_2": {
+  "file": "anim/strzyga3d_fly_2.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_3": {
+  "file": "anim/strzyga3d_fly_3.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_4": {
+  "file": "anim/strzyga3d_fly_4.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_5": {
+  "file": "anim/strzyga3d_fly_5.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_6": {
+  "file": "anim/strzyga3d_fly_6.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_7": {
+  "file": "anim/strzyga3d_fly_7.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_8": {
+  "file": "anim/strzyga3d_fly_8.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_fly_9": {
+  "file": "anim/strzyga3d_fly_9.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_hit_0": {
+  "file": "anim/strzyga3d_hit_0.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_hit_1": {
+  "file": "anim/strzyga3d_hit_1.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_hit_2": {
+  "file": "anim/strzyga3d_hit_2.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_hit_3": {
+  "file": "anim/strzyga3d_hit_3.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_hit_4": {
+  "file": "anim/strzyga3d_hit_4.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_hit_5": {
+  "file": "anim/strzyga3d_hit_5.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_hit_6": {
+  "file": "anim/strzyga3d_hit_6.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "strzyga3d_hit_7": {
+  "file": "anim/strzyga3d_hit_7.webp",
+  "w": 226,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_0": {
+  "file": "anim/topielec3d_attack_0.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_1": {
+  "file": "anim/topielec3d_attack_1.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_10": {
+  "file": "anim/topielec3d_attack_10.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_11": {
+  "file": "anim/topielec3d_attack_11.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_2": {
+  "file": "anim/topielec3d_attack_2.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_3": {
+  "file": "anim/topielec3d_attack_3.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_4": {
+  "file": "anim/topielec3d_attack_4.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_5": {
+  "file": "anim/topielec3d_attack_5.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_6": {
+  "file": "anim/topielec3d_attack_6.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_7": {
+  "file": "anim/topielec3d_attack_7.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_8": {
+  "file": "anim/topielec3d_attack_8.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_attack_9": {
+  "file": "anim/topielec3d_attack_9.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_0": {
+  "file": "anim/topielec3d_death_0.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_1": {
+  "file": "anim/topielec3d_death_1.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_10": {
+  "file": "anim/topielec3d_death_10.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_11": {
+  "file": "anim/topielec3d_death_11.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_12": {
+  "file": "anim/topielec3d_death_12.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_13": {
+  "file": "anim/topielec3d_death_13.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_14": {
+  "file": "anim/topielec3d_death_14.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_15": {
+  "file": "anim/topielec3d_death_15.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_2": {
+  "file": "anim/topielec3d_death_2.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_3": {
+  "file": "anim/topielec3d_death_3.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_4": {
+  "file": "anim/topielec3d_death_4.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_5": {
+  "file": "anim/topielec3d_death_5.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_6": {
+  "file": "anim/topielec3d_death_6.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_7": {
+  "file": "anim/topielec3d_death_7.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_8": {
+  "file": "anim/topielec3d_death_8.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_death_9": {
+  "file": "anim/topielec3d_death_9.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_hit_0": {
+  "file": "anim/topielec3d_hit_0.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_hit_1": {
+  "file": "anim/topielec3d_hit_1.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_hit_2": {
+  "file": "anim/topielec3d_hit_2.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_hit_3": {
+  "file": "anim/topielec3d_hit_3.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_hit_4": {
+  "file": "anim/topielec3d_hit_4.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_hit_5": {
+  "file": "anim/topielec3d_hit_5.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_hit_6": {
+  "file": "anim/topielec3d_hit_6.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_hit_7": {
+  "file": "anim/topielec3d_hit_7.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_0": {
+  "file": "anim/topielec3d_walk_0.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_1": {
+  "file": "anim/topielec3d_walk_1.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_10": {
+  "file": "anim/topielec3d_walk_10.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_11": {
+  "file": "anim/topielec3d_walk_11.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_12": {
+  "file": "anim/topielec3d_walk_12.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_13": {
+  "file": "anim/topielec3d_walk_13.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_14": {
+  "file": "anim/topielec3d_walk_14.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_15": {
+  "file": "anim/topielec3d_walk_15.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_16": {
+  "file": "anim/topielec3d_walk_16.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_17": {
+  "file": "anim/topielec3d_walk_17.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_18": {
+  "file": "anim/topielec3d_walk_18.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_19": {
+  "file": "anim/topielec3d_walk_19.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_2": {
+  "file": "anim/topielec3d_walk_2.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_20": {
+  "file": "anim/topielec3d_walk_20.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_21": {
+  "file": "anim/topielec3d_walk_21.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_22": {
+  "file": "anim/topielec3d_walk_22.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_23": {
+  "file": "anim/topielec3d_walk_23.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_24": {
+  "file": "anim/topielec3d_walk_24.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_25": {
+  "file": "anim/topielec3d_walk_25.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_26": {
+  "file": "anim/topielec3d_walk_26.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_27": {
+  "file": "anim/topielec3d_walk_27.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_28": {
+  "file": "anim/topielec3d_walk_28.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_29": {
+  "file": "anim/topielec3d_walk_29.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_3": {
+  "file": "anim/topielec3d_walk_3.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_30": {
+  "file": "anim/topielec3d_walk_30.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_31": {
+  "file": "anim/topielec3d_walk_31.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_32": {
+  "file": "anim/topielec3d_walk_32.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_33": {
+  "file": "anim/topielec3d_walk_33.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_4": {
+  "file": "anim/topielec3d_walk_4.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_5": {
+  "file": "anim/topielec3d_walk_5.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_6": {
+  "file": "anim/topielec3d_walk_6.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_7": {
+  "file": "anim/topielec3d_walk_7.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_8": {
+  "file": "anim/topielec3d_walk_8.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "topielec3d_walk_9": {
+  "file": "anim/topielec3d_walk_9.webp",
+  "w": 228,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_0": {
+  "file": "anim/upior3d_attack_0.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_1": {
+  "file": "anim/upior3d_attack_1.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_10": {
+  "file": "anim/upior3d_attack_10.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_11": {
+  "file": "anim/upior3d_attack_11.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_2": {
+  "file": "anim/upior3d_attack_2.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_3": {
+  "file": "anim/upior3d_attack_3.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_4": {
+  "file": "anim/upior3d_attack_4.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_5": {
+  "file": "anim/upior3d_attack_5.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_6": {
+  "file": "anim/upior3d_attack_6.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_7": {
+  "file": "anim/upior3d_attack_7.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_8": {
+  "file": "anim/upior3d_attack_8.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_attack_9": {
+  "file": "anim/upior3d_attack_9.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_0": {
+  "file": "anim/upior3d_death_0.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_1": {
+  "file": "anim/upior3d_death_1.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_10": {
+  "file": "anim/upior3d_death_10.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_11": {
+  "file": "anim/upior3d_death_11.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_12": {
+  "file": "anim/upior3d_death_12.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_13": {
+  "file": "anim/upior3d_death_13.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_14": {
+  "file": "anim/upior3d_death_14.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_15": {
+  "file": "anim/upior3d_death_15.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_2": {
+  "file": "anim/upior3d_death_2.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_3": {
+  "file": "anim/upior3d_death_3.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_4": {
+  "file": "anim/upior3d_death_4.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_5": {
+  "file": "anim/upior3d_death_5.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_6": {
+  "file": "anim/upior3d_death_6.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_7": {
+  "file": "anim/upior3d_death_7.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_8": {
+  "file": "anim/upior3d_death_8.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_death_9": {
+  "file": "anim/upior3d_death_9.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_hit_0": {
+  "file": "anim/upior3d_hit_0.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_hit_1": {
+  "file": "anim/upior3d_hit_1.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_hit_2": {
+  "file": "anim/upior3d_hit_2.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_hit_3": {
+  "file": "anim/upior3d_hit_3.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_hit_4": {
+  "file": "anim/upior3d_hit_4.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_hit_5": {
+  "file": "anim/upior3d_hit_5.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_hit_6": {
+  "file": "anim/upior3d_hit_6.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_hit_7": {
+  "file": "anim/upior3d_hit_7.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_0": {
+  "file": "anim/upior3d_walk_0.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_1": {
+  "file": "anim/upior3d_walk_1.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_10": {
+  "file": "anim/upior3d_walk_10.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_11": {
+  "file": "anim/upior3d_walk_11.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_12": {
+  "file": "anim/upior3d_walk_12.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_13": {
+  "file": "anim/upior3d_walk_13.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_14": {
+  "file": "anim/upior3d_walk_14.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_15": {
+  "file": "anim/upior3d_walk_15.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_16": {
+  "file": "anim/upior3d_walk_16.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_17": {
+  "file": "anim/upior3d_walk_17.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_18": {
+  "file": "anim/upior3d_walk_18.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_19": {
+  "file": "anim/upior3d_walk_19.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_2": {
+  "file": "anim/upior3d_walk_2.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_20": {
+  "file": "anim/upior3d_walk_20.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_21": {
+  "file": "anim/upior3d_walk_21.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_22": {
+  "file": "anim/upior3d_walk_22.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_23": {
+  "file": "anim/upior3d_walk_23.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_24": {
+  "file": "anim/upior3d_walk_24.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_25": {
+  "file": "anim/upior3d_walk_25.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_26": {
+  "file": "anim/upior3d_walk_26.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_27": {
+  "file": "anim/upior3d_walk_27.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_28": {
+  "file": "anim/upior3d_walk_28.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_29": {
+  "file": "anim/upior3d_walk_29.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_3": {
+  "file": "anim/upior3d_walk_3.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_30": {
+  "file": "anim/upior3d_walk_30.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_31": {
+  "file": "anim/upior3d_walk_31.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_32": {
+  "file": "anim/upior3d_walk_32.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_33": {
+  "file": "anim/upior3d_walk_33.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_34": {
+  "file": "anim/upior3d_walk_34.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_35": {
+  "file": "anim/upior3d_walk_35.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_36": {
+  "file": "anim/upior3d_walk_36.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_37": {
+  "file": "anim/upior3d_walk_37.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_38": {
+  "file": "anim/upior3d_walk_38.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_39": {
+  "file": "anim/upior3d_walk_39.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_4": {
+  "file": "anim/upior3d_walk_4.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_40": {
+  "file": "anim/upior3d_walk_40.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_41": {
+  "file": "anim/upior3d_walk_41.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_42": {
+  "file": "anim/upior3d_walk_42.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_43": {
+  "file": "anim/upior3d_walk_43.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_44": {
+  "file": "anim/upior3d_walk_44.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_45": {
+  "file": "anim/upior3d_walk_45.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_46": {
+  "file": "anim/upior3d_walk_46.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_47": {
+  "file": "anim/upior3d_walk_47.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_48": {
+  "file": "anim/upior3d_walk_48.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_49": {
+  "file": "anim/upior3d_walk_49.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_5": {
+  "file": "anim/upior3d_walk_5.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_50": {
+  "file": "anim/upior3d_walk_50.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_51": {
+  "file": "anim/upior3d_walk_51.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_52": {
+  "file": "anim/upior3d_walk_52.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_53": {
+  "file": "anim/upior3d_walk_53.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_54": {
+  "file": "anim/upior3d_walk_54.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_6": {
+  "file": "anim/upior3d_walk_6.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_7": {
+  "file": "anim/upior3d_walk_7.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_8": {
+  "file": "anim/upior3d_walk_8.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "upior3d_walk_9": {
+  "file": "anim/upior3d_walk_9.webp",
+  "w": 248,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_0": {
+  "file": "anim/utopiec3d_attack_0.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_1": {
+  "file": "anim/utopiec3d_attack_1.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_10": {
+  "file": "anim/utopiec3d_attack_10.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_11": {
+  "file": "anim/utopiec3d_attack_11.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_2": {
+  "file": "anim/utopiec3d_attack_2.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_3": {
+  "file": "anim/utopiec3d_attack_3.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_4": {
+  "file": "anim/utopiec3d_attack_4.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_5": {
+  "file": "anim/utopiec3d_attack_5.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_6": {
+  "file": "anim/utopiec3d_attack_6.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_7": {
+  "file": "anim/utopiec3d_attack_7.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_8": {
+  "file": "anim/utopiec3d_attack_8.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_attack_9": {
+  "file": "anim/utopiec3d_attack_9.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_0": {
+  "file": "anim/utopiec3d_death_0.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_1": {
+  "file": "anim/utopiec3d_death_1.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_10": {
+  "file": "anim/utopiec3d_death_10.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_11": {
+  "file": "anim/utopiec3d_death_11.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_12": {
+  "file": "anim/utopiec3d_death_12.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_13": {
+  "file": "anim/utopiec3d_death_13.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_14": {
+  "file": "anim/utopiec3d_death_14.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_15": {
+  "file": "anim/utopiec3d_death_15.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_2": {
+  "file": "anim/utopiec3d_death_2.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_3": {
+  "file": "anim/utopiec3d_death_3.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_4": {
+  "file": "anim/utopiec3d_death_4.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_5": {
+  "file": "anim/utopiec3d_death_5.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_6": {
+  "file": "anim/utopiec3d_death_6.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_7": {
+  "file": "anim/utopiec3d_death_7.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_8": {
+  "file": "anim/utopiec3d_death_8.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_death_9": {
+  "file": "anim/utopiec3d_death_9.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_hit_0": {
+  "file": "anim/utopiec3d_hit_0.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_hit_1": {
+  "file": "anim/utopiec3d_hit_1.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_hit_2": {
+  "file": "anim/utopiec3d_hit_2.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_hit_3": {
+  "file": "anim/utopiec3d_hit_3.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_hit_4": {
+  "file": "anim/utopiec3d_hit_4.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_hit_5": {
+  "file": "anim/utopiec3d_hit_5.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_hit_6": {
+  "file": "anim/utopiec3d_hit_6.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_hit_7": {
+  "file": "anim/utopiec3d_hit_7.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_0": {
+  "file": "anim/utopiec3d_walk_0.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_1": {
+  "file": "anim/utopiec3d_walk_1.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_10": {
+  "file": "anim/utopiec3d_walk_10.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_11": {
+  "file": "anim/utopiec3d_walk_11.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_12": {
+  "file": "anim/utopiec3d_walk_12.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_13": {
+  "file": "anim/utopiec3d_walk_13.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_14": {
+  "file": "anim/utopiec3d_walk_14.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_15": {
+  "file": "anim/utopiec3d_walk_15.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_2": {
+  "file": "anim/utopiec3d_walk_2.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_3": {
+  "file": "anim/utopiec3d_walk_3.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_4": {
+  "file": "anim/utopiec3d_walk_4.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_5": {
+  "file": "anim/utopiec3d_walk_5.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_6": {
+  "file": "anim/utopiec3d_walk_6.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_7": {
+  "file": "anim/utopiec3d_walk_7.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_8": {
+  "file": "anim/utopiec3d_walk_8.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "utopiec3d_walk_9": {
+  "file": "anim/utopiec3d_walk_9.webp",
+  "w": 216,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_0": {
+  "file": "anim/wilkolak3d_attack_0.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_1": {
+  "file": "anim/wilkolak3d_attack_1.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_10": {
+  "file": "anim/wilkolak3d_attack_10.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_11": {
+  "file": "anim/wilkolak3d_attack_11.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_2": {
+  "file": "anim/wilkolak3d_attack_2.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_3": {
+  "file": "anim/wilkolak3d_attack_3.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_4": {
+  "file": "anim/wilkolak3d_attack_4.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_5": {
+  "file": "anim/wilkolak3d_attack_5.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_6": {
+  "file": "anim/wilkolak3d_attack_6.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_7": {
+  "file": "anim/wilkolak3d_attack_7.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_8": {
+  "file": "anim/wilkolak3d_attack_8.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_attack_9": {
+  "file": "anim/wilkolak3d_attack_9.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_0": {
+  "file": "anim/wilkolak3d_death_0.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_1": {
+  "file": "anim/wilkolak3d_death_1.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_10": {
+  "file": "anim/wilkolak3d_death_10.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_11": {
+  "file": "anim/wilkolak3d_death_11.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_12": {
+  "file": "anim/wilkolak3d_death_12.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_13": {
+  "file": "anim/wilkolak3d_death_13.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_14": {
+  "file": "anim/wilkolak3d_death_14.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_15": {
+  "file": "anim/wilkolak3d_death_15.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_2": {
+  "file": "anim/wilkolak3d_death_2.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_3": {
+  "file": "anim/wilkolak3d_death_3.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_4": {
+  "file": "anim/wilkolak3d_death_4.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_5": {
+  "file": "anim/wilkolak3d_death_5.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_6": {
+  "file": "anim/wilkolak3d_death_6.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_7": {
+  "file": "anim/wilkolak3d_death_7.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_8": {
+  "file": "anim/wilkolak3d_death_8.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_death_9": {
+  "file": "anim/wilkolak3d_death_9.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_hit_0": {
+  "file": "anim/wilkolak3d_hit_0.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_hit_1": {
+  "file": "anim/wilkolak3d_hit_1.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_hit_2": {
+  "file": "anim/wilkolak3d_hit_2.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_hit_3": {
+  "file": "anim/wilkolak3d_hit_3.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_hit_4": {
+  "file": "anim/wilkolak3d_hit_4.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_hit_5": {
+  "file": "anim/wilkolak3d_hit_5.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_hit_6": {
+  "file": "anim/wilkolak3d_hit_6.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_hit_7": {
+  "file": "anim/wilkolak3d_hit_7.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_0": {
+  "file": "anim/wilkolak3d_walk_0.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_1": {
+  "file": "anim/wilkolak3d_walk_1.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_10": {
+  "file": "anim/wilkolak3d_walk_10.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_11": {
+  "file": "anim/wilkolak3d_walk_11.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_12": {
+  "file": "anim/wilkolak3d_walk_12.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_13": {
+  "file": "anim/wilkolak3d_walk_13.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_14": {
+  "file": "anim/wilkolak3d_walk_14.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_15": {
+  "file": "anim/wilkolak3d_walk_15.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_16": {
+  "file": "anim/wilkolak3d_walk_16.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_17": {
+  "file": "anim/wilkolak3d_walk_17.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_18": {
+  "file": "anim/wilkolak3d_walk_18.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_19": {
+  "file": "anim/wilkolak3d_walk_19.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_2": {
+  "file": "anim/wilkolak3d_walk_2.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_20": {
+  "file": "anim/wilkolak3d_walk_20.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_21": {
+  "file": "anim/wilkolak3d_walk_21.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_22": {
+  "file": "anim/wilkolak3d_walk_22.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_23": {
+  "file": "anim/wilkolak3d_walk_23.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_24": {
+  "file": "anim/wilkolak3d_walk_24.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_25": {
+  "file": "anim/wilkolak3d_walk_25.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_26": {
+  "file": "anim/wilkolak3d_walk_26.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_27": {
+  "file": "anim/wilkolak3d_walk_27.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_28": {
+  "file": "anim/wilkolak3d_walk_28.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_29": {
+  "file": "anim/wilkolak3d_walk_29.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_3": {
+  "file": "anim/wilkolak3d_walk_3.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_30": {
+  "file": "anim/wilkolak3d_walk_30.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_31": {
+  "file": "anim/wilkolak3d_walk_31.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_32": {
+  "file": "anim/wilkolak3d_walk_32.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_33": {
+  "file": "anim/wilkolak3d_walk_33.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_34": {
+  "file": "anim/wilkolak3d_walk_34.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_35": {
+  "file": "anim/wilkolak3d_walk_35.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_36": {
+  "file": "anim/wilkolak3d_walk_36.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_37": {
+  "file": "anim/wilkolak3d_walk_37.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_38": {
+  "file": "anim/wilkolak3d_walk_38.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_39": {
+  "file": "anim/wilkolak3d_walk_39.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_4": {
+  "file": "anim/wilkolak3d_walk_4.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_40": {
+  "file": "anim/wilkolak3d_walk_40.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_41": {
+  "file": "anim/wilkolak3d_walk_41.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_42": {
+  "file": "anim/wilkolak3d_walk_42.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_43": {
+  "file": "anim/wilkolak3d_walk_43.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_44": {
+  "file": "anim/wilkolak3d_walk_44.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_45": {
+  "file": "anim/wilkolak3d_walk_45.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_46": {
+  "file": "anim/wilkolak3d_walk_46.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_47": {
+  "file": "anim/wilkolak3d_walk_47.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_48": {
+  "file": "anim/wilkolak3d_walk_48.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_49": {
+  "file": "anim/wilkolak3d_walk_49.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_5": {
+  "file": "anim/wilkolak3d_walk_5.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_6": {
+  "file": "anim/wilkolak3d_walk_6.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_7": {
+  "file": "anim/wilkolak3d_walk_7.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_8": {
+  "file": "anim/wilkolak3d_walk_8.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wilkolak3d_walk_9": {
+  "file": "anim/wilkolak3d_walk_9.webp",
+  "w": 251,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_0": {
+  "file": "anim/wodnik3d_attack_0.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_1": {
+  "file": "anim/wodnik3d_attack_1.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_10": {
+  "file": "anim/wodnik3d_attack_10.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_11": {
+  "file": "anim/wodnik3d_attack_11.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_2": {
+  "file": "anim/wodnik3d_attack_2.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_3": {
+  "file": "anim/wodnik3d_attack_3.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_4": {
+  "file": "anim/wodnik3d_attack_4.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_5": {
+  "file": "anim/wodnik3d_attack_5.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_6": {
+  "file": "anim/wodnik3d_attack_6.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_7": {
+  "file": "anim/wodnik3d_attack_7.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_8": {
+  "file": "anim/wodnik3d_attack_8.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_attack_9": {
+  "file": "anim/wodnik3d_attack_9.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_0": {
+  "file": "anim/wodnik3d_death_0.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_1": {
+  "file": "anim/wodnik3d_death_1.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_10": {
+  "file": "anim/wodnik3d_death_10.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_11": {
+  "file": "anim/wodnik3d_death_11.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_12": {
+  "file": "anim/wodnik3d_death_12.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_13": {
+  "file": "anim/wodnik3d_death_13.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_14": {
+  "file": "anim/wodnik3d_death_14.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_15": {
+  "file": "anim/wodnik3d_death_15.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_2": {
+  "file": "anim/wodnik3d_death_2.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_3": {
+  "file": "anim/wodnik3d_death_3.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_4": {
+  "file": "anim/wodnik3d_death_4.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_5": {
+  "file": "anim/wodnik3d_death_5.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_6": {
+  "file": "anim/wodnik3d_death_6.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_7": {
+  "file": "anim/wodnik3d_death_7.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_8": {
+  "file": "anim/wodnik3d_death_8.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_death_9": {
+  "file": "anim/wodnik3d_death_9.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_hit_0": {
+  "file": "anim/wodnik3d_hit_0.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_hit_1": {
+  "file": "anim/wodnik3d_hit_1.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_hit_2": {
+  "file": "anim/wodnik3d_hit_2.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_hit_3": {
+  "file": "anim/wodnik3d_hit_3.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_hit_4": {
+  "file": "anim/wodnik3d_hit_4.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_hit_5": {
+  "file": "anim/wodnik3d_hit_5.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_hit_6": {
+  "file": "anim/wodnik3d_hit_6.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_hit_7": {
+  "file": "anim/wodnik3d_hit_7.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_0": {
+  "file": "anim/wodnik3d_walk_0.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_1": {
+  "file": "anim/wodnik3d_walk_1.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_10": {
+  "file": "anim/wodnik3d_walk_10.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_11": {
+  "file": "anim/wodnik3d_walk_11.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_12": {
+  "file": "anim/wodnik3d_walk_12.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_13": {
+  "file": "anim/wodnik3d_walk_13.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_14": {
+  "file": "anim/wodnik3d_walk_14.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_15": {
+  "file": "anim/wodnik3d_walk_15.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_16": {
+  "file": "anim/wodnik3d_walk_16.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_17": {
+  "file": "anim/wodnik3d_walk_17.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_18": {
+  "file": "anim/wodnik3d_walk_18.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_19": {
+  "file": "anim/wodnik3d_walk_19.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_2": {
+  "file": "anim/wodnik3d_walk_2.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_20": {
+  "file": "anim/wodnik3d_walk_20.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_21": {
+  "file": "anim/wodnik3d_walk_21.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_22": {
+  "file": "anim/wodnik3d_walk_22.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_23": {
+  "file": "anim/wodnik3d_walk_23.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_24": {
+  "file": "anim/wodnik3d_walk_24.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_25": {
+  "file": "anim/wodnik3d_walk_25.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_26": {
+  "file": "anim/wodnik3d_walk_26.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_27": {
+  "file": "anim/wodnik3d_walk_27.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_28": {
+  "file": "anim/wodnik3d_walk_28.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_29": {
+  "file": "anim/wodnik3d_walk_29.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_3": {
+  "file": "anim/wodnik3d_walk_3.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_30": {
+  "file": "anim/wodnik3d_walk_30.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_31": {
+  "file": "anim/wodnik3d_walk_31.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_32": {
+  "file": "anim/wodnik3d_walk_32.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_33": {
+  "file": "anim/wodnik3d_walk_33.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_34": {
+  "file": "anim/wodnik3d_walk_34.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_35": {
+  "file": "anim/wodnik3d_walk_35.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_36": {
+  "file": "anim/wodnik3d_walk_36.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_37": {
+  "file": "anim/wodnik3d_walk_37.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_38": {
+  "file": "anim/wodnik3d_walk_38.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_39": {
+  "file": "anim/wodnik3d_walk_39.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_4": {
+  "file": "anim/wodnik3d_walk_4.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_40": {
+  "file": "anim/wodnik3d_walk_40.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_41": {
+  "file": "anim/wodnik3d_walk_41.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_42": {
+  "file": "anim/wodnik3d_walk_42.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_43": {
+  "file": "anim/wodnik3d_walk_43.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_44": {
+  "file": "anim/wodnik3d_walk_44.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_45": {
+  "file": "anim/wodnik3d_walk_45.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_46": {
+  "file": "anim/wodnik3d_walk_46.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_47": {
+  "file": "anim/wodnik3d_walk_47.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_48": {
+  "file": "anim/wodnik3d_walk_48.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_49": {
+  "file": "anim/wodnik3d_walk_49.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_5": {
+  "file": "anim/wodnik3d_walk_5.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_50": {
+  "file": "anim/wodnik3d_walk_50.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_51": {
+  "file": "anim/wodnik3d_walk_51.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_6": {
+  "file": "anim/wodnik3d_walk_6.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_7": {
+  "file": "anim/wodnik3d_walk_7.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_8": {
+  "file": "anim/wodnik3d_walk_8.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "wodnik3d_walk_9": {
+  "file": "anim/wodnik3d_walk_9.webp",
+  "w": 236,
+  "h": 256,
+  "cat": "anim"
+ },
+ "zmij3d_attack_0": {
+  "file": "anim/zmij3d_attack_0.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_1": {
+  "file": "anim/zmij3d_attack_1.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_10": {
+  "file": "anim/zmij3d_attack_10.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_11": {
+  "file": "anim/zmij3d_attack_11.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_2": {
+  "file": "anim/zmij3d_attack_2.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_3": {
+  "file": "anim/zmij3d_attack_3.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_4": {
+  "file": "anim/zmij3d_attack_4.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_5": {
+  "file": "anim/zmij3d_attack_5.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_6": {
+  "file": "anim/zmij3d_attack_6.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_7": {
+  "file": "anim/zmij3d_attack_7.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_8": {
+  "file": "anim/zmij3d_attack_8.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_attack_9": {
+  "file": "anim/zmij3d_attack_9.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_0": {
+  "file": "anim/zmij3d_death_0.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_1": {
+  "file": "anim/zmij3d_death_1.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_10": {
+  "file": "anim/zmij3d_death_10.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_11": {
+  "file": "anim/zmij3d_death_11.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_12": {
+  "file": "anim/zmij3d_death_12.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_13": {
+  "file": "anim/zmij3d_death_13.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_14": {
+  "file": "anim/zmij3d_death_14.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_15": {
+  "file": "anim/zmij3d_death_15.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_2": {
+  "file": "anim/zmij3d_death_2.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_3": {
+  "file": "anim/zmij3d_death_3.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_4": {
+  "file": "anim/zmij3d_death_4.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_5": {
+  "file": "anim/zmij3d_death_5.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_6": {
+  "file": "anim/zmij3d_death_6.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_7": {
+  "file": "anim/zmij3d_death_7.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_8": {
+  "file": "anim/zmij3d_death_8.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_death_9": {
+  "file": "anim/zmij3d_death_9.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_0": {
+  "file": "anim/zmij3d_fly_0.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_1": {
+  "file": "anim/zmij3d_fly_1.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_10": {
+  "file": "anim/zmij3d_fly_10.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_11": {
+  "file": "anim/zmij3d_fly_11.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_12": {
+  "file": "anim/zmij3d_fly_12.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_13": {
+  "file": "anim/zmij3d_fly_13.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_14": {
+  "file": "anim/zmij3d_fly_14.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_15": {
+  "file": "anim/zmij3d_fly_15.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_2": {
+  "file": "anim/zmij3d_fly_2.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_3": {
+  "file": "anim/zmij3d_fly_3.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_4": {
+  "file": "anim/zmij3d_fly_4.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_5": {
+  "file": "anim/zmij3d_fly_5.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_6": {
+  "file": "anim/zmij3d_fly_6.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_7": {
+  "file": "anim/zmij3d_fly_7.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_8": {
+  "file": "anim/zmij3d_fly_8.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_fly_9": {
+  "file": "anim/zmij3d_fly_9.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_hit_0": {
+  "file": "anim/zmij3d_hit_0.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_hit_1": {
+  "file": "anim/zmij3d_hit_1.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_hit_2": {
+  "file": "anim/zmij3d_hit_2.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_hit_3": {
+  "file": "anim/zmij3d_hit_3.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_hit_4": {
+  "file": "anim/zmij3d_hit_4.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_hit_5": {
+  "file": "anim/zmij3d_hit_5.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_hit_6": {
+  "file": "anim/zmij3d_hit_6.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmij3d_hit_7": {
+  "file": "anim/zmij3d_hit_7.webp",
+  "w": 480,
+  "h": 462,
+  "cat": "anim"
+ },
+ "zmora3d_attack_0": {
+  "file": "anim/zmora3d_attack_0.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_1": {
+  "file": "anim/zmora3d_attack_1.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_10": {
+  "file": "anim/zmora3d_attack_10.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_11": {
+  "file": "anim/zmora3d_attack_11.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_2": {
+  "file": "anim/zmora3d_attack_2.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_3": {
+  "file": "anim/zmora3d_attack_3.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_4": {
+  "file": "anim/zmora3d_attack_4.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_5": {
+  "file": "anim/zmora3d_attack_5.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_6": {
+  "file": "anim/zmora3d_attack_6.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_7": {
+  "file": "anim/zmora3d_attack_7.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_8": {
+  "file": "anim/zmora3d_attack_8.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_attack_9": {
+  "file": "anim/zmora3d_attack_9.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_0": {
+  "file": "anim/zmora3d_death_0.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_1": {
+  "file": "anim/zmora3d_death_1.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_10": {
+  "file": "anim/zmora3d_death_10.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_11": {
+  "file": "anim/zmora3d_death_11.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_12": {
+  "file": "anim/zmora3d_death_12.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_13": {
+  "file": "anim/zmora3d_death_13.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_14": {
+  "file": "anim/zmora3d_death_14.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_15": {
+  "file": "anim/zmora3d_death_15.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_2": {
+  "file": "anim/zmora3d_death_2.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_3": {
+  "file": "anim/zmora3d_death_3.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_4": {
+  "file": "anim/zmora3d_death_4.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_5": {
+  "file": "anim/zmora3d_death_5.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_6": {
+  "file": "anim/zmora3d_death_6.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_7": {
+  "file": "anim/zmora3d_death_7.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_8": {
+  "file": "anim/zmora3d_death_8.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_death_9": {
+  "file": "anim/zmora3d_death_9.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_0": {
+  "file": "anim/zmora3d_fly_0.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_1": {
+  "file": "anim/zmora3d_fly_1.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_10": {
+  "file": "anim/zmora3d_fly_10.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_11": {
+  "file": "anim/zmora3d_fly_11.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_12": {
+  "file": "anim/zmora3d_fly_12.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_13": {
+  "file": "anim/zmora3d_fly_13.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_14": {
+  "file": "anim/zmora3d_fly_14.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_15": {
+  "file": "anim/zmora3d_fly_15.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_2": {
+  "file": "anim/zmora3d_fly_2.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_3": {
+  "file": "anim/zmora3d_fly_3.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_4": {
+  "file": "anim/zmora3d_fly_4.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_5": {
+  "file": "anim/zmora3d_fly_5.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_6": {
+  "file": "anim/zmora3d_fly_6.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_7": {
+  "file": "anim/zmora3d_fly_7.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_8": {
+  "file": "anim/zmora3d_fly_8.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_fly_9": {
+  "file": "anim/zmora3d_fly_9.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_hit_0": {
+  "file": "anim/zmora3d_hit_0.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_hit_1": {
+  "file": "anim/zmora3d_hit_1.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_hit_2": {
+  "file": "anim/zmora3d_hit_2.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_hit_3": {
+  "file": "anim/zmora3d_hit_3.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_hit_4": {
+  "file": "anim/zmora3d_hit_4.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_hit_5": {
+  "file": "anim/zmora3d_hit_5.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_hit_6": {
+  "file": "anim/zmora3d_hit_6.webp",
+  "w": 256,
+  "h": 231,
+  "cat": "anim"
+ },
+ "zmora3d_hit_7": {
+  "file": "anim/zmora3d_hit_7.webp",
+  "w": 256,
+  "h": 231,
   "cat": "anim"
  },
  "bg_dawn": {
@@ -41,14 +8975,26 @@
   "h": 1024,
   "cat": "bg"
  },
- "bg_dawn_alt": {
-  "file": "bg/bg_dawn_alt.webp",
+ "bg_homestead": {
+  "file": "bg/bg_homestead.webp",
   "w": 1536,
   "h": 1024,
   "cat": "bg"
  },
- "bg_homestead": {
-  "file": "bg/bg_homestead.webp",
+ "bg_list_r1": {
+  "file": "bg/bg_list_r1.webp",
+  "w": 1536,
+  "h": 1024,
+  "cat": "bg"
+ },
+ "bg_list_r2": {
+  "file": "bg/bg_list_r2.webp",
+  "w": 1536,
+  "h": 1024,
+  "cat": "bg"
+ },
+ "bg_list_r3": {
+  "file": "bg/bg_list_r3.webp",
   "w": 1536,
   "h": 1024,
   "cat": "bg"
@@ -101,12 +9047,6 @@
   "h": 1024,
   "cat": "bg"
  },
- "bg_r2_far_alt": {
-  "file": "bg/bg_r2_far_alt.webp",
-  "w": 1536,
-  "h": 1024,
-  "cat": "bg"
- },
  "bg_r2_front": {
   "file": "bg/bg_r2_front.webp",
   "w": 1536,
@@ -131,20 +9071,8 @@
   "h": 1024,
   "cat": "bg"
  },
- "bg_r2_water_alt": {
-  "file": "bg/bg_r2_water_alt.webp",
-  "w": 1536,
-  "h": 1024,
-  "cat": "bg"
- },
  "bg_r3_far": {
   "file": "bg/bg_r3_far.webp",
-  "w": 1536,
-  "h": 1024,
-  "cat": "bg"
- },
- "bg_r3_far_alt": {
-  "file": "bg/bg_r3_far_alt.webp",
   "w": 1536,
   "h": 1024,
   "cat": "bg"
@@ -157,12 +9085,6 @@
  },
  "bg_r3_mid": {
   "file": "bg/bg_r3_mid.webp",
-  "w": 1536,
-  "h": 1024,
-  "cat": "bg"
- },
- "bg_r3_mid_alt": {
-  "file": "bg/bg_r3_mid_alt.webp",
   "w": 1536,
   "h": 1024,
   "cat": "bg"
@@ -193,12 +9115,6 @@
  },
  "bg_regionmap_3": {
   "file": "bg/bg_regionmap_3.webp",
-  "w": 1672,
-  "h": 941,
-  "cat": "bg"
- },
- "bg_regionmap_3_alt": {
-  "file": "bg/bg_regionmap_3_alt.webp",
   "w": 1536,
   "h": 1024,
   "cat": "bg"
@@ -229,14 +9145,14 @@
  },
  "jaga_mist": {
   "file": "bosses/jaga_mist.webp",
-  "w": 960,
-  "h": 953,
+  "w": 903,
+  "h": 960,
   "cat": "bosses"
  },
  "jaga_mortar": {
   "file": "bosses/jaga_mortar.webp",
-  "w": 960,
-  "h": 901,
+  "w": 932,
+  "h": 960,
   "cat": "bosses"
  },
  "stolem_heart": {
@@ -254,43 +9170,43 @@
  "zmij_reborn": {
   "file": "bosses/zmij_reborn.webp",
   "w": 960,
-  "h": 943,
+  "h": 873,
   "cat": "bosses"
  },
  "zmij_storm": {
   "file": "bosses/zmij_storm.webp",
   "w": 960,
-  "h": 955,
+  "h": 865,
   "cat": "bosses"
  },
  "cat": {
   "file": "characters/cat.webp",
-  "w": 617,
-  "h": 640,
+  "w": 640,
+  "h": 547,
   "cat": "characters"
  },
  "jadwiga_proud": {
   "file": "characters/jadwiga_proud.webp",
-  "w": 578,
+  "w": 533,
   "h": 566,
   "cat": "characters"
  },
  "jadwiga_smile": {
   "file": "characters/jadwiga_smile.webp",
-  "w": 582,
-  "h": 543,
+  "w": 556,
+  "h": 566,
   "cat": "characters"
  },
  "jadwiga_surprised": {
   "file": "characters/jadwiga_surprised.webp",
-  "w": 593,
+  "w": 540,
   "h": 566,
   "cat": "characters"
  },
  "jadwiga_worried": {
   "file": "characters/jadwiga_worried.webp",
-  "w": 576,
-  "h": 544,
+  "w": 522,
+  "h": 566,
   "cat": "characters"
  },
  "kuba": {
@@ -301,86 +9217,104 @@
  },
  "kuba_beam": {
   "file": "characters/kuba_beam.webp",
-  "w": 581,
-  "h": 635,
+  "w": 343,
+  "h": 478,
   "cat": "characters"
  },
  "kuba_crossbow": {
   "file": "characters/kuba_crossbow.webp",
-  "w": 501,
-  "h": 480,
+  "w": 410,
+  "h": 473,
   "cat": "characters"
  },
  "kuba_gun": {
   "file": "characters/kuba_gun.webp",
-  "w": 506,
-  "h": 489,
+  "w": 341,
+  "h": 460,
   "cat": "characters"
  },
  "kuba_hit": {
   "file": "characters/kuba_hit.webp",
-  "w": 388,
-  "h": 540,
+  "w": 434,
+  "h": 467,
   "cat": "characters"
  },
  "kuba_idle": {
   "file": "characters/kuba_idle.webp",
-  "w": 356,
-  "h": 489,
+  "w": 215,
+  "h": 480,
   "cat": "characters"
  },
  "kuba_musket": {
   "file": "characters/kuba_musket.webp",
-  "w": 609,
-  "h": 485,
+  "w": 467,
+  "h": 469,
   "cat": "characters"
  },
  "kuba_slingshot": {
   "file": "characters/kuba_slingshot.webp",
-  "w": 459,
-  "h": 482,
+  "w": 349,
+  "h": 473,
+  "cat": "characters"
+ },
+ "kuba_slingshot_r1": {
+  "file": "characters/kuba_slingshot_r1.webp",
+  "w": 349,
+  "h": 473,
+  "cat": "characters"
+ },
+ "kuba_slingshot_r2": {
+  "file": "characters/kuba_slingshot_r2.webp",
+  "w": 349,
+  "h": 473,
+  "cat": "characters"
+ },
+ "kuba_slingshot_r3": {
+  "file": "characters/kuba_slingshot_r3.webp",
+  "w": 349,
+  "h": 473,
   "cat": "characters"
  },
  "kuba_throw_release": {
   "file": "characters/kuba_throw_release.webp",
-  "w": 502,
-  "h": 467,
+  "w": 438,
+  "h": 459,
   "cat": "characters"
  },
  "kuba_throw_windup": {
   "file": "characters/kuba_throw_windup.webp",
-  "w": 437,
-  "h": 480,
+  "w": 381,
+  "h": 467,
   "cat": "characters"
  },
  "bebok": {
   "file": "creatures/bebok.webp",
-  "w": 640,
-  "h": 639,
+  "w": 248,
+  "h": 443,
   "cat": "creatures"
  },
  "bies": {
   "file": "creatures/bies.webp",
-  "w": 605,
-  "h": 640,
+  "w": 325,
+  "h": 410,
   "cat": "creatures"
  },
  "blotniczek": {
   "file": "creatures/blotniczek.webp",
-  "w": 523,
+  "w": 400,
   "h": 516,
   "cat": "creatures"
  },
  "blotnik": {
   "file": "creatures/blotnik.webp",
-  "w": 640,
-  "h": 609,
+  "w": 623,
+  "h": 640,
   "cat": "creatures"
  },
  "boginka": {
   "file": "creatures/boginka.webp",
-  "w": 640,
-  "h": 639,
+  "w": 537,
+  "h": 640,
   "cat": "creatures"
  },
  "iskierka": {
@@ -391,49 +9325,49 @@
  },
  "jaga_hut": {
   "file": "creatures/jaga_hut.webp",
-  "w": 939,
+  "w": 751,
   "h": 960,
   "cat": "creatures"
  },
  "klobuk": {
   "file": "creatures/klobuk.webp",
-  "w": 640,
-  "h": 581,
+  "w": 580,
+  "h": 640,
   "cat": "creatures"
  },
  "latawiec": {
   "file": "creatures/latawiec.webp",
-  "w": 621,
+  "w": 577,
   "h": 640,
   "cat": "creatures"
  },
  "leszy": {
   "file": "creatures/leszy.webp",
-  "w": 623,
-  "h": 640,
+  "w": 324,
+  "h": 433,
   "cat": "creatures"
  },
  "licho": {
   "file": "creatures/licho.webp",
-  "w": 612,
-  "h": 640,
+  "w": 318,
+  "h": 421,
   "cat": "creatures"
  },
  "ognik": {
   "file": "creatures/ognik.webp",
-  "w": 616,
-  "h": 640,
+  "w": 331,
+  "h": 264,
   "cat": "creatures"
  },
  "planetnik": {
   "file": "creatures/planetnik.webp",
-  "w": 640,
-  "h": 599,
+  "w": 580,
+  "h": 640,
   "cat": "creatures"
  },
  "poludnica": {
   "file": "creatures/poludnica.webp",
-  "w": 635,
+  "w": 457,
   "h": 640,
   "cat": "creatures"
  },
@@ -457,74 +9391,68 @@
  },
  "purtk": {
   "file": "creatures/purtk.webp",
-  "w": 629,
-  "h": 640,
+  "w": 279,
+  "h": 397,
   "cat": "creatures"
  },
  "stolem": {
   "file": "creatures/stolem.webp",
-  "w": 937,
-  "h": 960,
+  "w": 413,
+  "h": 371,
   "cat": "creatures"
  },
  "strzyga": {
   "file": "creatures/strzyga.webp",
-  "w": 640,
-  "h": 607,
-  "cat": "creatures"
- },
- "strzyga_alt": {
-  "file": "creatures/strzyga_alt.webp",
-  "w": 640,
-  "h": 587,
+  "w": 351,
+  "h": 390,
   "cat": "creatures"
  },
  "topielec": {
   "file": "creatures/topielec.webp",
-  "w": 639,
-  "h": 640,
-  "cat": "creatures"
- },
- "upior": {
-  "file": "creatures/upior.webp",
-  "w": 640,
-  "h": 637,
-  "cat": "creatures"
- },
- "utopiec": {
-  "file": "creatures/utopiec.webp",
-  "w": 518,
-  "h": 482,
-  "cat": "creatures"
- },
- "wilkolak": {
-  "file": "creatures/wilkolak.webp",
   "w": 640,
   "h": 514,
   "cat": "creatures"
  },
+ "upior": {
+  "file": "creatures/upior.webp",
+  "w": 303,
+  "h": 389,
+  "cat": "creatures"
+ },
+ "utopiec": {
+  "file": "creatures/utopiec.webp",
+  "w": 313,
+  "h": 437,
+  "cat": "creatures"
+ },
+ "wilkolak": {
+  "file": "creatures/wilkolak.webp",
+  "w": 427,
+  "h": 364,
+  "cat": "creatures"
+ },
  "wodnik": {
   "file": "creatures/wodnik.webp",
-  "w": 640,
-  "h": 628,
+  "w": 503,
+  "h": 640,
   "cat": "creatures"
  },
  "zmij": {
   "file": "creatures/zmij.webp",
   "w": 960,
-  "h": 943,
+  "h": 959,
   "cat": "creatures"
  },
  "zmora_fly": {
   "file": "creatures/zmora_fly.webp",
-  "w": 640,
-  "h": 574,
+  "w": 622,
+  "h": 640,
   "cat": "creatures"
  },
  "zmora_sit": {
   "file": "creatures/zmora_sit.webp",
-  "w": 565,
-  "h": 640,
+  "w": 640,
+  "h": 585,
   "cat": "creatures"
  },
  "def_belfry": {
@@ -745,56 +9673,56 @@
  },
  "home_dryingrack_1": {
   "file": "homestead/home_dryingrack_1.webp",
-  "w": 484,
-  "h": 325,
+  "w": 407,
+  "h": 436,
   "cat": "homestead"
  },
  "home_dryingrack_3": {
   "file": "homestead/home_dryingrack_3.webp",
-  "w": 474,
-  "h": 381,
+  "w": 486,
+  "h": 472,
   "cat": "homestead"
  },
  "home_dryingrack_5": {
   "file": "homestead/home_dryingrack_5.webp",
-  "w": 488,
-  "h": 387,
+  "w": 520,
+  "h": 507,
   "cat": "homestead"
  },
  "home_garden_1": {
   "file": "homestead/home_garden_1.webp",
-  "w": 494,
-  "h": 280,
+  "w": 410,
+  "h": 309,
   "cat": "homestead"
  },
  "home_garden_3": {
   "file": "homestead/home_garden_3.webp",
-  "w": 509,
-  "h": 363,
+  "w": 501,
+  "h": 436,
   "cat": "homestead"
  },
  "home_garden_5": {
   "file": "homestead/home_garden_5.webp",
-  "w": 504,
-  "h": 402,
+  "w": 520,
+  "h": 446,
   "cat": "homestead"
  },
  "home_hut_1": {
   "file": "homestead/home_hut_1.webp",
-  "w": 486,
-  "h": 388,
+  "w": 426,
+  "h": 376,
   "cat": "homestead"
  },
  "home_hut_3": {
   "file": "homestead/home_hut_3.webp",
-  "w": 467,
-  "h": 430,
+  "w": 472,
+  "h": 412,
   "cat": "homestead"
  },
  "home_hut_5": {
   "file": "homestead/home_hut_5.webp",
-  "w": 499,
-  "h": 443,
+  "w": 520,
+  "h": 457,
   "cat": "homestead"
  },
  "home_shrine_1": {
@@ -817,38 +9745,38 @@
  },
  "home_smithy_1": {
   "file": "homestead/home_smithy_1.webp",
-  "w": 486,
-  "h": 363,
+  "w": 448,
+  "h": 485,
   "cat": "homestead"
  },
  "home_smithy_3": {
   "file": "homestead/home_smithy_3.webp",
-  "w": 501,
-  "h": 485,
+  "w": 481,
+  "h": 520,
   "cat": "homestead"
  },
  "home_smithy_5": {
   "file": "homestead/home_smithy_5.webp",
-  "w": 487,
-  "h": 516,
+  "w": 481,
+  "h": 520,
   "cat": "homestead"
  },
  "home_well_1": {
   "file": "homestead/home_well_1.webp",
-  "w": 447,
-  "h": 475,
+  "w": 356,
+  "h": 372,
   "cat": "homestead"
  },
  "home_well_3": {
   "file": "homestead/home_well_3.webp",
-  "w": 462,
-  "h": 486,
+  "w": 416,
+  "h": 478,
   "cat": "homestead"
  },
  "home_well_5": {
   "file": "homestead/home_well_5.webp",
-  "w": 475,
-  "h": 479,
+  "w": 470,
+  "h": 512,
   "cat": "homestead"
  },
  "dmg_fire": {
@@ -891,12 +9819,6 @@
   "file": "icons/dmg_water.webp",
   "w": 181,
   "h": 192,
-  "cat": "icons"
- },
- "ic_ad": {
-  "file": "icons/ic_ad.webp",
-  "w": 192,
-  "h": 165,
   "cat": "icons"
  },
  "ic_amber": {
@@ -1094,13 +10016,49 @@
  "hut_r2": {
   "file": "props/hut_r2.webp",
   "w": 900,
-  "h": 856,
+  "h": 781,
+  "cat": "props"
+ },
+ "hut_r2_door_damage_1": {
+  "file": "props/hut_r2_door_damage_1.webp",
+  "w": 408,
+  "h": 651,
+  "cat": "props"
+ },
+ "hut_r2_door_damage_2": {
+  "file": "props/hut_r2_door_damage_2.webp",
+  "w": 409,
+  "h": 651,
+  "cat": "props"
+ },
+ "hut_r2_door_damage_3": {
+  "file": "props/hut_r2_door_damage_3.webp",
+  "w": 413,
+  "h": 651,
   "cat": "props"
  },
  "hut_r3": {
   "file": "props/hut_r3.webp",
   "w": 900,
-  "h": 825,
+  "h": 820,
+  "cat": "props"
+ },
+ "hut_r3_door_damage_1": {
+  "file": "props/hut_r3_door_damage_1.webp",
+  "w": 452,
+  "h": 670,
+  "cat": "props"
+ },
+ "hut_r3_door_damage_2": {
+  "file": "props/hut_r3_door_damage_2.webp",
+  "w": 454,
+  "h": 673,
+  "cat": "props"
+ },
+ "hut_r3_door_damage_3": {
+  "file": "props/hut_r3_door_damage_3.webp",
+  "w": 460,
+  "h": 670,
   "cat": "props"
  },
  "amber_pack_1": {
@@ -1121,14 +10079,44 @@
   "h": 416,
   "cat": "shop"
  },
- "offer_noads": {
-  "file": "shop/offer_noads.webp",
-  "w": 402,
-  "h": 399,
+ "offer_armory": {
+  "file": "shop/offer_armory.webp",
+  "w": 520,
+  "h": 435,
+  "cat": "shop"
+ },
+ "offer_boss_pack": {
+  "file": "shop/offer_boss_pack.webp",
+  "w": 520,
+  "h": 435,
+  "cat": "shop"
+ },
+ "offer_comeback": {
+  "file": "shop/offer_comeback.webp",
+  "w": 520,
+  "h": 435,
+  "cat": "shop"
+ },
+ "offer_granny_chest": {
+  "file": "shop/offer_granny_chest.webp",
+  "w": 520,
+  "h": 435,
+  "cat": "shop"
+ },
+ "offer_region_pack": {
+  "file": "shop/offer_region_pack.webp",
+  "w": 520,
+  "h": 435,
   "cat": "shop"
  },
  "offer_starter": {
   "file": "shop/offer_starter.webp",
+  "w": 520,
+  "h": 435,
+  "cat": "shop"
+ },
+ "offer_sunday": {
+  "file": "shop/offer_sunday.webp",
   "w": 520,
   "h": 435,
   "cat": "shop"
@@ -1621,6 +10609,24 @@
  },
  "wpn_slingshot": {
   "file": "weapons/wpn_slingshot.webp",
+  "w": 261,
+  "h": 297,
+  "cat": "weapons"
+ },
+ "wpn_slingshot_r1": {
+  "file": "weapons/wpn_slingshot_r1.webp",
+  "w": 261,
+  "h": 297,
+  "cat": "weapons"
+ },
+ "wpn_slingshot_r2": {
+  "file": "weapons/wpn_slingshot_r2.webp",
+  "w": 261,
+  "h": 297,
+  "cat": "weapons"
+ },
+ "wpn_slingshot_r3": {
+  "file": "weapons/wpn_slingshot_r3.webp",
   "w": 261,
   "h": 297,
   "cat": "weapons"
